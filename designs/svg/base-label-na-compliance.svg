@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66mm" height="66mm" viewBox="0 0 66 66" role="img" aria-label="Base Label: North America Compliance &amp; Specs">
+  <defs>
+    <clipPath id="clip-bleed-base">
+      <circle cx="33" cy="33" r="33" />
+    </clipPath>
+  </defs>
+
+  <g id="layer-background" clip-path="url(#clip-bleed-base)">
+    <rect x="0" y="0" width="66" height="66" fill="#F4EFE6" />
+    <circle cx="33" cy="33" r="26.5" fill="none" stroke="#C8BFAF" stroke-width="0.25" />
+  </g>
+
+  <g id="layer-artwork" stroke="#24211D" fill="none">
+    <line x1="16" y1="20.5" x2="50" y2="20.5" stroke-width="0.25" opacity="0.5" />
+    <line x1="13" y1="35.5" x2="53" y2="35.5" stroke-width="0.25" opacity="0.5" />
+    <line x1="18" y1="48.5" x2="48" y2="48.5" stroke-width="0.25" opacity="0.5" />
+  </g>
+
+  <g id="layer-typography" text-anchor="middle" fill="#24211D" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <text data-role="brand-name" x="33" y="13.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="3.4" font-weight="600" letter-spacing="1.2">KŌ</text>
+    <text x="33" y="17.8" font-size="2.05" font-weight="600" letter-spacing="0.65">PURE AGARWOOD INCENSE COILS</text>
+
+    <text x="33" y="24.2" font-size="1.75" font-weight="500" letter-spacing="0.4">24 COILS  •  ~25 MIN BURN EACH</text>
+    <text x="33" y="27.4" font-size="1.45" fill="#4E473F">100% Aquilaria Crassna Agarwood &amp; Natural Binder</text>
+    <text x="33" y="30.0" font-size="1.45" fill="#4E473F">Bamboo-Free  •  Charcoal-Free  •  No Synthetic Oils</text>
+    <text x="33" y="33.1" font-size="1.35" font-weight="500" fill="#6B6257">Notes: Warm Resin • Dry Cedar • Subtle Honeyed Smoke</text>
+
+    <text x="33" y="38.8" font-size="1.45" font-weight="700" letter-spacing="0.4" fill="#8C3B2B">CAUTION — FIRE &amp; VENTILATION</text>
+    <text x="33" y="41.4" font-size="1.28" fill="#3A352F">Burn flat on a heat-resistant dish away from drafts,</text>
+    <text x="33" y="43.5" font-size="1.28" fill="#3A352F">flammables, children &amp; pets. Never leave burning</text>
+    <text x="33" y="45.6" font-size="1.28" fill="#3A352F">incense unattended. Use in a well-ventilated room.</text>
+
+    <text x="33" y="52.0" font-size="1.85" font-weight="700" letter-spacing="0.5">NET WT. 0.7 OZ (20 G)</text>
+    <text x="33" y="55.3" font-size="1.4" font-weight="500" letter-spacing="0.45" fill="#5E564B">HANDCRAFTED IN VIETNAM</text>
+  </g>
+
+  <g id="layer-dieline" fill="none">
+    <circle cx="33" cy="33" r="32.85" stroke="#00A8E8" stroke-width="0.2" stroke-dasharray="1 0.8" />
+    <circle cx="33" cy="33" r="30" stroke="#E63946" stroke-width="0.25" stroke-dasharray="1.4 0.9" />
+    <circle cx="33" cy="33" r="27" stroke="#2A9D8F" stroke-width="0.2" stroke-dasharray="0.8 0.8" />
+  </g>
+</svg>

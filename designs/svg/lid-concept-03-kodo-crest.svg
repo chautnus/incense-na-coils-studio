@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66mm" height="66mm" viewBox="0 0 66 66" role="img" aria-label="Lid Concept 03: Kodo Concentric Crest">
+  <defs>
+    <clipPath id="clip-bleed-03">
+      <circle cx="33" cy="33" r="33" />
+    </clipPath>
+    <path id="top-arc-03" d="M 11,33 A 22,22 0 1,1 55,33" />
+    <path id="bottom-arc-03" d="M 11,33 A 22,22 0 1,0 55,33" />
+  </defs>
+
+  <g id="layer-background" clip-path="url(#clip-bleed-03)">
+    <rect x="0" y="0" width="66" height="66" fill="#EFE9DD" />
+    <circle cx="33" cy="33" r="26.5" fill="none" stroke="#3D3831" stroke-width="0.25" opacity="0.4" />
+  </g>
+
+  <g id="layer-artwork">
+    <!-- Concentric Incense Coil Crest + Rising Smoke Line -->
+    <g transform="translate(33, 30)" fill="none" stroke="#2B2722">
+      <circle cx="0" cy="0" r="12.5" stroke-width="0.3" opacity="0.35" />
+      <path d="M 0,-9.5 A 9.5,9.5 0 1,1 -9.0,3.1" stroke-width="0.55" />
+      <path d="M -6.8,2.2 A 7.1,7.1 0 1,1 6.1,-3.5" stroke-width="0.5" />
+      <path d="M 4.4,-2.4 A 4.8,4.8 0 1,1 -3.8,2.9" stroke-width="0.45" />
+      <path d="M -2.1,1.7 A 2.5,2.5 0 1,1 1.9,-1.5" stroke-width="0.4" />
+      <!-- Subtle rising smoke wisp -->
+      <path d="M 0,-1.5 C -1.2,-5 1.5,-7.5 0,-11.5" stroke="#8C3B2B" stroke-width="0.45" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g id="layer-typography" text-anchor="middle" fill="#2B2722">
+    <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.75" font-weight="500" letter-spacing="0.85" fill="#5E564B">
+      <textPath href="#top-arc-03" startOffset="50%">VIETNAMESE AGARWOOD</textPath>
+    </text>
+    <text data-role="brand-name" x="33" y="48.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="4.8" font-weight="600" letter-spacing="1.5">KŌ</text>
+    <text x="33" y="53.1" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" letter-spacing="0.9">INCENSE COILS</text>
+    <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.55" font-weight="400" letter-spacing="0.65" fill="#6E6559">
+      <textPath href="#bottom-arc-03" startOffset="50%">SLOW RITUAL • BAMBOO-FREE</textPath>
+    </text>
+  </g>
+
+  <g id="layer-dieline" fill="none">
+    <circle cx="33" cy="33" r="32.85" stroke="#00A8E8" stroke-width="0.2" stroke-dasharray="1 0.8" />
+    <circle cx="33" cy="33" r="30" stroke="#E63946" stroke-width="0.25" stroke-dasharray="1.4 0.9" />
+    <circle cx="33" cy="33" r="27" stroke="#2A9D8F" stroke-width="0.2" stroke-dasharray="0.8 0.8" />
+  </g>
+</svg>
