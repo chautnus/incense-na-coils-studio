@@ -250,6 +250,63 @@
       background: var(--accent);
       color: #fff;
     }
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+      margin-bottom: 20px;
+    }
+    .scorecard-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: left;
+    }
+    .scorecard-table th,
+    .scorecard-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #F0EBE1;
+      white-space: nowrap;
+    }
+    .scorecard-table th {
+      background: #FAF8F3;
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 700;
+    }
+    .scorecard-table tbody tr:last-child td { border-bottom: none; }
+    .scorecard-table tbody tr.row-avoid { background: #FDF7F6; color: #7A4B44; }
+    .scorecard-table tbody tr.row-top { background: #FAFDF9; }
+    .pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: #F4EFE6;
+      color: var(--ink);
+    }
+    .pill-good { background: #E7F3EC; color: #1E5E3A; }
+    .pill-warn { background: #FBEAE8; color: #8C3B2B; }
+    .quote-box {
+      background: #FAF8F3;
+      border-left: 3px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      font-size: 12.5px;
+      font-style: italic;
+      color: #3D3831;
+      margin: 8px 0 10px;
+    }
+    .ext-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
@@ -580,6 +637,227 @@
             <button class="kw-chip" type="button">cultivated aquilaria crassna agarwood</button>
             <button class="kw-chip" type="button">incense coils vs incense sticks</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="section-title">6. Etsy US Market Research &amp; Niche Scorecard (2026-12-12)</p>
+    <section id="etsyMarketResearch">
+      <div class="kw-toolbar">
+        <span class="note">Target: <strong>Etsy US (Physical Goods)</strong> • 10 seeds (4 done, 6 pending) • 120 Autocomplete results • 7 niches spied (Top 20 listings each, 140 total).</span>
+        <a class="btn ext-link" href="https://docs.google.com/spreadsheets/d/1r6n3hJzi6E_Z2Jr-M019mwEhP_udLb6eK_M0uQAJfd4/edit" target="_blank" rel="noopener noreferrer">Open Google Sheet (8 Tabs)</a>
+      </div>
+
+      <div class="research-grid">
+        <div class="panel">
+          <h3>Avoid Generic Hand-Rolled ($11.75–$12.00)</h3>
+          <ul>
+            <li><strong>High Demand, Locked Market:</strong> 131–142 reviews/30d, but <strong>14–19 / 20</strong> listings already have &gt;500 reviews.</li>
+            <li><strong>Extreme Concentration:</strong> <em>hand rolled incense cones</em> has only <strong>8 unique shops</strong> holding all 20 top spots.</li>
+            <li><strong>Margin Trap:</strong> $12 price point leaves too little margin for physical goods shipped to the US.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Agarwood Doubles Price &amp; Cuts Dominance</h3>
+          <ul>
+            <li><strong>2.2x Median Price:</strong> Shifting from <em>hand rolled incense sticks</em> ($11.75, 45% Bestseller/Star) to <em>agarwood incense sticks</em> lifts median price to <strong>$26.19</strong>.</li>
+            <li><strong>Strong Demand, Less Gatekeeping:</strong> 124 reviews/30d with Bestseller/Star share dropping to <strong>20%</strong>.</li>
+            <li><strong>Vietnamese Origin Edge:</strong> Authentic <em>Vietnamese Agarwood / Oud</em> directly beats cheap synthetic-dipped sticks.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Bundle Strategy: $32–$44 Target AOV</h3>
+          <ul>
+            <li><strong>Higher-Ticket Accessories:</strong> Holder &amp; burner niches average <strong>$30.50–$41.55</strong> with far fewer &gt;500-rev giants (1–7 / 20).</li>
+            <li><strong>Recommended Hero Offer:</strong> <em>Pure Vietnamese Agarwood Sticks (Low-Smoke) + Extra-Long Ash Catcher (10.5–11")</em>.</li>
+            <li><strong>Dual Advantage:</strong> Solves the #1 table-ash complaint while lifting AOV into the $32–$44 sweet spot.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="scorecard-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Keyword (Etsy US)</th>
+              <th>Score</th>
+              <th>Demand</th>
+              <th>Comp.</th>
+              <th>Opp.</th>
+              <th>Price Score</th>
+              <th>Median Price</th>
+              <th>Rev 30d</th>
+              <th>Unique Shops</th>
+              <th>&gt;500 Rev</th>
+              <th>Bestseller / Star</th>
+              <th>Autocomplete</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-top">
+              <td>1</td>
+              <td><strong>agarwood incense holder</strong></td>
+              <td><span class="pill pill-good">69</span></td>
+              <td>100%</td>
+              <td>80.0%</td>
+              <td>0%</td>
+              <td>100%</td>
+              <td><strong>$30.50</strong></td>
+              <td>91</td>
+              <td>16 / 20</td>
+              <td>4</td>
+              <td>20%</td>
+              <td>135</td>
+            </tr>
+            <tr class="row-top">
+              <td>2</td>
+              <td><strong>agarwood incense burner</strong></td>
+              <td><span class="pill pill-good">67</span></td>
+              <td>100%</td>
+              <td>74.5%</td>
+              <td>6.7%</td>
+              <td>89.9%</td>
+              <td><strong>$41.55</strong></td>
+              <td>88</td>
+              <td>14 / 20</td>
+              <td>1</td>
+              <td>35%</td>
+              <td>185</td>
+            </tr>
+            <tr class="row-top">
+              <td>3</td>
+              <td><strong>natural incense sticks holder</strong></td>
+              <td><span class="pill pill-good">67</span></td>
+              <td>100%</td>
+              <td>73.5%</td>
+              <td>6.7%</td>
+              <td>92.1%</td>
+              <td><strong>$40.11</strong></td>
+              <td>111</td>
+              <td>19 / 20</td>
+              <td>7</td>
+              <td>45%</td>
+              <td>195</td>
+            </tr>
+            <tr class="row-top">
+              <td>4</td>
+              <td><strong>agarwood incense sticks</strong></td>
+              <td><span class="pill pill-good">66</span></td>
+              <td>100%</td>
+              <td>71.8%</td>
+              <td>0%</td>
+              <td>100%</td>
+              <td><strong>$26.19</strong></td>
+              <td>124</td>
+              <td>15 / 20</td>
+              <td>9</td>
+              <td>20%</td>
+              <td>175</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>agarwood incense cones</td>
+              <td><span class="pill">65</span></td>
+              <td>87.5%</td>
+              <td>76.5%</td>
+              <td>6.7%</td>
+              <td>100%</td>
+              <td>$20.35</td>
+              <td>98</td>
+              <td>15 / 20</td>
+              <td>8</td>
+              <td>10%</td>
+              <td>75</td>
+            </tr>
+            <tr class="row-avoid">
+              <td>6</td>
+              <td>hand rolled incense sticks</td>
+              <td><span class="pill pill-warn">60</span></td>
+              <td>100%</td>
+              <td>52.8%</td>
+              <td>0%</td>
+              <td>100%</td>
+              <td>$11.75</td>
+              <td>142</td>
+              <td>13 / 20</td>
+              <td>14</td>
+              <td>45%</td>
+              <td>185</td>
+            </tr>
+            <tr class="row-avoid">
+              <td>7</td>
+              <td>hand rolled incense cones</td>
+              <td><span class="pill pill-warn">57</span></td>
+              <td>100%</td>
+              <td>45.3%</td>
+              <td>0%</td>
+              <td>100%</td>
+              <td>$12.00</td>
+              <td>131</td>
+              <td>8 / 20</td>
+              <td>19</td>
+              <td>20%</td>
+              <td>125</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="kw-toolbar note" style="margin-top:0; margin-bottom:24px;">
+        Technical note: <code>seo_score</code> reads 0 across all 7 niches because Etsy lazy-loaded tags (<code>top_tags_freq: []</code>) before extraction; true scores of top niches are higher. <code>hot_score</code>, <code>search_volume</code>, and <code>velocity_3m</code> are 0 (Etsy Autocomplete pipeline without DataForSEO).
+      </p>
+
+      <div class="research-grid">
+        <div class="panel">
+          <h3>Pain Point 1: Short Ash Catchers (3★)</h3>
+          <div class="quote-box">"[3★] The incense stick holder is not big enough in length to cover the incense stick which makes the ash fall on the table."</div>
+          <ul>
+            <li><strong>Source:</strong> <code>natural incense sticks holder</code></li>
+            <li><strong>Product USP:</strong> 10.5–11 inch (27–28 cm) extra-long tray with deep groove / optimal angle.</li>
+            <li><strong>Hero Image Callout:</strong> <code>"Zero Ash Mess — Extra-Long Ash Catcher"</code></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Pain Point 2: Synthetic "Oud" Distrust (2★)</h3>
+          <div class="quote-box">"[2★] Doesn't smell like oud not a bad scent but definitely not oud"</div>
+          <ul>
+            <li><strong>Source:</strong> <code>agarwood incense cones</code></li>
+            <li><strong>Product USP:</strong> 100% Pure Vietnamese Agarwood, zero synthetic fragrance oils.</li>
+            <li><strong>Copy Focus:</strong> Spell out natural wood notes—warm sweet, gentle, low-smoke indoor calm.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Pain Point 3: Unclear Scale &amp; Utility (1★)</h3>
+          <div class="quote-box">"[1★] Use less"</div>
+          <ul>
+            <li><strong>Source:</strong> <code>agarwood incense burner</code></li>
+            <li><strong>Product USP:</strong> Eliminate expectation mismatch before checkout.</li>
+            <li><strong>Visual Proof:</strong> Add in-hand scale photos + short burning demo video showing exact size &amp; ash capture.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="research-grid">
+        <div class="panel">
+          <h3>Pending Research_Queue Seeds (6 Left of 10)</h3>
+          <div class="keyword-group">
+            <button class="kw-chip" type="button">natural incense sticks</button>
+            <button class="kw-chip" type="button">herbal incense sticks</button>
+            <button class="kw-chip" type="button">sandalwood incense</button>
+            <button class="kw-chip" type="button">palo santo incense</button>
+            <button class="kw-chip" type="button">japanese incense</button>
+            <button class="kw-chip" type="button">incense sampler pack</button>
+            <button class="kw-chip" type="button">incense sticks gift</button>
+            <button class="kw-chip" type="button">incense stick holder</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Proposed Spy_Queue Round 2 (6 Candidates)</h3>
+          <ul>
+            <li><strong>Priority #1:</strong> <code>natural incense sticks set</code> (Autocomplete: 35, rank #1) — validate bundle/set pricing.</li>
+            <li><strong>Priority #2:</strong> <code>natural incense sticks handmade</code> (Autocomplete: 33, rank #2).</li>
+            <li><strong>Agarwood Extensions:</strong> <code>agarwood incense oil</code> (55), <code>agarwood incense powder</code> (35), <code>agarwood incense resin</code> (35), <code>hand rolled incense cones natural</code> (33).</li>
+          </ul>
         </div>
       </div>
     </section>
