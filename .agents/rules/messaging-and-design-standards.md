@@ -1,20 +1,20 @@
-# ZenCue — Quy Chuẩn Thông Điệp & Thiết Kế (User-First 5-Tier & 4-Axis Audit)
+# ZenCue — Quy Chuẩn Thông Điệp & Thiết Kế (Scent-First 5-Tier & 4-Axis Audit)
 
 > **Áp dụng bắt buộc** cho mọi lần viết mới, chỉnh sửa thông điệp (copywriting), hoặc thiết kế giao diện/bao bì/landing page trong dự án `c:\dev\Incense`.
 
 ---
 
-## 1. Kiến trúc Thông Điệp 5 Tầng (Đặt Người Dùng Lên Trước)
+## 1. Kiến trúc Thông Điệp 5 Tầng (Scent-First / Rare Wood Architecture)
 
-Mọi trang web, section, tờ rơi, hoặc mô tả sản phẩm **bắt buộc** đi theo đúng thứ tự từ **trải nghiệm bên trong người dùng** ra đến **cấu trúc vật lý & giao dịch**. Tuyệt đối không đưa thông số kỹ thuật hay cơ chế sản xuất lên trước cảm xúc và cảm quan người dùng.
+Mọi trang web, section, tờ rơi, hoặc mô tả sản phẩm **bắt buộc** đi theo đúng 5 tầng dưới đây — sử dụng ngôn ngữ khách hàng thật từ nghiên cứu Reddit & Etsy (`beautiful air`, `expensive clean wood scent`, `luxury hotel lobby scent`, `airy woody`, `clean minimalist`, `real Vietnamese oud`, `renter-friendly`), **100% khẳng định tích cực** và **cấm rò rỉ thông số kỹ thuật lên Tầng 1–3**.
 
-| Tầng | Trọng tâm | Câu hỏi người dùng | Quy tắc trình bày |
+| Tầng | Tên tầng | Câu hỏi khách hàng | Quy tắc trình bày & Giới hạn cấm |
 | :--- | :--- | :--- | :--- |
-| **Tầng 1 — Emotional Hook** | **Cảm xúc & Lời hứa cốt lõi** | *"Đốt lên tôi thấy tâm trí mình thế nào?"* | Dùng ngôn ngữ gợi trạng thái tinh thần (tĩnh lặng, thả lỏng, nhịp thở chậm). Chưa nói đến keo, đường kính que hay kỹ thuật ép. |
-| **Tầng 2 — Sensory Experience** | **Cảm nhận giác quan trong không gian** | *"Không khí trong phòng và mũi tôi cảm thấy ra sao?"* | Mô tả trải nghiệm hít thở, độ thoáng, độ ấm trước. **Không** dùng từ phủ định gây liên tưởng xấu (`never cloying`, `never heavy`). Nốt hương kỹ thuật (`Cedar`, `Oud`) chỉ làm tag nhỏ bên dưới. |
-| **Tầng 3 — Context & Clean Mechanism** | **Bối cảnh sống & Cơ chế tạo khác biệt** | *"Dùng lúc nào và tại sao nó sạch/dễ thở?"* | Gắn với khoảnh khắc thật (uống trà sáng, bàn làm việc, thư giãn tối). Giải thích cơ chế *vì sao ít khói*: không lõi tre, dáng que siêu mảnh chỉ dùng lượng keo thực vật tối thiểu vừa đủ định hình. |
-| **Tầng 4 — Craft & Product Specs** | **Tính năng hỗ trợ & Thông số kiểm chứng** | *"Đốt có gọn không? Thông số cụ thể là gì?"* | Khay gỗ nằm ngang (`Lay-Flat`), đệm carbon chống cháy thoáng khí (`Contained Ash`), đường kính que, thời gian cháy (15–20 phút), thành phần thực tế (`Aquilaria crassna`, `Litsea glutinosa` binder). |
-| **Tầng 5 — Offer & Transparency** | **Gói sản phẩm, Giá & Cam kết minh bạch** | *"Bao nhiêu tiền, gồm những gì, ship sao?"* | Rõ ràng giá CAD, số lượng que, phụ kiện đi kèm, chính sách ship & hỗ trợ. |
+| **Tầng 1 — Brand Hook** | **Tuyên ngôn Mùi hương & Không khí Đắt giá** | *"Mùi hương này mang lại cảm giác không gian như thế nào?"* | Đánh thẳng vào khao khát mùi gỗ trầm thật và không khí sang trọng (`Beautiful Air. Real Vietnamese Oud.`, `expensive clean wood scent`). **Cấm:** Thời gian cháy (`15 min`), `resinous`, `heartwood`, cơ chế (`no bamboo core`, `binder`), khay/tàn (`lay-flat`, `ash`), và mọi từ phủ định (`no`, `not`, `never`, `none`, `without`). |
+| **Tầng 2 — Scent Character & Notes** | **Chân dung Mùi hương & Nốt hương** | *"Mùi trầm này thơm thế nào trong phòng?"* | Mô tả mùi hương bằng từ vựng khách hàng thật (`true Vietnamese oud`, `luxury hotel lobby air`, `natural wood warmth`) kèm **Scent Profile** (*Clean Warm Wood • Dry Cedar • Subtle Sweet Oud*). **Cấm:** Từ sách giáo khoa (`resinous`, `heartwood`), giải thích cơ chế cháy, lõi tre, 15 phút, và từ phủ định. |
+| **Tầng 3 — Honest Origin & Ritual Moments** | **Nguồn gốc Minh bạch & Khoảnh khắc Sống** | *"Gỗ trầm đến từ đâu và hợp với những khoảnh khắc nào?"* | Khẳng định nguồn gốc *small-batch cultivated Vietnamese agarwood* minh bạch + 3 bối cảnh sống từ Reddit (`Desk Focus`, `Evening Wind-Down`, `Renter & Travel Friendly`). **Cấm:** Nhắc khay nằm ngang, tàn nhang, 15 phút, hay từ phủ định. |
+| **Tầng 4 — Craft & Technical Specs** | **Cấu tạo & Thông số Kỹ thuật** | *"Cấu tạo que ra sao, đốt thế nào, cháy bao lâu?"* | **Khu vực duy nhất chứa thông số kỹ thuật:** Que siêu mảnh không lõi (`Coreless, Low-Smoke Build`), *cultivated Vietnamese Aquilaria crassna* + *minimal natural Litsea glutinosa plant binder*, `13cm`, `~15–20 min burn`, khay gỗ nằm ngang (`Lay-Flat Wooden Box`) + đệm carbon chống cháy thoáng khí (`Porous Fireproof Mat`) giữ gọn tàn. |
+| **Tầng 5 — Offer & Transparency** | **Gói sản phẩm, Giá & Cam kết** | *"Bao nhiêu tiền, gồm những gì, ship sao?"* | Rõ ràng giá CAD, số lượng que, phụ kiện đi kèm, chính sách ship Canada & FAQ. |
 
 ---
 
@@ -23,17 +23,17 @@ Mọi trang web, section, tờ rơi, hoặc mô tả sản phẩm **bắt buộc
 Mỗi thông điệp hoặc khối thiết kế trước khi đưa vào sử dụng phải tự kiểm tra qua 4 trục sau:
 
 ### Trục 1: Pháp lý (Legal & Advertising Compliance — US/Canada/FTC)
-- **CẤM dùng từ tuyệt đối hóa:** `100% pure`, `nothing else`, `zero smoke` / `smokeless`, `zero ash mess` (khi dùng như cam kết tuyệt đối), `chemical-free`, `100% bamboo-free` (nếu có rủi ro diễn giải; ưu tiên `no bamboo core` / `coreless`).
-- **CẤM so sánh vơ đũa không có số liệu:** Không viết `Most stick incense burns...`. Thay bằng `Conventional bamboo-core incense...` (nhang lõi tre thông thường).
-- **CẤM lạm dụng chữ `New` (`New technology`):** Theo quy định FTC, "New" chỉ hợp lệ trong thời gian giới hạn (~6 tháng) và phải chứng minh cải tiến chức năng. Thay bằng mô tả cấu trúc thật: `precision-formed ultra-slim stick`, `minimal plant binder`.
-- **So sánh khói (`less smoke`):** Luôn gắn ngữ cảnh so sánh vật lý rõ ràng (ví dụ: *ít khói hơn so với nhang lõi tre dày truyền thống* nhờ không có lõi tre và đường kính que mảnh).
+- **CẤM dùng từ tuyệt đối hóa:** `100% pure`, `nothing else`, `zero smoke` / `smokeless`, `zero ash mess`, `chemical-free`.
+- **CẤM so sánh vơ đũa không có số liệu:** Không viết `Most stick incense...`.
+- **CẤM lạm dụng chữ `New` (`New technology`):** Dùng mô tả cấu trúc thật (`ultra-slim coreless stick`, `minimal natural plant binder`).
 
-### Trục 2: Marketing & Định vị (Positioning)
-- **Benefit-First, Mechanism-Second:** Khách hàng mua sự bình yên và không gian sạch, không mua "lượng keo ít". Luôn nối cơ chế kỹ thuật với lợi ích cảm nhận được.
-- **Khẳng định tích cực (Positive Framing):** Thay `never cloying, never heavy` bằng `clear, light, and restorative` hoặc `gentle enough for daily indoor rituals`.
+### Trục 2: Marketing & Định vị (Positive Framing & VOC-First)
+- **100% Khẳng định Tích cực (Zero Negative Framing):** Tuyệt đối không dùng từ phủ định (`no`, `not`, `never`, `none`, `without`, `instead of`) và không nhắc hình ảnh tiêu cực (`burning plywood`, `head-shop smoke`, `cheap perfume`, `fake`, `mess`, `ash falling`) trong thông điệp marketing.
+- **Ngôn ngữ Khách hàng Thật (Reddit & Etsy VOC):** Ưu tiên từ khách hàng thực sự gõ và tìm (`beautiful air`, `expensive clean wood scent`, `luxury hotel lobby scent`, `airy woody`, `clean minimalist`, `real Vietnamese oud`, `renter-friendly`). Loại bỏ từ sách giáo khoa (`resinous`, `heartwood`).
+- **Tách rạch ròi Marketing vs. Specs:** Không bao giờ đưa thời gian đốt (`15 minutes`), cấu tạo lõi, hay cơ chế khay lên Tầng 1–3.
 
 ### Trục 3: Cảm nhận giác quan (Sensory)
-- Mô tả cụ thể cảm giác vật lý khi hít thở: không khí nhẹ, ấm áp, mùi gỗ tự nhiên tan chậm trong phòng — tách biệt khỏi dòng tag nốt hương kỹ thuật.
+- Mô tả trực tiếp cảm giác mùi gỗ trầm ấm, thoáng, thanh sạch trong không gian sống hiện đại.
 
-### Trục 4: Cảm xúc người dùng (Emotional)
-- Đặt người dùng làm chủ thể: họ đang ngồi ở đâu (bàn làm việc, góc trà, phòng ngủ), vừa trải qua điều gì (sau một ngày nhiều màn hình/ồn ào), và nén nhang giúp họ chuyển sang trạng thái nào.
+### Trục 4: Cảm xúc & Bối cảnh người dùng (Emotional & Context)
+- Neo vào không gian thật của khách Bắc Mỹ: bàn làm việc tập trung (`Desk Focus`), thư giãn buổi tối (`Evening Wind-Down`), căn hộ thuê & khách sạn (`Renter & Travel Friendly`).
