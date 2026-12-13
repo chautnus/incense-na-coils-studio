@@ -307,6 +307,120 @@
       gap: 6px;
       text-decoration: none;
     }
+    .tab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 243, 236, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .tab-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .edit-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    [data-editable-key] {
+      outline: none;
+      border-radius: 6px;
+      transition: background 0.15s ease, box-shadow 0.15s ease;
+    }
+    [data-editable-key]:hover {
+      background: rgba(140, 59, 43, 0.04);
+    }
+    [data-editable-key]:focus {
+      background: #FFFDF9;
+      box-shadow: 0 0 0 2px rgba(140, 59, 43, 0.25);
+    }
+    .listing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    .listing-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #F0EBE1;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    .listing-head h3 { margin: 0; font-size: 16px; }
+    .listing-field { margin-bottom: 14px; }
+    .listing-field-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+    }
+    .listing-box {
+      background: #FAF8F3;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      white-space: pre-wrap;
+    }
+    .letter-box {
+      background: #FAF8F3;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      white-space: pre-wrap;
+      margin-top: 8px;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: #FAF8F3;
+      border: 1px solid var(--border);
+    }
   </style>
 </head>
 <body>
@@ -329,10 +443,27 @@
       <label>
         <input id="dielineToggle" type="checkbox" checked /> Show Dieline (Bleed/Trim/Safe)
       </label>
+      <a class="btn btn-primary ext-link" href="../store/index.html" target="_blank" rel="noopener noreferrer">Open Customer Storefront (/store/)</a>
     </div>
   </header>
 
+  <nav class="tab-bar" aria-label="Launch Hub Stages">
+    <div class="tab-list" role="tablist">
+      <button class="tab-btn active" type="button" data-tab="tab-idea">1. Ý tưởng &amp; Nghiên cứu</button>
+      <button class="tab-btn" type="button" data-tab="tab-launch">2. Kế hoạch Tung hàng</button>
+      <button class="tab-btn" type="button" data-tab="tab-marketing">3. Marketing (Nhãn hiệu &amp; Thư)</button>
+      <button class="tab-btn" type="button" data-tab="tab-listings">4. Etsy Listings (3 SKU)</button>
+      <button class="tab-btn" type="button" data-tab="tab-studio">5. Bao bì &amp; SVG Studio</button>
+    </div>
+    <div class="edit-tools">
+      <span id="saveStatus">Editable inline (auto-saved)</span>
+      <button class="btn" id="exportEditsBtn" type="button">Export JSON</button>
+      <button class="btn" id="resetEditsBtn" type="button">Reset</button>
+    </div>
+  </nav>
+
   <main>
+    <div class="tab-panel" id="tab-studio-wrap" data-tab-panel="tab-studio">
     <p class="section-title">1. Round Box SVG Designs (3 Front Lid Concepts + 1 North America Compliance Base)</p>
     <section class="grid" id="svgGrid">
       <article class="card">
@@ -551,6 +682,29 @@
         <div class="cap">Concept 02 Mockup — Sumi Charcoal Ø60mm Round Box + Brass Holder</div>
       </div>
     </section>
+    </div>
+
+    <div class="tab-panel" id="tab-marketing-wrap" data-tab-panel="tab-marketing">
+    <p class="section-title">A. Nhãn hiệu (Brand Identity &amp; Positioning — ZenCue)</p>
+    <section class="research-grid">
+      <div class="panel" data-editable-key="mkt_brand_voice" contenteditable="true">
+        <h3>Brand Voice &amp; Visual Rules</h3>
+        <ul>
+          <li><strong>Brand Name:</strong> <strong>ZenCue</strong> — <em>Pocket-Sized Quiet Luxury.</em></li>
+          <li><strong>Tone:</strong> Calm, architectural, transparent (no hippie/head-shop clichés, no synthetic perfume hype).</li>
+          <li><strong>Palette:</strong> Kinari Washi (<code>#F4EFE6</code>), Sumi Charcoal (<code>#1F1D1A</code>), Vermilion Seal (<code>#8C3B2B</code>).</li>
+          <li><strong>Hero Visual Hook:</strong> Stick resting flat on black fireproof carbon-felt mat inside wooden box (<code>"ZERO ASH MESS • LAY-FLAT BURN"</code>).</li>
+        </ul>
+      </div>
+      <div class="panel" data-editable-key="mkt_brand_usp" contenteditable="true">
+        <h3>3 Core Brand Pillars (Copy-Ready)</h3>
+        <ul>
+          <li><strong>1. Lay-Flat Zero-Ash System:</strong> Porous fireproof mat catches 100% of ash directly underneath—no upright hole mismatch, no table mess.</li>
+          <li><strong>2. 100% Pure Vietnamese Agarwood:</strong> Cultivated <em>Aquilaria crassna</em> + natural Makko binder. Zero bamboo core, zero synthetic dips, low smoke.</li>
+          <li><strong>3. Compact 15–20 Min Reset:</strong> 13cm coreless sticks (20/box, ~100g total) built for apartments, hotel desks, and smoke-alarm-sensitive spaces.</li>
+        </ul>
+      </div>
+    </section>
 
     <p class="section-title">4. ZenCue Brand Messaging &amp; Reddit Research Insights (608 Posts &amp; Comments)</p>
     <section class="research-grid" id="zencueMessaging">
@@ -641,6 +795,52 @@
       </div>
     </section>
 
+    <p class="section-title">B. Thư gửi khách hàng &amp; Mẫu tương tác (Customer Letters — Editable)</p>
+    <section class="research-grid">
+      <div class="panel">
+        <div class="listing-field-head">
+          <span>1. Thank-You Insert Card (Bỏ trong hộp)</span>
+          <button class="btn copy-block-btn" type="button" data-copy-target="letter_insert">Copy</button>
+        </div>
+        <div class="letter-box" id="letter_insert" data-editable-key="letter_insert" contenteditable="true">Thank you for choosing ZenCue.
+
+Your kit was handcrafted with 100% pure Vietnamese Agarwood (Aquilaria crassna)—bamboo-free, undipped, and low-smoke.
+
+HOW TO BURN (ZERO ASH MESS):
+1. Place the black fireproof mat inside your wooden tray.
+2. Light the tip of one 13cm coreless stick, gently blow out the flame, and lay it flat on the mat.
+3. Enjoy a calm 15–20 minute wood-air reset. Empty cool ash anytime.
+
+Questions or feedback? Message us on Etsy anytime—we read every note.
+— ZenCue (Canada)</div>
+      </div>
+      <div class="panel">
+        <div class="listing-field-head">
+          <span>2. Etsy Follow-Up Xin Review (Sau giao 3–5 ngày)</span>
+          <button class="btn copy-block-btn" type="button" data-copy-target="letter_review">Copy</button>
+        </div>
+        <div class="letter-box" id="letter_review" data-editable-key="letter_review" contenteditable="true">Hi [First Name],
+
+Hope your ZenCue Lay-Flat Agarwood Kit arrived safely!
+
+Since these are bamboo-free Vietnamese agarwood sticks, the scent is meant to be subtle, warm, and clean—never overpowering or smoky. Just remember to lay the stick flat directly on the black fireproof mat so it gets airflow underneath and catches all the ash.
+
+If you enjoyed your first burn, a quick photo review on Etsy helps our small Canadian shop grow more than you know. Thank you for supporting us!
+
+Warmly,
+ZenCue</div>
+      </div>
+      <div class="panel">
+        <div class="listing-field-head">
+          <span>3. Bài chia sẻ 0đ (Reddit / r/Incense / Social)</span>
+          <button class="btn copy-block-btn" type="button" data-copy-target="letter_social">Copy</button>
+        </div>
+        <div class="letter-box" id="letter_social" data-editable-key="letter_social" contenteditable="true">Switched to burning bamboo-free Vietnamese agarwood sticks horizontally on a porous carbon-felt mat—honestly solved two headaches at once: zero ash falling past short upright holders, and no "burning plywood" bamboo smoke in my apartment. Each 13cm stick gives a clean ~15–20 min reset without triggering sensitive air sensors.</div>
+      </div>
+    </section>
+    </div>
+
+    <div class="tab-panel active" id="tab-idea-wrap" data-tab-panel="tab-idea">
     <p class="section-title">6. Etsy US Market Research &amp; Niche Scorecard (2026-12-12)</p>
     <section id="etsyMarketResearch">
       <div class="kw-toolbar">
@@ -895,9 +1095,330 @@
         </div>
       </div>
     </section>
+    </div>
+
+    <div class="tab-panel" id="tab-launch-wrap" data-tab-panel="tab-launch">
+      <p class="section-title">A. Bảng Giá Bán &amp; Biên Lợi Nhuận Đề Xuất (Etsy Canada • Ship Thủ Công • Ngân Sách 0đ)</p>
+      <p class="kw-toolbar note" style="margin-top:0; margin-bottom:12px;">
+        Thông số gốc: Que trầm không tăm <strong>13cm</strong> (<strong>20 que/hộp</strong>), hộp giấy cứng + khay đốt gỗ + đệm chống cháy, tổng trọng lượng ~<strong>100g</strong>. Chi phí cứng: Giá vốn <strong>$10 CAD</strong> + Ship tối đa <strong>$15 CAD</strong> = <strong>$25 CAD</strong>. Điểm hòa vốn: <strong>$28.21 CAD</strong>.
+      </p>
+      <div class="table-wrap">
+        <table class="scorecard-table">
+          <thead>
+            <tr>
+              <th>Phương án / SKU</th>
+              <th>Giá bán đề xuất (CAD)</th>
+              <th>Phí Etsy (~9.5% + $0.53)</th>
+              <th>Vốn + Ship</th>
+              <th>Lãi ròng / đơn</th>
+              <th>Biên ròng</th>
+              <th>Vai trò chiến lược</th>
+            </tr>
+          </thead>
+          <tbody data-editable-key="launch_pricing_table" contenteditable="true">
+            <tr>
+              <td><strong>Test / Review Price</strong></td>
+              <td>$39.00 Free Ship ($29 + $10)</td>
+              <td>$4.24</td>
+              <td>$25.00</td>
+              <td><strong>+$9.76 CAD</strong></td>
+              <td>25.0%</td>
+              <td>Kéo 5–10 đơn &amp; review 5★ đầu tiên</td>
+            </tr>
+            <tr class="row-top">
+              <td><strong>Hero Kit (Khuyến nghị)</strong></td>
+              <td><strong>$45.00 Free Ship</strong> ($35 + $10)</td>
+              <td>$4.81</td>
+              <td>$25.00</td>
+              <td><strong>+$15.19 CAD</strong></td>
+              <td><strong>33.8%</strong></td>
+              <td>Điểm ngọt cho bộ 20 que + khay gỗ + đệm</td>
+            </tr>
+            <tr>
+              <td><strong>Refill Pack (20 sticks + mat)</strong></td>
+              <td><strong>$27.00 Free Ship</strong></td>
+              <td>$3.10</td>
+              <td>~$10–$14 (mỏng ≤2cm)</td>
+              <td><strong>+$9.90 – $13.90 CAD</strong></td>
+              <td>36–51%</td>
+              <td>Bán lặp lại cho khách cũ / phễu giá mềm</td>
+            </tr>
+            <tr>
+              <td><strong>Gift / Couple Bundle (2x)</strong></td>
+              <td><strong>$79.00 Free Ship</strong></td>
+              <td>$8.04</td>
+              <td>~$35.00</td>
+              <td><strong>+$35.96 CAD</strong></td>
+              <td><strong>45.5%</strong></td>
+              <td>Tối ưu AOV &amp; quà tặng</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="section-title">B. Bảng Kế Hoạch Tung Hàng 4 Tuần (Editable Checklist)</p>
+      <div class="table-wrap">
+        <table class="scorecard-table">
+          <thead>
+            <tr>
+              <th>Giai đoạn</th>
+              <th>Hạng mục thực thi</th>
+              <th>Kênh / Công cụ</th>
+              <th>Mục tiêu / KPI</th>
+              <th>Trạng thái</th>
+            </tr>
+          </thead>
+          <tbody data-editable-key="launch_roadmap_table" contenteditable="true">
+            <tr>
+              <td><strong>Tuần 1: Setup Store</strong></td>
+              <td>Cấu hình Shop ZenCue Etsy Canada (tiền tệ CAD, tắt Offsite Ads dưới $10k, bật Free Ship Canada)</td>
+              <td>Etsy Shop Manager</td>
+              <td>Store live + 3 listings</td>
+              <td><span class="status-pill">Todo</span></td>
+            </tr>
+            <tr>
+              <td><strong>Tuần 1: Visuals</strong></td>
+              <td>Chụp 5–7 ảnh (đốt nằm ngang, cầm tay đo size, flat-lay 3 món) + 1 video 15s</td>
+              <td>Điện thoại + Ánh sáng tự nhiên</td>
+              <td>Đủ bộ ảnh + video listing</td>
+              <td><span class="status-pill">Todo</span></td>
+            </tr>
+            <tr>
+              <td><strong>Tuần 2: Social Proof</strong></td>
+              <td>Mời người quen tại Canada đặt qua Etsy (mức test $39 hoặc coupon 15%) để lấy 3–5 review ảnh thật</td>
+              <td>Etsy + Customer Storefront</td>
+              <td>3–5 reviews 5★</td>
+              <td><span class="status-pill">Todo</span></td>
+            </tr>
+            <tr>
+              <td><strong>Tuần 3–4: 0đ Traffic</strong></td>
+              <td>Đăng bài chia sẻ thật trên Reddit (r/Incense, r/BuyCanadian) + Reels/Shorts đốt nằm không rơi tàn</td>
+              <td>Reddit, Reels, TikTok</td>
+              <td>10 đơn nội địa CA</td>
+              <td><span class="status-pill">Todo</span></td>
+            </tr>
+            <tr>
+              <td><strong>Pha 2: Mở US</strong></td>
+              <td>Bật ship United States (dùng Chit Chats / Stallion Express để giữ cước &lt;$10 CAD có tracking)</td>
+              <td>Chit Chats / Etsy US</td>
+              <td>Mở bán toàn Bắc Mỹ</td>
+              <td><span class="status-pill">Planned</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-listings-wrap" data-tab-panel="tab-listings">
+      <p class="section-title">3 Etsy Canada Listings Chuẩn SEO (Sẵn Sàng Copy-Paste &amp; Chỉnh Sửa Trực Tiếp)</p>
+
+      <article class="listing-card">
+        <div class="listing-head">
+          <h3>Listing 1 (Hero): Lay-Flat Agarwood Incense Kit — Sticks + Wooden Burner &amp; Mat</h3>
+          <span class="pill pill-good">Đề xuất: $45.00 CAD (Free Shipping CA)</span>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Title (129 / 140 chars)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l1_title">Copy Title</button>
+          </div>
+          <div class="listing-box" id="l1_title" data-editable-key="l1_title" contenteditable="true">Lay-Flat Agarwood Incense Kit | 20 Bamboo-Free Vietnamese Oud Sticks &amp; Wooden Ash Catcher Box with Fireproof Mat | Low Smoke</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>13 Etsy Tags (≤20 chars each — comma separated)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l1_tags">Copy 13 Tags</button>
+          </div>
+          <div class="listing-box" id="l1_tags" data-editable-key="l1_tags" contenteditable="true">agarwood incense, incense burner box, lay flat incense, bamboo free incense, coreless incense, vietnamese agarwood, low smoke incense, oud incense sticks, wooden ash catcher, zero ash incense, travel incense kit, meditation gift, non toxic incense</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Description</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l1_desc">Copy Description</button>
+          </div>
+          <div class="listing-box" id="l1_desc" data-editable-key="l1_desc" contenteditable="true">Zero Ash Mess. Pure Vietnamese Agarwood. Designed for Clean Indoor Calm.
+
+Tired of upright incense holders that drop ash onto your desk or snap thin coreless sticks? ZenCue replaces the traditional vertical hole with a breathable, lay-flat wooden burner lined with a porous fireproof carbon-felt mat. Simply light a stick, lay it flat, and enjoy a clean 15–20 minute reset—with 100% of the ash staying inside the tray.
+
+WHAT'S INCLUDED:
+• 20x Pure Vietnamese Agarwood Coreless Sticks (13cm / 5.1" each, ~15–20 min burn time)
+• 1x Handcrafted Wooden Lay-Flat Burner Box
+• 1x Porous Fireproof Carbon-Felt Ash Mat (lets air circulate underneath for a complete burn)
+• 1x Rigid Gift-Ready Box + Care &amp; Burn Guide (~100g total kit weight)
+
+WHY ZENCUE:
+• 100% Cultivated Vietnamese Agarwood (Aquilaria crassna) + natural botanical binder
+• Bamboo-Free &amp; Undipped: No "burning plywood" smell, no synthetic fragrance oils, gentle low smoke
+• Apartment &amp; Desk Friendly: Subtle, warm woody oud aroma ideal for focus, tea rituals, and evening wind-down
+
+Ships carefully packed from Canada.</div>
+        </div>
+      </article>
+
+      <article class="listing-card">
+        <div class="listing-head">
+          <h3>Listing 2 (Refill): 20 Pure Vietnamese Coreless Agarwood Sticks + Spare Fireproof Mat</h3>
+          <span class="pill">Đề xuất: $27.00 CAD (Free Shipping CA)</span>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Title (122 / 140 chars)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l2_title">Copy Title</button>
+          </div>
+          <div class="listing-box" id="l2_title" data-editable-key="l2_title" contenteditable="true">Pure Vietnamese Agarwood Incense Sticks Refill | 20 Bamboo-Free Coreless Sticks 13cm + Fireproof Mat | Low Smoke Natural Oud</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>13 Etsy Tags (≤20 chars each — comma separated)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l2_tags">Copy 13 Tags</button>
+          </div>
+          <div class="listing-box" id="l2_tags" data-editable-key="l2_tags" contenteditable="true">agarwood sticks, incense refill, coreless incense, bamboo free sticks, vietnamese oud, low smoke incense, natural wood incense, pure agarwood, japanese style stick, fireproof incense, meditation incense, clean burn incense, aquilaria crassna</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Description</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l2_desc">Copy Description</button>
+          </div>
+          <div class="listing-box" id="l2_desc" data-editable-key="l2_desc" contenteditable="true">Refill Pack for Your Lay-Flat Incense Box — Pure Vietnamese Agarwood, Zero Bamboo Core.
+
+Crafted from cultivated Vietnamese Aquilaria crassna wood powder and natural plant binder, ZenCue coreless sticks deliver a warm, refined oud aroma without the harsh smoke or chemical aftertaste of dipped bamboo sticks.
+
+WHAT'S INCLUDED:
+• 20x Coreless Agarwood Sticks (13cm / 5.1", ~15–20 min burn per stick)
+• 1x Replacement Fireproof Carbon-Felt Mat (fits standard lay-flat incense boxes)
+• Protective rigid kraft box
+
+HOW TO USE:
+Lay the stick flat on the included fireproof mat inside any heat-resistant tray or wooden burner box. The porous mat allows oxygen underneath so the stick burns cleanly from tip to end.
+
+Ships from Canada.</div>
+        </div>
+      </article>
+
+      <article class="listing-card">
+        <div class="listing-head">
+          <h3>Listing 3 (Gift / Couple Set): 2x Kits Bundle (40 Sticks + Wooden Burner &amp; 2 Mats)</h3>
+          <span class="pill pill-good">Đề xuất: $79.00 CAD (Free Shipping CA)</span>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Title (128 / 140 chars)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l3_title">Copy Title</button>
+          </div>
+          <div class="listing-box" id="l3_title" data-editable-key="l3_title" contenteditable="true">Agarwood Incense Gift Set | 40 Pure Vietnamese Coreless Sticks + Wooden Lay-Flat Burner &amp; 2 Fireproof Mats | Mindful Home Gift</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>13 Etsy Tags (≤20 chars each — comma separated)</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l3_tags">Copy 13 Tags</button>
+          </div>
+          <div class="listing-box" id="l3_tags" data-editable-key="l3_tags" contenteditable="true">incense gift set, agarwood gift box, natural incense set, wooden burner set, oud incense gift, housewarming gift, mindfulness gift, yoga studio gift, bamboo free incense, lay flat burner, zero ash incense, vietnamese agarwood, slow living gift</div>
+        </div>
+        <div class="listing-field">
+          <div class="listing-field-head">
+            <span>Description</span>
+            <button class="btn copy-block-btn" type="button" data-copy-target="l3_desc">Copy Description</button>
+          </div>
+          <div class="listing-box" id="l3_desc" data-editable-key="l3_desc" contenteditable="true">The Complete Quiet Luxury Ritual — Double Supply &amp; Zero-Mess Wooden Burner.
+
+Designed as an effortless, ready-to-burn gift for mindfulness lovers, home offices, and minimalist spaces. Combines our handcrafted wooden lay-flat burner with 40 pure Vietnamese agarwood sticks and 2 fireproof mats for months of clean, low-smoke rituals.
+
+WHAT'S INCLUDED:
+• 40x Pure Vietnamese Agarwood Coreless Sticks (2 boxes of 20, 13cm each)
+• 1x Handcrafted Wooden Lay-Flat Burner Box
+• 2x Porous Fireproof Carbon-Felt Ash Mats
+• Gift-ready rigid packaging + Burn Ritual Guide
+
+GIFT NOTE AVAILABLE:
+Add a complimentary personalized message at checkout and we will include it on a minimalist card inside the box.
+
+Ships tracked from Canada.</div>
+        </div>
+      </article>
+    </div>
   </main>
 
   <script>
+    const STORAGE_KEY = 'zencue_hub_edits_v1';
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('[data-tab-panel]');
+    const saveStatus = document.getElementById('saveStatus');
+
+    const activateTab = (tabId) => {
+      tabButtons.forEach((btn) => btn.classList.toggle('active', btn.dataset.tab === tabId));
+      tabPanels.forEach((panel) => panel.classList.toggle('active', panel.dataset.tabPanel === tabId));
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + tabId);
+      }
+    };
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+    });
+
+    const initialHash = window.location.hash.replace('#', '');
+    if (initialHash && document.querySelector(`[data-tab-panel="${initialHash}"]`)) {
+      activateTab(initialHash);
+    }
+
+    const loadEdits = () => {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        document.querySelectorAll('[data-editable-key]').forEach((el) => {
+          const key = el.getAttribute('data-editable-key');
+          if (saved[key] !== undefined) {
+            el.innerHTML = saved[key];
+          }
+        });
+      } catch (e) {
+        console.warn('Could not load saved edits', e);
+      }
+    };
+
+    const saveEdits = () => {
+      const payload = {};
+      document.querySelectorAll('[data-editable-key]').forEach((el) => {
+        payload[el.getAttribute('data-editable-key')] = el.innerHTML;
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      if (saveStatus) {
+        saveStatus.textContent = 'Saved ' + new Date().toLocaleTimeString();
+      }
+    };
+
+    document.querySelectorAll('[data-editable-key]').forEach((el) => {
+      el.addEventListener('input', saveEdits);
+    });
+
+    const exportEditsBtn = document.getElementById('exportEditsBtn');
+    if (exportEditsBtn) {
+      exportEditsBtn.addEventListener('click', () => {
+        const data = {};
+        document.querySelectorAll('[data-editable-key]').forEach((el) => {
+          data[el.getAttribute('data-editable-key')] = el.innerText.trim();
+        });
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'zencue-launch-hub-backup.json';
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+    }
+
+    const resetEditsBtn = document.getElementById('resetEditsBtn');
+    if (resetEditsBtn) {
+      resetEditsBtn.addEventListener('click', () => {
+        if (confirm('Reset all inline edits back to defaults?')) {
+          localStorage.removeItem(STORAGE_KEY);
+          location.reload();
+        }
+      });
+    }
+
+    loadEdits();
+
     const brandInput = document.getElementById('brandInput');
     const scaleSelect = document.getElementById('scaleSelect');
     const dielineToggle = document.getElementById('dielineToggle');
@@ -963,6 +1484,17 @@
         setTimeout(() => { copyAllBtn.textContent = prev; }, 1400);
       });
     }
+
+    document.querySelectorAll('.copy-block-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const target = document.getElementById(btn.getAttribute('data-copy-target'));
+        if (!target) return;
+        await copyText(target.innerText.trim());
+        const prev = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = prev; }, 1200);
+      });
+    });
   </script>
 </body>
 </html>
