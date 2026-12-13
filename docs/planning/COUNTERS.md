@@ -1,8 +1,8 @@
 # Planning Counters
 
 ```yaml
-feature_seq: 2
-story_seq: 8
-task_seq: 14
-adr_seq: 2
+feature_seq: 3
+story_seq: 11
+task_seq: 17
+adr_seq: 3
 ```
