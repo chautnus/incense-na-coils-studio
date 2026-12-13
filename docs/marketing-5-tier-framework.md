@@ -8,8 +8,8 @@
 
 | Tầng | Trọng tâm | Thông điệp cốt lõi (Chuẩn hóa & An toàn pháp lý) | Mục tiêu tâm lý |
 |---|---|---|---|
-| **Tầng 1 (Emotional Hook)** | **Cảm xúc & Lời hứa tinh thần** | *Real Vietnamese Agarwood. Fifteen Quiet Minutes.* | Chạm vào nhu cầu nghỉ ngơi, khẳng định ngay giá trị Trầm hương Việt Nam thật. |
-| **Tầng 2 (Sensory Experience)** | **Cảm nhận giác quan của người dùng** | Tách 3 chiều không trùng lặp: **1. True Agarwood Depth** (*Real Vietnamese agarwood—warm, resinous depth with a soft, natural sweetness.*), **2. Clear, Breathable Air** (*Slim coreless sticks release far less smoke than thick bamboo incense—keeping your space fresh and comfortable.*), **3. Fifteen Quiet Minutes** (*Each stick burns for 15–20 minutes—long enough to mark a calm transition between deep work and evening rest.*). (Đẩy nốt hương kỹ thuật *Warm Resinous Wood • Dry Cedar • Subtle Honeyed Oud* xuống Tầng 4). | Nêu bật rõ **Vietnamese Agarwood**, độ thoáng không khí cho không gian người dùng và nhịp nghỉ 15 phút — không sáo rỗng, không từ phủ định. |
+| **Tầng 1 (Emotional Hook)** | **Cảm xúc & Lời hứa tinh thần** | *Fifteen quiet minutes. Real Vietnamese agarwood.* — *Light a stick. Watch a thin curl of warm Vietnamese agarwood rise and quiet your space—with the ash resting neatly in the box.* | Đặt hành động & hình ảnh người dùng lên đầu bằng từ ngữ đơn giản, gợi hình, nêu bật Trầm hương Việt Nam. |
+| **Tầng 2 (Sensory Experience)** | **Cảm nhận giác quan của người dùng** | Tách 3 chiều không trùng lặp: **1. Real Vietnamese Agarwood** (*Warm wood, deep resin, and a soft trace of honey—earthy and rich from the first spark.*), **2. Light, Clear Air** (*A slim stick with no bamboo core leaves far less smoke—your space stays fresh and easy to breathe.*), **3. Fifteen Quiet Minutes** (*Long enough for a slow cup of tea, a chapter of a book, or a breath between meetings.*). (Đẩy nốt hương kỹ thuật *Warm Resinous Wood • Dry Cedar • Subtle Honeyed Oud* xuống Tầng 4). | Đơn giản, gợi hình ảnh thật (tia lửa đầu tiên, tách trà, trang sách), không lặp ý, không từ phủ định. |
 | **Tầng 3 (Context & Clean Mechanism)** | **Bối cảnh sống & Cơ chế ít keo / không lõi tre** | *No bamboo core. Ultra-slim sticks crafted with just enough botanical binder to hold their form—releasing less smoke than thick bamboo-core sticks so the wood aroma stays gentle and clear.* Hợp uống trà, làm việc sâu, đọc sách. | Giúp khách hình dung khoảnh khắc dùng hằng ngày và hiểu *vì sao* nó dễ thở mà không vi phạm tuyên bố tuyệt đối. |
 | **Tầng 4 (Craft & Specs)** | **Tính năng hỗ trợ (Lay-Flat) & Thông số kỹ thuật** | *Lay-Flat Wooden Burner + Breathable Fireproof Mat — Contained Ash, Clean Desk.* Thành phần: Cultivated Vietnamese *Aquilaria crassna* heartwood + natural *Litsea glutinosa* binder. Nốt hương: *Warm Resinous Wood • Dry Cedar • Subtle Honeyed Oud*. | Xóa bỏ phiền toái rơi tàn và cung cấp thông số minh bạch cho khách hàng lý tính. |
 | **Tầng 5 (Offer & Transparency)** | **Gói sản phẩm, Giá CAD & Cam kết** | `20 Coreless Sticks (13cm) + Wooden Box + Fireproof Mat`, Free Ship Canada. | Chốt đơn nhanh gọn, minh bạch. |
@@ -46,8 +46,8 @@
 ---
 
 ## 5. Nội dung Tờ rơi (Marketing Flyer — Khổ A5 / Postcard)
-- **Headline (Tầng 1):** *Real Vietnamese Agarwood. Fifteen Quiet Minutes.*
-- **Sensory Subhead (Tầng 2):** *True Vietnamese agarwood for your space—warm, resinous depth with a soft, natural sweetness and clear indoor air.*
+- **Headline (Tầng 1):** *Fifteen quiet minutes. Real Vietnamese agarwood.*
+- **Sensory Subhead (Tầng 2):** *Light a stick. Watch a thin curl of warm Vietnamese agarwood rise and quiet your space—warm wood, deep resin, and a soft trace of honey.*
 - **3 Khoảnh khắc (Tầng 3):** Morning Tea & Focus • Apartment-Friendly Calm • Evening Unwind.
 - **Điểm tinh tế (Tầng 4):** *Includes Handcrafted Wooden Lay-Flat Burner & Fireproof Mat — Contained Ash, Clean Desk.*
 - **CTA (Tầng 5):** *Scan QR / Visit ZenCue Storefront — Starting at $27 CAD (Free Shipping in Canada).*
