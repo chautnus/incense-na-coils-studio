@@ -1,4 +1,4 @@
-# ZenCue — Chiến Dịch Marketing 4P + Packaging & Proof (Bắc Mỹ: US & Canada)
+# Zenlo — Chiến Dịch Marketing 4P + Packaging & Proof (Bắc Mỹ: US & Canada)
 
 > **Cơ sở dữ liệu:** Kết hợp **4 Thông điệp chốt của Founder** + **Nghiên cứu 295 SP / 131 Shop / 808 Reviews Etsy** (`preview/index.html` Tab 6).
 
@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | **Định dạng** | 24 khoanh trầm không tăm (`Ø32mm` coil, ~25 phút/khoanh) | 20 que trầm siêu mảnh không tăm (`130mm`, ~15–20 phút/que) |
 | **Thành phần (Trụ cột 1)** | Cultivated Vietnamese *Aquilaria crassna* + natural *Litsea glutinosa* binder — **No Synthetic Chemicals** | Cultivated Vietnamese *Aquilaria crassna* + natural *Litsea glutinosa* binder — **No Synthetic Chemicals** |
-| **Ít khói (Trụ cột 2)** | **Low-Smoke, Bamboo-Free:** Không lõi tre, không than dẫn cháy | **Low-Smoke, Coreless:** Que siêu mảnh, không tăm tre gây khét |
+| **Ít khói & Sợi nhỏ (Trụ cột 2)** | **Low-Smoke, Bamboo-Free:** Không lõi tre, không than dẫn cháy | **Low-Smoke, Ultra-Slim Coreless:** Que không tăm sợi nhỏ, không mùi gỗ tre khét, khói mỏng nhẹ |
 | **Hứng tàn tốt (Trụ cột 3)** | Đĩa/đệm chống cháy lọt lòng hộp tròn **Mess-Free Contained Ash** | Hộp gỗ `150×45×24mm` dài hơn que `130mm` + đệm carbon thoáng khí giữ trọn 100% tàn bên trong |
 | **Travel Pack (Trụ cột 4)** | **Ø60 × 22 mm**, ~65g — bỏ túi áo/túi xách, khách sạn, bàn làm việc | **150 × 45 × 24 mm**, ~100g — nắp nam châm/trượt gọn nhẹ, vừa khay đựng và hộp bảo quản |
 | **Quản trị kỳ vọng (Chống 1★–3★)** | Cường độ: **Light–Medium** • Phòng: **150–350 sq ft** • *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth* | Cường độ: **Light–Medium** • Phòng: **150–350 sq ft** • *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth* |

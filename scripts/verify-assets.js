@@ -65,10 +65,19 @@ const previewHtml = fs.readFileSync(path.join(root, 'preview/index.html'), 'utf8
 assert(previewHtml.includes('id="brandInput"') && previewHtml.includes('export-btn'), 'preview/index.html has interactive controls');
 assert(previewHtml.includes('data-tab="tab-social"'), 'preview/index.html includes Social Media Strategy tab');
 assert(previewHtml.includes('rect-box-label-150x45.svg'), 'preview/index.html embeds 150x45mm rect box SVG');
+assert(!/zencue/i.test(previewHtml), 'preview/index.html has zero remaining ZenCue references');
 
 const storeHtml = fs.readFileSync(path.join(root, 'store/index.html'), 'utf8');
 assert(storeHtml.includes('"@type": "Product"') && storeHtml.includes('"@type": "FAQPage"'), 'store/index.html includes Product & FAQPage JSON-LD');
 assert(!storeHtml.includes('preview/index.html'), 'store/index.html has no link to internal preview hub');
+assert(!/zencue/i.test(storeHtml), 'store/index.html has zero remaining ZenCue references');
+assert(storeHtml.includes('id="agarwood-benefits"'), 'store/index.html includes Natural Agarwood benefits section');
+assert(/ultra-slim/i.test(storeHtml), 'store/index.html highlights ultra-slim coreless stick advantage');
+
+for (const rel of allSvgFiles) {
+  const content = fs.readFileSync(path.join(root, rel), 'utf8');
+  assert(!/zencue/i.test(content), `${rel} has zero remaining ZenCue references`);
+}
 
 if (failed) {
   process.exit(1);

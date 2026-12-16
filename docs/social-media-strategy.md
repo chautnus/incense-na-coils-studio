@@ -1,4 +1,4 @@
-# ZenCue — Chiến Lược Social Media Đa Kênh (TikTok, IG Reels, Pinterest, YouTube Shorts)
+# Zenlo — Chiến Lược Social Media Đa Kênh (TikTok, IG Reels, Pinterest, YouTube Shorts)
 
 > **Mục tiêu:** Chuyển hóa 4 thông điệp cốt lõi (*Natural Agarwood / No Synthetic Chemicals • Low-Smoke • Mess-Free Contained Ash • Compact Travel Pack*) thành video/ảnh ngắn thu hút khách Bắc Mỹ (25–45 tuổi, sống căn hộ, làm việc tại nhà, hay đi công tác/du lịch) và kéo traffic chất lượng về Listing (`store/index.html` & Etsy).
 
@@ -27,7 +27,7 @@
 
 ## 3. 6 Kịch Bản Hook 3 Giây Sẵn Sàng Quay (0đ Production)
 
-1. **Hook 1 (Low-Smoke / Renter):** *"POV: You live in a small apartment and cheap incense gives you a headache."* → Chuyển cảnh mở hộp gỗ ZenCue, đốt que trầm không tăm cạnh laptop.
+1. **Hook 1 (Low-Smoke / Renter):** *"POV: You live in a small apartment and cheap incense gives you a headache."* → Chuyển cảnh mở hộp gỗ Zenlo, đốt que trầm không tăm sợi nhỏ cạnh laptop.
 2. **Hook 2 (Contained Ash):** *"Why does every incense holder still drop ash on my desk?"* → Đặt que 13cm nằm ngang gọn lỏn trong hộp 15cm + đệm carbon, tua nhanh 15 phút không 1 hạt tàn rơi ra ngoài.
 3. **Hook 3 (Natural vs Synthetic):** *"3 signs your 'oud' incense is actually dipped in synthetic perfume."* → Lật mặt sau hộp xem thành phần chỉ có *Vietnamese Aquilaria crassna + natural plant binder*.
 4. **Hook 4 (Travel Pack Ø60mm):** *"My 65g carry-on secret so every hotel room smells like a luxury spa."* → Mở nắp hộp tròn Ø60mm, châm 1 khoanh trầm 25 phút.

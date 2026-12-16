@@ -1,4 +1,4 @@
-# ZenCue — Quy Chuẩn Thông Điệp & Thiết Kế (4-Pillar Listing & FTC-Safe Standard)
+# Zenlo — Quy Chuẩn Thông Điệp & Thiết Kế (4-Pillar User-Benefit Listing & FTC-Safe Standard)
 
 > **Áp dụng bắt buộc** cho mọi listing Amazon/Etsy, website khách hàng (`store/index.html`), bao bì SVG (`designs/svg/*.svg`), tài liệu in ấn và nội dung Social Media trong dự án `c:\dev\Incense`.
 
@@ -9,7 +9,7 @@
 | Trụ cột | Ý định Founder | Cụm từ Chuẩn FTC / Amazon / Etsy | Giải thích & Bằng chứng đi kèm |
 | :--- | :--- | :--- | :--- |
 | **1. Agarwood tự nhiên, không hóa chất** | Natural Agarwood, Chemical-Free | **Natural Vietnamese Agarwood • No Synthetic Chemicals** | Cultivated Vietnamese *Aquilaria crassna* + natural *Litsea glutinosa* (bời lời) botanical binder. No synthetic fragrance oils, no phthalates, no charcoal accelerants. |
-| **2. Ít khói** | Low-Smoke | **Low-Smoke, Bamboo-Free Burn** | Ultra-slim coreless sticks (13cm) & compact coils without bamboo wood core — gentle aroma designed for apartments, desks, and smoke-sensitive noses. |
+| **2. Ít khói & Que không tăm sợi nhỏ** | Low-Smoke + Ultra-Slim Coreless | **Low-Smoke, Ultra-Slim Coreless Burn** | Que không tăm sợi siêu mảnh (`ultra-slim coreless`) & khoanh trầm không lõi tre — không lẫn mùi gỗ tre cháy khét, khói cực mỏng nhẹ cho căn hộ nhỏ và người nhạy cảm. |
 | **3. Hứng tàn tốt (Ash-free)** | Good Ash Catching / Ash-Free | **Mess-Free Contained Ash** | Lay-flat wooden burner box (`150 × 45 × 24 mm`, longer than `130 mm` stick) + breathable fireproof carbon-felt mat catches 100% of ash inside the tray. |
 | **4. Travel pack tiện dụng** | Convenient Travel Pack | **Compact Travel Pack** | Pocket-sized **Ø60mm Round Travel Tin** (24 Agarwood Coils) & **150×45mm Lay-Flat Wooden Box** (20 Coreless Sticks) built for desks, carry-ons, and hotel stays. |
 
