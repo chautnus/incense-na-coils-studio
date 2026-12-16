@@ -29,10 +29,10 @@
     <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.75" font-weight="500" letter-spacing="0.85" fill="#5E564B">
       <textPath href="#top-arc-03" startOffset="50%">VIETNAMESE AGARWOOD</textPath>
     </text>
-    <text data-role="brand-name" x="33" y="48.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="4.8" font-weight="600" letter-spacing="1.5">KŌ</text>
-    <text x="33" y="53.1" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" letter-spacing="0.9">INCENSE COILS</text>
-    <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.55" font-weight="400" letter-spacing="0.65" fill="#6E6559">
-      <textPath href="#bottom-arc-03" startOffset="50%">SLOW RITUAL • BAMBOO-FREE</textPath>
+    <text data-role="brand-name" x="33" y="48.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="4.8" font-weight="600" letter-spacing="1.4">ZenCue</text>
+    <text x="33" y="53.1" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="600" letter-spacing="0.8">TRAVEL COILS</text>
+    <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.45" font-weight="400" letter-spacing="0.5" fill="#6E6559">
+      <textPath href="#bottom-arc-03" startOffset="50%">LOW-SMOKE • CONTAINED ASH</textPath>
     </text>
   </g>
 

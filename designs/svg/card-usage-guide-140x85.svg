@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146mm" height="91mm" viewBox="0 0 146 91" role="img" aria-label="Usage Guide Insert Card 140x85mm">
+  <g id="layer-background">
+    <rect x="0" y="0" width="146" height="91" fill="#FAF7F0" />
+    <rect x="7" y="7" width="132" height="77" rx="1.5" fill="none" stroke="#D9CFC0" stroke-width="0.35" />
+  </g>
+
+  <g id="layer-artwork">
+    <line x1="12" y1="22" x2="134" y2="22" stroke="#D9CFC0" stroke-width="0.35" />
+    <line x1="12" y1="68" x2="134" y2="68" stroke="#D9CFC0" stroke-width="0.35" />
+    <!-- Step Circles -->
+    <circle cx="17" cy="30" r="3.2" fill="#8C3B2B" />
+    <circle cx="17" cy="41" r="3.2" fill="#8C3B2B" />
+    <circle cx="17" cy="52" r="3.2" fill="#8C3B2B" />
+    <circle cx="17" cy="63" r="3.2" fill="#8C3B2B" />
+  </g>
+
+  <g id="layer-typography" fill="#1F1D1A" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <text data-role="brand-name" x="12" y="15.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="6.2" font-weight="600" letter-spacing="1.2">ZenCue</text>
+    <text x="41" y="15.0" font-size="2.5" font-weight="700" letter-spacing="0.8" fill="#8C3B2B">HOW TO BURN — MESS-FREE CONTAINED ASH GUIDE</text>
+    <text x="12" y="19.8" font-size="1.9" fill="#5E564B">Designed for low-smoke indoor calm in apartments, desks, and hotel rooms (150–350 sq ft).</text>
+
+    <text x="17" y="31.0" text-anchor="middle" font-size="2.6" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="23" y="29.6" font-size="2.2" font-weight="700">Place the Breathable Fireproof Mat</text>
+    <text x="23" y="32.4" font-size="1.85" fill="#4E473F">Set the black carbon-felt mat flat inside the wooden box (or ceramic/brass dish for coils).</text>
+
+    <text x="17" y="42.0" text-anchor="middle" font-size="2.6" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="23" y="40.6" font-size="2.2" font-weight="700">Light &amp; Gently Extinguish</text>
+    <text x="23" y="43.4" font-size="1.85" fill="#4E473F">Light the tip for 3–5 seconds until glowing, then gently blow out the flame.</text>
+
+    <text x="17" y="53.0" text-anchor="middle" font-size="2.6" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="23" y="51.6" font-size="2.2" font-weight="700">Rest Flat for Full-Length Ash Catching</text>
+    <text x="23" y="54.4" font-size="1.85" fill="#4E473F">Lay the coreless stick or coil directly on the porous mat—air circulates beneath so it burns evenly.</text>
+
+    <text x="17" y="64.0" text-anchor="middle" font-size="2.6" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="23" y="62.6" font-size="2.2" font-weight="700">Expect Honest, Light–Medium Wood Aroma</text>
+    <text x="23" y="65.4" font-size="1.85" fill="#4E473F">Real Vietnamese agarwood opens softly (velvety wood &amp; honeyed oud), never harsh like perfume.</text>
+
+    <text x="12" y="73.2" font-size="1.9" font-weight="700" fill="#8C3B2B">SAFETY &amp; CARE:</text>
+    <text x="36" y="73.2" font-size="1.8" fill="#3A352F">Burn away from drafts, flammables, children &amp; pets. Use in a well-ventilated room.</text>
+    <text x="12" y="77.2" font-size="1.8" fill="#3A352F">Never leave burning incense unattended. Empty cooled ash gently after each session.</text>
+    <text x="12" y="81.2" font-size="1.7" font-weight="600" fill="#5E564B">Natural Vietnamese Aquilaria Crassna • Litsea Glutinosa Plant Binder • Zero Bamboo Core</text>
+  </g>
+
+  <g id="layer-dieline" fill="none">
+    <rect x="0.2" y="0.2" width="145.6" height="90.6" stroke="#00A8E8" stroke-width="0.25" stroke-dasharray="1.5 1" />
+    <rect x="3" y="3" width="140" height="85" stroke="#E63946" stroke-width="0.3" stroke-dasharray="2 1" />
+    <rect x="7" y="7" width="132" height="77" stroke="#2A9D8F" stroke-width="0.25" stroke-dasharray="1 1" />
+  </g>
+</svg>

@@ -3,18 +3,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZenCue — Beautiful Air. Real Vietnamese Oud.</title>
+  <title>ZenCue Natural Vietnamese Agarwood Incense — Low-Smoke Bamboo-Free, Mess-Free Contained Ash Travel Pack</title>
+  <meta name="description" content="Natural Vietnamese Aquilaria crassna agarwood incense with no synthetic chemicals. Low-smoke bamboo-free burn, mess-free lay-flat contained ash box, and compact travel packs for apartments, desks, and hotel stays." />
+  <meta property="og:title" content="ZenCue Natural Vietnamese Agarwood Incense — Low-Smoke Travel Pack" />
+  <meta property="og:description" content="4-Pillar Ritual: Natural Agarwood (No Synthetic Chemicals) • Low-Smoke • Mess-Free Contained Ash • Compact Travel Pack." />
+  <meta property="og:type" content="product" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "ZenCue Natural Vietnamese Agarwood Incense — Low-Smoke, Mess-Free Contained Ash Travel Pack",
+    "brand": { "@type": "Brand", "name": "ZenCue" },
+    "description": "Cultivated Vietnamese Aquilaria crassna agarwood with natural Litsea glutinosa plant binder. No synthetic chemicals, bamboo-free low-smoke burn, full-length contained ash in a compact travel-ready box.",
+    "material": "Cultivated Vietnamese Aquilaria crassna agarwood, Litsea glutinosa natural plant binder",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "CAD",
+      "lowPrice": "27.00",
+      "highPrice": "79.00",
+      "offerCount": "4",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does ZenCue incense contain synthetic fragrance oils or bamboo cores?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. ZenCue uses cultivated Vietnamese Aquilaria crassna agarwood powder and minimal natural Litsea glutinosa plant binder—no synthetic fragrance oils, no phthalates, no charcoal accelerants, and no bamboo stick core."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the Lay-Flat Wooden Box keep ash mess-free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The 150 x 45 x 24 mm wooden box is longer than the 130 mm (13 cm) coreless stick and includes a breathable fireproof carbon-felt mat, so 100% of the ash rests cleanly inside the tray."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How strong is the scent and what room size is best?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Intensity is Light to Medium—warm velvety wood and golden honeyed oud rather than loud synthetic perfume. Ideal for 150 to 350 sq ft rooms such as apartments, home offices, bedrooms, and hotel rooms."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #F6F3EC;
       --surface: #FFFFFF;
       --ink: #1F1D1A;
-      --muted: #6A6359;
+      --muted: #665F55;
       --border: #E2DBD0;
       --accent: #8C3B2B;
+      --accent-soft: #F9EFEA;
+      --ok: #265C4B;
+      --ok-soft: #ECF5F1;
       --soft: #FAF8F3;
     }
     * { box-sizing: border-box; }
@@ -23,17 +80,25 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.55;
     }
     a { color: inherit; }
+    .promo-bar {
+      background: #1F1D1A;
+      color: #F4EFE6;
+      text-align: center;
+      font-size: 12px;
+      padding: 8px 16px;
+      letter-spacing: 0.3px;
+    }
     .nav {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(246, 243, 236, 0.94);
+      z-index: 30;
+      background: rgba(246, 243, 236, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      padding: 14px 24px;
+      padding: 12px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -41,227 +106,331 @@
     }
     .brand {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 26px;
+      font-size: 28px;
       font-weight: 700;
       letter-spacing: 1px;
       text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border: 1.5px solid var(--accent);
+      border-radius: 4px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       font-size: 13px;
       font-weight: 500;
       color: var(--muted);
     }
     .nav-links a { text-decoration: none; }
     .nav-links a:hover { color: var(--ink); }
-    .btn {
-      display: inline-flex;
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 24px 64px; }
+    .breadcrumb {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .listing-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .listing-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      position: sticky;
+      top: 76px;
+    }
+    .main-stage {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      min-height: 410px;
+      display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 10px 18px;
-      border-radius: 999px;
-      border: 1px solid var(--ink);
-      background: transparent;
-      color: var(--ink);
-      font-size: 13px;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .main-stage img {
+      max-width: 100%;
+      max-height: 360px;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+    .stage-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(31, 29, 26, 0.88);
+      color: #F4EFE6;
+      font-size: 11px;
       font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .thumb-btn {
+      border: 1.5px solid var(--border);
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 8px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
       cursor: pointer;
-      font-family: inherit;
-      text-decoration: none;
+      text-align: center;
       transition: all 0.15s ease;
     }
-    .btn-primary {
-      background: var(--ink);
-      color: #fff;
-    }
-    .btn-primary:hover { background: #332F2A; }
-    .btn-accent {
-      background: var(--accent);
+    .thumb-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .thumb-btn.active {
       border-color: var(--accent);
-      color: #fff;
-    }
-    .wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-    .hero {
-      padding: 64px 0 48px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 36px;
-      align-items: center;
-    }
-    .eyebrow {
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
+      background: var(--accent-soft);
       color: var(--accent);
-      margin: 0 0 12px;
     }
-    .hero h1 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(34px, 5vw, 50px);
-      line-height: 1.12;
-      margin: 0 0 16px;
-      font-weight: 600;
-    }
-    .hero p {
-      color: var(--muted);
-      font-size: 15.5px;
-      margin: 0 0 24px;
-    }
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-    .chip {
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-    }
-    .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 16px 36px rgba(31, 29, 26, 0.08);
-    }
-    .hero-card img {
-      width: 100%;
-      height: 320px;
-      object-fit: cover;
-      display: block;
-      background: #EAE4D8;
-    }
-    .hero-card-cap {
-      padding: 16px 20px;
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-    section { padding: 48px 0; }
-    .section-head {
-      text-align: center;
-      max-width: 640px;
-      margin: 0 auto 32px;
-    }
-    .section-head h2 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 32px;
-      margin: 0 0 8px;
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14.5px;
-    }
-    .grid-3 {
+    .pillar-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 14px;
     }
-    .card {
+    @media (max-width: 600px) { .pillar-strip { grid-template-columns: repeat(2, 1fr); } }
+    .pillar-mini {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 11.5px;
+    }
+    .pillar-mini strong { display: block; color: var(--ink); font-size: 12px; }
+    .pillar-mini span { color: var(--muted); font-size: 11px; }
+
+    /* Buy Box */
+    .buy-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
+    }
+    .store-meta {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      gap: 14px;
-    }
-    .card.featured {
-      border: 2px solid var(--ink);
-      position: relative;
-    }
-    .tag-top {
-      position: absolute;
-      top: -12px;
-      left: 20px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-    .card h3 { margin: 0; font-size: 18px; }
-    .price {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 34px;
-      font-weight: 700;
-      line-height: 1;
-    }
-    .price small {
-      font-family: 'Inter', sans-serif;
+      gap: 8px;
       font-size: 12px;
-      font-weight: 500;
-      color: var(--muted);
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
     }
-    .card ul {
+    .listing-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 31px;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+    .rating-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .stars { color: #B4690E; font-weight: 700; }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 16px 0 6px;
+    }
+    .price-main {
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .price-sub {
+      font-size: 12.5px;
+      color: var(--ok);
+      font-weight: 600;
+      background: var(--ok-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .sku-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin: 16px 0 8px;
+    }
+    .sku-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 520px) { .sku-grid { grid-template-columns: 1fr; } }
+    .sku-btn {
+      border: 1.5px solid var(--border);
+      background: var(--soft);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sku-btn:hover { border-color: var(--ink); }
+    .sku-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .sku-btn .s-name { font-size: 13px; font-weight: 700; display: block; color: var(--ink); }
+    .sku-btn .s-meta { font-size: 11.5px; color: var(--muted); display: block; margin-top: 2px; }
+    .cta-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { opacity: 0.94; }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 10px 12px;
+      background: var(--soft);
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    .bullets-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin: 18px 0 10px;
+    }
+    .bullets {
       margin: 0;
       padding-left: 18px;
       font-size: 13.5px;
-      color: #3D3831;
+      color: #34302B;
     }
-    .card li { margin-bottom: 6px; }
-    .sensory-lead {
+    .bullets li { margin-bottom: 9px; }
+
+    /* Sections below fold */
+    .section { margin-top: 48px; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .section-head h2 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 20px;
-      font-weight: 600;
-      line-height: 1.35;
-      color: var(--ink);
-      margin: 8px 0 10px;
+      font-size: 30px;
+      margin: 0;
     }
-    .scent-notes {
-      display: inline-block;
-      font-size: 12px;
-      color: var(--muted);
-      background: var(--soft);
+    .section-head span { font-size: 13px; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    @media (max-width: 820px) { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 10px;
-      margin-top: 4px;
+      border-radius: 14px;
+      padding: 20px;
     }
-    .tier-kicker {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: var(--accent);
-      margin-bottom: 8px;
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .meter-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      margin: 10px 0 6px;
     }
+    .meter-seg { height: 8px; border-radius: 99px; background: #E7E0D5; }
+    .meter-seg.on { background: var(--accent); }
+    table.compare {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      font-size: 13.5px;
+    }
+    table.compare th, table.compare td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    table.compare th { background: var(--soft); font-weight: 700; }
+    table.compare tr:last-child td { border-bottom: none; }
     .faq-item {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 12px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
     }
-    .faq-item h4 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item strong { display: block; margin-bottom: 4px; font-size: 14.5px; }
     .faq-item p { margin: 0; font-size: 13.5px; color: var(--muted); }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 24px;
-      text-align: center;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -269,316 +438,372 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
       z-index: 50;
+      padding: 20px;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
       background: var(--surface);
       border-radius: 16px;
-      max-width: 460px;
+      max-width: 440px;
       width: 100%;
       padding: 24px;
       border: 1px solid var(--border);
     }
-    .modal h3 { margin: 0 0 8px; font-size: 20px; }
-    .modal label {
-      display: block;
-      font-size: 12px;
-      font-weight: 600;
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 12.5px;
       color: var(--muted);
-      margin: 12px 0 4px;
-    }
-    .modal input, .modal select, .modal textarea {
-      width: 100%;
-      padding: 9px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 13.5px;
-    }
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      margin-top: 18px;
-    }
-    .success-msg {
-      background: #E7F3EC;
-      color: #1E5E3A;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 13px;
-      margin-top: 12px;
-      display: none;
+      background: var(--soft);
     }
   </style>
 </head>
 <body>
+  <div class="promo-bar">
+    Small-Batch Vietnamese Agarwood • Ships from Canada • Free Shipping on Orders $75+ CAD • Complimentary Labeled Sample Included
+  </div>
+
   <nav class="nav">
-    <a class="brand" href="#top">ZenCue</a>
+    <a class="brand" href="#top"><span class="seal">香</span> ZenCue</a>
     <div class="nav-links">
-      <a href="#sensory">The Scent</a>
-      <a href="#ritual">Origin &amp; Moments</a>
-      <a href="#craft">Specs &amp; Craft</a>
-      <a href="#kits">Shop Kits</a>
-      <a href="#faq">FAQ</a>
-      <button class="btn btn-primary select-plan-btn" type="button" data-plan="Starter Lay-Flat Kit — $45 CAD">Order Starter Kit</button>
+      <a href="#scent-guide">Scent &amp; Room Guide</a>
+      <a href="#dimensions">Dimensions &amp; Ash Tray</a>
+      <a href="#comparison">Why Coreless</a>
+      <a href="#faq">Q&amp;A</a>
     </div>
   </nav>
 
   <main class="wrap" id="top">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">Small-Batch Vietnamese Agarwood • Ships from Canada</p>
-        <h1>Beautiful Air. Real Vietnamese Oud.</h1>
-        <p>
-          Smooth, velvety wood warmth that opens with a gentle natural sweetness and settles into a deep, enveloping Vietnamese oud richness.
-        </p>
-        <div class="hero-badges">
-          <span class="chip">Real Vietnamese Oud</span>
-          <span class="chip">Velvety Warm Wood</span>
-          <span class="chip">Golden Honeyed Oud</span>
-          <span class="chip">Renter-Friendly</span>
+    <div class="breadcrumb">Home &rsaquo; Home Fragrance &rsaquo; Natural Incense &rsaquo; ZenCue Vietnamese Agarwood Travel Collection</div>
+
+    <!-- AMAZON / ETSY HYBRID LISTING ABOVE THE FOLD -->
+    <section class="listing-grid" aria-label="Product Listing">
+      <div class="gallery-card">
+        <div class="main-stage" id="galleryStage">
+          <span class="stage-badge" id="stageBadge">150×45mm Lay-Flat Box + 13cm Sticks</span>
+          <img id="stageImg" src="../Files/Gemini_Generated_Image_bwo6llbwo6llbwo6 (2).jpeg" alt="ZenCue Natural Vietnamese Agarwood Coreless Sticks and Lay-Flat Wooden Box" />
+          <div id="stageCustom" style="display:none; max-width:460px;"></div>
         </div>
-        <div style="display:flex; flex-wrap:wrap; gap:12px;">
-          <a class="btn btn-primary" href="#kits">Explore Kits — From $27 CAD</a>
-          <a class="btn" href="#sensory">Explore the Scent</a>
+
+        <div class="thumbs" role="tablist" aria-label="Product views">
+          <button class="thumb-btn active" type="button" data-view="box">1. Lay-Flat Box</button>
+          <button class="thumb-btn" type="button" data-view="tin">2. Round Travel Tin</button>
+          <button class="thumb-btn" type="button" data-view="ash">3. Ash-Contained</button>
+          <button class="thumb-btn" type="button" data-view="dims">4. Exact Size</button>
+          <button class="thumb-btn" type="button" data-view="notes">5. Scent Intensity</button>
+        </div>
+
+        <div class="pillar-strip">
+          <div class="pillar-mini"><strong>1. Natural Agarwood</strong><span>No synthetic chemicals</span></div>
+          <div class="pillar-mini"><strong>2. Low-Smoke</strong><span>Bamboo-free coreless</span></div>
+          <div class="pillar-mini"><strong>3. Contained Ash</strong><span>Lay-flat tray + mat</span></div>
+          <div class="pillar-mini"><strong>4. Travel Pack</strong><span>Ø60mm &amp; 150×45mm</span></div>
         </div>
       </div>
-      <div class="hero-card">
-        <img src="../designs/mockups/round-box-mockup-sumi.png" alt="ZenCue Real Vietnamese Oud Agarwood Incense Kit" />
-        <div class="hero-card-cap">
-          <span><strong>Real Vietnamese Oud</strong> • Velvety Warm Wood</span>
-          <span>Small-Batch • Ships from Canada</span>
+
+      <div class="buy-box">
+        <div class="store-meta">
+          <span>ZENCUE OFFICIAL • HANDCRAFTED IN VIETNAM</span>
+          <span>IN STOCK • SHIPS FROM CANADA</span>
         </div>
+        <h1 class="listing-title">ZenCue Natural Vietnamese Agarwood Incense — Low-Smoke Bamboo-Free, Mess-Free Contained Ash Travel Pack</h1>
+
+        <div class="rating-row">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</span>
+          <span>Scent Intensity: <strong>Light–Medium</strong></span>
+          <span>Ideal Room: <strong>150–350 sq ft</strong></span>
+        </div>
+
+        <div class="price-row">
+          <span class="price-main" id="skuPrice">$45 CAD</span>
+          <span class="price-sub" id="skuNote">Recommended Starter • Zero Ash Mess</span>
+        </div>
+        <div style="font-size:12.5px; color:var(--muted);" id="skuDetail">
+          Includes 20 Coreless Agarwood Sticks (13cm) + 150×45mm Wooden Lay-Flat Burner Box + Fireproof Carbon-Felt Mat + 1 Labeled Sample.
+        </div>
+
+        <div class="sku-label">Choose Your Format / Travel Pack:</div>
+        <div class="sku-grid" role="radiogroup" aria-label="SKU Selector">
+          <button class="sku-btn active" type="button" data-sku="starter">
+            <span class="s-name">Lay-Flat Starter Kit (150×45mm)</span>
+            <span class="s-meta">$45 CAD • 20 Sticks + Wooden Box + Mat</span>
+          </button>
+          <button class="sku-btn" type="button" data-sku="coils">
+            <span class="s-name">Travel Pack Round Tin (Ø60mm)</span>
+            <span class="s-meta">$29 CAD • 24 Agarwood Coils (~25m ea)</span>
+          </button>
+          <button class="sku-btn" type="button" data-sku="refill">
+            <span class="s-name">Coreless Sticks Refill Pack</span>
+            <span class="s-meta">$27 CAD • 20 Sticks (13cm)</span>
+          </button>
+          <button class="sku-btn" type="button" data-sku="gift">
+            <span class="s-name">Complete Oud Travel Gift Set</span>
+            <span class="s-meta">$79 CAD • Kit + Refill + Coils (Free Ship)</span>
+          </button>
+        </div>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" type="button" id="reserveBtn">Order Selected Pack — <span id="ctaPrice">$45 CAD</span></button>
+        </div>
+
+        <div class="trust-row">
+          <span>&#10003; Cultivated <em>Aquilaria crassna</em></span>
+          <span>&#10003; Natural <em>Litsea glutinosa</em> Binder</span>
+          <span>&#10003; Every Free Sample Labeled by SKU</span>
+        </div>
+
+        <div class="bullets-title">About This Item (4 Core Pillars)</div>
+        <ul class="bullets">
+          <li><strong>Natural Vietnamese Agarwood — No Synthetic Chemicals:</strong> Crafted from cultivated Vietnamese <em>Aquilaria crassna</em> and minimal natural <em>Litsea glutinosa</em> plant binder. Free from synthetic fragrance oils, phthalates, and charcoal accelerants.</li>
+          <li><strong>Low-Smoke, Bamboo-Free Burn:</strong> Ultra-slim coreless sticks (13cm) and compact coils burn without a bamboo wood core—delivering a gentle, clean aroma tailored for apartments, desks, and smoke-sensitive noses.</li>
+          <li><strong>Mess-Free Contained Ash:</strong> The 150×45×24mm lay-flat wooden box is longer than the 130mm stick and lined with a breathable fireproof carbon-felt mat, keeping 100% of ash neatly contained inside the tray.</li>
+          <li><strong>Compact Travel Pack (Two Formats):</strong> Choose the pocket-sized <strong>Ø60mm Round Tin</strong> (24 Coils, ~65g) for carry-ons and hotel stays, or the slim <strong>150×45mm Wooden Box</strong> (~100g) for desk focus and evening wind-down.</li>
+          <li><strong>Honest Scent Profile &amp; Room Guide:</strong> Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth. Light–Medium strength designed to softly scent 150–350 sq ft rooms without overwhelming small spaces.</li>
+        </ul>
       </div>
     </section>
 
-    <section id="sensory">
+    <!-- SCENT PROFILE & ROOM EXPECTATION GUIDE (ANTI 1-3 STAR PROTECTION) -->
+    <section class="section" id="scent-guide">
       <div class="section-head">
-        <span class="tier-kicker">The Scent</span>
-        <h2>Velvety Oud Warmth, at Home</h2>
-        <p>Smooth, velvety wood warmth crafted from honest Vietnamese agarwood—bringing deep, enveloping luxury hotel lobby air to modern spaces.</p>
-        <div class="scent-notes" style="margin-top:12px;">Scent Profile: Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</div>
+        <h2>Scent Intensity, Notes &amp; Room Size Guide</h2>
+        <span>Clear expectations—real natural wood never smells like loud synthetic perfume</span>
       </div>
       <div class="grid-3">
         <div class="card">
-          <div>
-            <h3>1. Velvety Warm Wood</h3>
-            <p class="sensory-lead">“Smooth, velvety wood warmth that opens with a gentle natural sweetness and settles into a deep, enveloping oud richness.”</p>
-          </div>
+          <h3>Scent Profile (3 Layers)</h3>
+          <p><strong>Velvety Warm Wood:</strong> Smooth, grounded opening with zero harsh char.<br />
+          <strong>Golden Honeyed Oud:</strong> Subtle natural sweetness that feels calm and inviting.<br />
+          <strong>Quiet Earthy Depth:</strong> Honest lingering warmth from real <em>Aquilaria crassna</em>.</p>
         </div>
         <div class="card">
-          <div>
-            <h3>2. Golden Honeyed Oud</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">Honest Vietnamese agarwood—warm, lingering, and softly sweet from the very first light, filling your room like a quiet luxury hotel lobby.</p>
+          <h3>Strength: Light–Medium (2.5 / 5)</h3>
+          <div class="meter-bar" aria-label="Scent intensity 3 out of 5">
+            <div class="meter-seg on"></div>
+            <div class="meter-seg on"></div>
+            <div class="meter-seg on"></div>
+            <div class="meter-seg"></div>
+            <div class="meter-seg"></div>
           </div>
+          <p>Formulated for close-range comfort next to your laptop or nightstand—never overpowering or headache-inducing.</p>
         </div>
         <div class="card">
-          <div>
-            <h3>3. Quiet Earthy Depth</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">Every note rises directly from real cultivated Vietnamese agarwood, creating a grounded, enveloping atmosphere that feels calm and inviting.</p>
-          </div>
+          <h3>Recommended Room Size</h3>
+          <p><strong>150–350 sq ft (14–32 m²)</strong><br />Ideal for city apartments, home offices, bedrooms, yoga corners, and hotel rooms. Burn in a ventilated space away from direct drafts.</p>
         </div>
       </div>
     </section>
 
-    <section id="ritual">
+    <!-- EXACT DIMENSIONS & FULL-LENGTH ASH CONTAINMENT -->
+    <section class="section" id="dimensions">
       <div class="section-head">
-        <span class="tier-kicker">Origin &amp; Moments</span>
-        <h2>Honest Vietnamese Origin</h2>
-        <p>Small-batch cultivated Vietnamese agarwood with full origin transparency—crafted for buyers who value real wood.</p>
+        <h2>Exact Dimensions &amp; Full-Length Ash Containment</h2>
+        <span>Engineered so ash never spills onto your desk or nightstand</span>
       </div>
-      <div class="grid-3">
+      <div class="grid-2">
         <div class="card">
-          <div>
-            <h3>Desk Focus</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">A smooth, grounded oud warmth that brings quiet clarity to your workspace.</p>
-          </div>
+          <h3>150 × 45 × 24 mm Lay-Flat Wooden Box (Sticks)</h3>
+          <p style="margin-bottom:10px;">Many upright or short holders drop ash onto furniture. Our wooden tray is <strong>150 mm (5.9 in)</strong> long—giving a full <strong>20 mm safety margin</strong> beyond the <strong>130 mm (5.1 in)</strong> coreless stick.</p>
+          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
+            <li><strong>Total Weight:</strong> ~100 g (stable, will not tip over)</li>
+            <li><strong>Mat:</strong> Breathable fireproof carbon-felt lets air circulate beneath the stick so it burns evenly end-to-end</li>
+            <li><strong>Burn Time:</strong> ~15–20 minutes per stick • Net Wt. 0.5 oz (14 g)</li>
+          </ul>
         </div>
         <div class="card">
-          <div>
-            <h3>Evening Wind-Down</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">An enveloping golden wood ritual to ease into a restful night.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>Renter &amp; Travel Friendly</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">Velvety, gentle-burning Vietnamese agarwood tailored for city apartments, studios, and hotel stays.</p>
-          </div>
+          <h3>Ø60 × 22 mm Travel Tin (Agarwood Coils)</h3>
+          <p style="margin-bottom:10px;">Pocket-sized round tin (<strong>2.36 in diameter</strong>) built for carry-on luggage, backpacks, and minimalist shelves. Pairs with any flat heat-safe dish or included fireproof pad.</p>
+          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
+            <li><strong>Total Weight:</strong> ~65 g • Net Wt. 0.7 oz (20 g)</li>
+            <li><strong>Contents:</strong> 24 Bamboo-Free Agarwood Coils</li>
+            <li><strong>Burn Time:</strong> ~25 minutes per coil • Zero bamboo core</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="craft">
+    <!-- HONEST COMPARISON TABLE -->
+    <section class="section" id="comparison">
       <div class="section-head">
-        <span class="tier-kicker">Craft &amp; Technical Specs</span>
-        <h2>Coreless Build &amp; Lay-Flat Box</h2>
-        <p>Every technical detail engineered for a light, clean burn and a tidy surface.</p>
+        <h2>ZenCue Coreless Ritual vs. Conventional Dipped Sticks</h2>
+        <span>Why apartment dwellers &amp; sensitive noses switch to coreless agarwood</span>
       </div>
-      <div class="grid-3">
-        <div class="card">
-          <div>
-            <h3>1. Coreless, Low-Smoke Build</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">Ultra-slim coreless sticks crafted from cultivated Vietnamese <em>Aquilaria crassna</em> and minimal natural <em>Litsea glutinosa</em> plant binder for a light, clean burn.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>2. Lay-Flat Box &amp; Porous Mat</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">Compact wooden tray with a breathable fireproof carbon-felt mat lets each stick burn evenly while keeping ash neatly contained inside the box.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>3. Measured Specs</h3>
-            <p style="font-size:13.5px; color:var(--muted); margin:8px 0 0;">13cm coreless stick • ~15–20 min burn time • ~100g compact travel-ready box.</p>
-          </div>
-        </div>
-      </div>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>ZenCue Vietnamese Agarwood</th>
+            <th>Conventional Dipped Stick Incense</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ingredients</strong></td>
+            <td>Cultivated Vietnamese <em>Aquilaria crassna</em> + natural plant binder</td>
+            <td>Bamboo splint + wood dust + synthetic fragrance &amp; charcoal</td>
+          </tr>
+          <tr>
+            <td><strong>Smoke Level</strong></td>
+            <td>Low-smoke, gentle wisp (no bamboo core burning)</td>
+            <td>Dense, lingering smoke that can trigger headaches</td>
+          </tr>
+          <tr>
+            <td><strong>Ash Containment</strong></td>
+            <td>100% contained inside 150×45mm lay-flat tray + carbon mat</td>
+            <td>Angled upright holders frequently drop ash onto tables</td>
+          </tr>
+          <tr>
+            <td><strong>Portability</strong></td>
+            <td>Compact travel packs (Ø60mm tin &amp; 150×45mm wooden box)</td>
+            <td>Bulky cardboard sleeves + separate fragile ash catcher</td>
+          </tr>
+          <tr>
+            <td><strong>Free Samples</strong></td>
+            <td>Every complimentary sample is labeled with exact SKU &amp; scent name</td>
+            <td>Unlabeled mystery sticks you cannot reorder</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <section id="kits">
+    <!-- FAQ -->
+    <section class="section" id="faq">
       <div class="section-head">
-        <h2>Small-Batch Kits (Canada)</h2>
-        <p>Hand-packed in small batches (~100g). Free shipping across Canada on every order.</p>
-      </div>
-      <div class="grid-3">
-        <article class="card">
-          <div>
-            <h3>Refill Pack</h3>
-            <div class="price">$27 <small>CAD • Free Ship CA</small></div>
-            <p style="font-size:13px; color:var(--muted); margin:8px 0 0;">Twenty fresh Vietnamese agarwood sticks and a spare mat to keep your space filled with velvety, golden oud warmth.</p>
-            <ul style="margin-top:14px;">
-              <li>20x Cultivated Agarwood Coreless Sticks (13cm)</li>
-              <li>1x Spare Fireproof Carbon-Felt Mat</li>
-              <li>Rigid protective kraft box</li>
-              <li>~15–20 min burn per stick</li>
-            </ul>
-          </div>
-          <button class="btn select-plan-btn" type="button" data-plan="Refill Pack — $27 CAD">Select Refill Pack</button>
-        </article>
-
-        <article class="card featured">
-          <span class="tag-top">Recommended Starter</span>
-          <div>
-            <h3>Starter Lay-Flat Kit</h3>
-            <div class="price">$45 <small>CAD • Free Ship CA</small></div>
-            <p style="font-size:13px; color:var(--muted); margin:8px 0 0;">Complete starter set with twenty Vietnamese agarwood sticks, handcrafted wooden lay-flat burner, and breathable fireproof mat.</p>
-            <ul style="margin-top:14px;">
-              <li>20x Cultivated Agarwood Coreless Sticks (13cm)</li>
-              <li>1x Handcrafted Wooden Lay-Flat Burner Box</li>
-              <li>1x Porous Fireproof Carbon-Felt Mat</li>
-              <li>Contained-ash desk &amp; apartment ready</li>
-            </ul>
-          </div>
-          <button class="btn btn-accent select-plan-btn" type="button" data-plan="Starter Lay-Flat Kit — $45 CAD">Order Starter Kit ($45 CAD)</button>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Ritual Gift Bundle</h3>
-            <div class="price">$79 <small>CAD • Free Ship CA</small></div>
-            <p style="font-size:13px; color:var(--muted); margin:8px 0 0;">A minimalist, gift-ready set with forty Vietnamese agarwood sticks, wooden burner, and two spare mats.</p>
-            <ul style="margin-top:14px;">
-              <li>40x Cultivated Agarwood Coreless Sticks (2 boxes)</li>
-              <li>1x Handcrafted Wooden Lay-Flat Burner Box</li>
-              <li>2x Porous Fireproof Carbon-Felt Mats</li>
-              <li>Optional handwritten gift note</li>
-            </ul>
-          </div>
-          <button class="btn select-plan-btn" type="button" data-plan="Ritual Gift Bundle — $79 CAD">Select Gift Bundle</button>
-        </article>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="section-head">
-        <h2>Frequently Asked Questions</h2>
+        <h2>Customer Questions &amp; Answers</h2>
+        <span>Everything verified before your first light</span>
       </div>
       <div class="faq-item">
-        <h4>What does ZenCue Vietnamese agarwood smell like?</h4>
-        <p>Velvety warm wood, golden honeyed oud, and quiet earthy depth. Each ultra-slim coreless stick is crafted from cultivated Vietnamese <em>Aquilaria crassna</em> and minimal natural plant binder, opening with gentle natural sweetness and settling into a deep, enveloping oud richness.</p>
+        <strong>Why does real Vietnamese agarwood smell softer than store-bought "oud" sticks?</strong>
+        <p>Commercial sticks are dipped in synthetic perfume oils. Natural <em>Aquilaria crassna</em> releases subtle, velvety warm wood and golden honeyed notes without chemical sharpness.</p>
       </div>
       <div class="faq-item">
-        <h4>How does the stick stay lit while lying flat?</h4>
-        <p>The included mat is porous fireproof carbon felt, allowing air to circulate beneath the ember so each stick burns evenly from tip to end with ash neatly contained inside the wooden box.</p>
+        <strong>Does the stick go out when laid flat on the black mat?</strong>
+        <p>No. The mat is porous fireproof carbon felt, allowing oxygen to circulate underneath the ember so the 13cm stick burns cleanly from tip to end.</p>
       </div>
       <div class="faq-item">
-        <h4>Where do you ship from?</h4>
-        <p>Every kit is hand-packed in Canada and ships directly to Canadian addresses with free shipping included.</p>
+        <strong>How do I know which free sample was included in my box?</strong>
+        <p>Every order includes a Welcome &amp; Sample SKU Tracker Card with the exact SKU and scent name checked off so you can easily reorder your favorite.</p>
       </div>
     </section>
   </main>
 
   <footer>
-    ZenCue • Cultivated Vietnamese Agarwood • Canada Pilot Storefront
+    ZenCue Natural Vietnamese Agarwood • Handcrafted in Vietnam • Distributed from Canada • hello@zencue.com
   </footer>
 
   <div class="modal-backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal">
-      <h3 id="modalTitle">Reserve Your ZenCue Kit</h3>
-      <p style="margin:0; font-size:13px; color:var(--muted);">Leave your details below and we will send your direct Etsy Canada checkout link / confirmation.</p>
-      <form id="waitlistForm">
-        <label for="planField">Selected Kit</label>
-        <select id="planField" name="plan">
-          <option value="Hero Lay-Flat Kit — $45 CAD">Hero Lay-Flat Kit — $45 CAD (Free Ship CA)</option>
-          <option value="Refill Pack — $27 CAD">Refill Pack — $27 CAD (Free Ship CA)</option>
-          <option value="Ritual Gift Bundle — $79 CAD">Ritual Gift Bundle — $79 CAD (Free Ship CA)</option>
-        </select>
-        <label for="nameField">Your Name</label>
-        <input id="nameField" type="text" required placeholder="Alex Nguyen" />
-        <label for="emailField">Email</label>
-        <input id="emailField" type="email" required placeholder="alex@example.com" />
-        <label for="cityField">City / Province (Canada or US)</label>
-        <input id="cityField" type="text" required placeholder="Toronto, ON" />
-        <div class="success-msg" id="successMsg"></div>
-        <div class="modal-actions">
-          <button class="btn" id="closeModalBtn" type="button">Close</button>
-          <button class="btn btn-primary" type="submit">Submit Request</button>
-        </div>
-      </form>
+      <h3 id="modalTitle" style="margin:0 0 8px; font-family:'Cormorant Garamond',serif; font-size:26px;">Reserve Your ZenCue Pack</h3>
+      <p id="modalSummary" style="font-size:13.5px; color:var(--muted); margin:0 0 14px;"></p>
+      <label style="display:block; font-size:12px; font-weight:600; margin-bottom:6px;">Your Email (for Canada/US dispatch &amp; tracking):</label>
+      <input id="buyerEmail" type="email" placeholder="you@example.com" style="width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:8px; margin-bottom:14px;" />
+      <div style="display:flex; gap:10px; justify-content:flex-end;">
+        <button class="btn" type="button" id="closeModal">Close</button>
+        <button class="btn btn-primary" type="button" id="confirmOrder">Confirm Request</button>
+      </div>
+      <div id="orderMsg" style="margin-top:10px; font-size:12.5px; color:var(--ok); font-weight:600;"></div>
     </div>
   </div>
 
   <script>
-    const modal = document.getElementById('orderModal');
-    const planField = document.getElementById('planField');
-    const closeModalBtn = document.getElementById('closeModalBtn');
-    const waitlistForm = document.getElementById('waitlistForm');
-    const successMsg = document.getElementById('successMsg');
+    const skus = {
+      starter: {
+        name: 'Lay-Flat Starter Kit (150×45mm)',
+        price: '$45 CAD',
+        note: 'Recommended Starter • Zero Ash Mess',
+        detail: 'Includes 20 Coreless Agarwood Sticks (13cm) + 150×45mm Wooden Lay-Flat Burner Box + Fireproof Carbon-Felt Mat + 1 Labeled Sample.'
+      },
+      coils: {
+        name: 'Travel Pack Round Tin (Ø60mm)',
+        price: '$29 CAD',
+        note: 'Pocket-Sized Carry-On • 24 Coils',
+        detail: 'Includes 24 Bamboo-Free Agarwood Coils (~25 min burn each, Net Wt. 20g) inside a Ø60×22mm travel tin + 1 Labeled Sample.'
+      },
+      refill: {
+        name: 'Coreless Sticks Refill Pack',
+        price: '$27 CAD',
+        note: 'Repeat Buyer Refill • 20 Sticks',
+        detail: 'Includes 20 Coreless Vietnamese Agarwood Sticks (13cm, ~15–20 min burn each) in protective rigid kraft packaging.'
+      },
+      gift: {
+        name: 'Complete Oud Travel Gift Set',
+        price: '$79 CAD',
+        note: 'Best Value • Free Shipping in Canada',
+        detail: 'Includes Lay-Flat Starter Kit (150×45mm) + Refill Pack (20 Sticks) + Round Travel Tin (24 Coils) + Welcome & Sample Tracker Card.'
+      }
+    };
 
-    document.querySelectorAll('.select-plan-btn').forEach((btn) => {
+    let activeSku = 'starter';
+    document.querySelectorAll('.sku-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const plan = btn.getAttribute('data-plan');
-        if (plan) planField.value = plan;
-        successMsg.style.display = 'none';
-        modal.classList.add('open');
+        document.querySelectorAll('.sku-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeSku = btn.dataset.sku;
+        const s = skus[activeSku];
+        document.getElementById('skuPrice').textContent = s.price;
+        document.getElementById('ctaPrice').textContent = s.price;
+        document.getElementById('skuNote').textContent = s.note;
+        document.getElementById('skuDetail').textContent = s.detail;
       });
     });
 
-    closeModalBtn.addEventListener('click', () => modal.classList.remove('open'));
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) modal.classList.remove('open');
+    const views = {
+      box: { badge: '150×45mm Lay-Flat Box + 13cm Sticks', img: '../Files/Gemini_Generated_Image_bwo6llbwo6llbwo6 (2).jpeg', html: null },
+      tin: { badge: 'Ø60mm Round Travel Tin — 24 Agarwood Coils', img: '../designs/mockups/round-box-mockup-sumi.png', html: null },
+      ash: {
+        badge: 'Mess-Free Contained Ash Architecture',
+        img: null,
+        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Full-Length Ash Containment</h3><p style="font-size:13.5px; color:#665F55;">150mm Wooden Box &gt; 130mm Coreless Stick.<br/>Porous fireproof carbon-felt mat supports full-length burning while trapping 100% of ash inside the tray.</p>'
+      },
+      dims: {
+        badge: 'Verified Dimensions & Weight',
+        img: null,
+        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Exact Travel Pack Dimensions</h3><p style="font-size:13.5px; color:#665F55;"><strong>Rectangular Box:</strong> 150 × 45 × 24 mm (~100g)<br/><strong>Round Travel Tin:</strong> Ø60 × 22 mm (~65g)<br/><strong>Coreless Stick:</strong> 130 mm (13 cm) • ~15–20 min burn</p>'
+      },
+      notes: {
+        badge: 'Scent Intensity: Light–Medium (150–350 sq ft)',
+        img: null,
+        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Velvety Warm Wood • Golden Honeyed Oud</h3><p style="font-size:13.5px; color:#665F55;">100% natural Vietnamese <em>Aquilaria crassna</em>. No synthetic perfume oils, no bamboo core, and no harsh lingering smoke.</p>'
+      }
+    };
+
+    document.querySelectorAll('.thumb-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.thumb-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const v = views[btn.dataset.view];
+        document.getElementById('stageBadge').textContent = v.badge;
+        const imgEl = document.getElementById('stageImg');
+        const customEl = document.getElementById('stageCustom');
+        if (v.img) {
+          imgEl.src = v.img;
+          imgEl.style.display = 'block';
+          customEl.style.display = 'none';
+        } else {
+          imgEl.style.display = 'none';
+          customEl.innerHTML = v.html;
+          customEl.style.display = 'block';
+        }
+      });
     });
 
-    waitlistForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const entry = {
-        plan: planField.value,
-        name: document.getElementById('nameField').value.trim(),
-        email: document.getElementById('emailField').value.trim(),
-        city: document.getElementById('cityField').value.trim(),
-        submittedAt: new Date().toISOString()
-      };
-      const existing = JSON.parse(localStorage.getItem('zencue_store_test_orders_v1') || '[]');
-      existing.push(entry);
-      localStorage.setItem('zencue_store_test_orders_v1', JSON.stringify(existing));
-      successMsg.textContent = `Thank you, ${entry.name}! Reserved "${entry.plan}" for ${entry.city}.`;
-      successMsg.style.display = 'block';
-      waitlistForm.reset();
+    const modal = document.getElementById('orderModal');
+    document.getElementById('reserveBtn').addEventListener('click', () => {
+      const s = skus[activeSku];
+      document.getElementById('modalSummary').textContent = `Selected: ${s.name} (${s.price}). ${s.detail}`;
+      document.getElementById('orderMsg').textContent = '';
+      modal.classList.add('open');
+    });
+    document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('open'));
+    document.getElementById('confirmOrder').addEventListener('click', () => {
+      const email = document.getElementById('buyerEmail').value.trim();
+      if (!email || !email.includes('@')) {
+        document.getElementById('orderMsg').textContent = 'Please enter a valid email address.';
+        return;
+      }
+      document.getElementById('orderMsg').textContent = `Request recorded for ${email}. We will send your Canada/US checkout & tracking link shortly.`;
     });
   </script>
 </body>

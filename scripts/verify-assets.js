@@ -8,6 +8,12 @@ const requiredFiles = [
   'designs/svg/lid-concept-02-hanko-minimal.svg',
   'designs/svg/lid-concept-03-kodo-crest.svg',
   'designs/svg/base-label-na-compliance.svg',
+  'designs/svg/rect-box-label-150x45.svg',
+  'designs/svg/card-usage-guide-140x85.svg',
+  'designs/svg/card-welcome-sample-140x85.svg',
+  'docs/marketing-campaign-4p.md',
+  'docs/social-media-strategy.md',
+  'store/index.html',
   'preview/index.html',
   'index.html'
 ];
@@ -27,11 +33,21 @@ for (const rel of requiredFiles) {
   assert(fs.existsSync(full), `File exists: ${rel}`);
 }
 
-const svgFiles = requiredFiles.filter((f) => f.endsWith('.svg'));
-for (const rel of svgFiles) {
+const roundSvgFiles = [
+  'designs/svg/lid-concept-01-enso-spiral.svg',
+  'designs/svg/lid-concept-02-hanko-minimal.svg',
+  'designs/svg/lid-concept-03-kodo-crest.svg',
+  'designs/svg/base-label-na-compliance.svg'
+];
+for (const rel of roundSvgFiles) {
   const content = fs.readFileSync(path.join(root, rel), 'utf8');
   assert(content.includes('width="66mm"') && content.includes('height="66mm"'), `${rel} has 66mm x 66mm physical dimensions`);
   assert(content.includes('viewBox="0 0 66 66"'), `${rel} has viewBox="0 0 66 66"`);
+}
+
+const allSvgFiles = requiredFiles.filter((f) => f.endsWith('.svg'));
+for (const rel of allSvgFiles) {
+  const content = fs.readFileSync(path.join(root, rel), 'utf8');
   assert(content.includes('id="layer-background"'), `${rel} has layer-background`);
   assert(content.includes('id="layer-artwork"'), `${rel} has layer-artwork`);
   assert(content.includes('id="layer-typography"'), `${rel} has layer-typography`);
@@ -47,6 +63,12 @@ for (const section of ['Terminology Audit', 'Slow Ritual & Clean Burn', 'Copywri
 
 const previewHtml = fs.readFileSync(path.join(root, 'preview/index.html'), 'utf8');
 assert(previewHtml.includes('id="brandInput"') && previewHtml.includes('export-btn'), 'preview/index.html has interactive controls');
+assert(previewHtml.includes('data-tab="tab-social"'), 'preview/index.html includes Social Media Strategy tab');
+assert(previewHtml.includes('rect-box-label-150x45.svg'), 'preview/index.html embeds 150x45mm rect box SVG');
+
+const storeHtml = fs.readFileSync(path.join(root, 'store/index.html'), 'utf8');
+assert(storeHtml.includes('"@type": "Product"') && storeHtml.includes('"@type": "FAQPage"'), 'store/index.html includes Product & FAQPage JSON-LD');
+assert(!storeHtml.includes('preview/index.html'), 'store/index.html has no link to internal preview hub');
 
 if (failed) {
   process.exit(1);

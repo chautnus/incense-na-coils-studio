@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146mm" height="91mm" viewBox="0 0 146 91" role="img" aria-label="Welcome &amp; Sample SKU Tracker Card 140x85mm">
+  <g id="layer-background">
+    <rect x="0" y="0" width="146" height="91" fill="#F4EFE6" />
+    <rect x="7" y="7" width="132" height="77" rx="1.5" fill="none" stroke="#C8BFAF" stroke-width="0.35" />
+    <rect x="12" y="45" width="122" height="27" rx="1.2" fill="#FFFFFF" stroke="#D9CFC0" stroke-width="0.35" />
+  </g>
+
+  <g id="layer-artwork">
+    <rect x="12" y="11" width="6.5" height="6.5" rx="0.7" fill="none" stroke="#8C3B2B" stroke-width="0.5" />
+    <text x="15.25" y="15.6" text-anchor="middle" font-family="'Noto Serif JP', Georgia, serif" font-size="3.9" fill="#8C3B2B" font-weight="600">香</text>
+    <!-- Checkboxes for Free Sample SKU Tracker -->
+    <rect x="16" y="54.2" width="3.2" height="3.2" rx="0.4" fill="none" stroke="#1F1D1A" stroke-width="0.4" />
+    <rect x="16" y="60.5" width="3.2" height="3.2" rx="0.4" fill="none" stroke="#1F1D1A" stroke-width="0.4" />
+    <rect x="76" y="54.2" width="3.2" height="3.2" rx="0.4" fill="none" stroke="#1F1D1A" stroke-width="0.4" />
+    <rect x="76" y="60.5" width="3.2" height="3.2" rx="0.4" fill="none" stroke="#1F1D1A" stroke-width="0.4" />
+  </g>
+
+  <g id="layer-typography" fill="#1F1D1A" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <text data-role="brand-name" x="21.5" y="15.8" font-family="'Cormorant Garamond', Georgia, serif" font-size="6.0" font-weight="600" letter-spacing="1.2">ZenCue</text>
+    <text x="12" y="23.0" font-family="'Cormorant Garamond', Georgia, serif" font-size="4.4" font-weight="600">Welcome to Quiet, Real Vietnamese Air.</text>
+    <text x="12" y="28.2" font-size="1.95" fill="#3A352F">Thank you for welcoming small-batch Vietnamese agarwood into your space. Each stick and coil is crafted</text>
+    <text x="12" y="31.5" font-size="1.95" fill="#3A352F">without bamboo cores or synthetic fragrance—giving you a clean, low-smoke ritual with contained ash.</text>
+    <text x="12" y="36.2" font-size="1.95" font-weight="600" fill="#8C3B2B">Scent Notes: Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</text>
+    <text x="12" y="40.5" font-size="1.8" fill="#5E564B">Questions or feedback? Message us anytime—we personally reply to every note.</text>
+
+    <text x="16" y="50.5" font-size="2.1" font-weight="700" letter-spacing="0.4" fill="#8C3B2B">YOUR COMPLIMENTARY SAMPLE INSIDE (MATCHES OUR STOREFRONT SKUS):</text>
+    <text x="21.5" y="56.7" font-size="1.85" font-weight="500">SKU-01: Travel Pack Coils (Ø60mm)</text>
+    <text x="21.5" y="63.0" font-size="1.85" font-weight="500">SKU-02: Lay-Flat Coreless Sticks (13cm)</text>
+    <text x="81.5" y="56.7" font-size="1.85" font-weight="500">SKU-03: Aged Reserve Oud Sample</text>
+    <text x="81.5" y="63.0" font-size="1.85" font-weight="500">SKU-04: Honeyed Agarwood Blend</text>
+    <text x="16" y="69.0" font-size="1.75" fill="#5E564B">Hand-checked by: ______________   Batch: ________</text>
+
+    <text x="12" y="78.8" font-size="2.0" font-weight="700">15% OFF YOUR NEXT REFILL OR GIFT SET — CODE: CALM15</text>
+    <text x="12" y="82.2" font-size="1.65" fill="#5E564B">Shop online: zencue.com (or search "ZenCue Agarwood" on Etsy) • Handcrafted in Vietnam</text>
+  </g>
+
+  <g id="layer-dieline" fill="none">
+    <rect x="0.2" y="0.2" width="145.6" height="90.6" stroke="#00A8E8" stroke-width="0.25" stroke-dasharray="1.5 1" />
+    <rect x="3" y="3" width="140" height="85" stroke="#E63946" stroke-width="0.3" stroke-dasharray="2 1" />
+    <rect x="7" y="7" width="132" height="77" stroke="#2A9D8F" stroke-width="0.25" stroke-dasharray="1 1" />
+  </g>
+</svg>
