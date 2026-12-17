@@ -1,4 +1,4 @@
-# Zenlo — Quy Chuẩn Thông Điệp & Thiết Kế (4-Pillar User-Benefit Listing & FTC-Safe Standard)
+# Marvin's Incense — Quy Chuẩn Thông Điệp & Thiết Kế (4-Pillar User-Benefit Listing & FTC-Safe Standard)
 
 > **Áp dụng bắt buộc** cho mọi listing Amazon/Etsy, website khách hàng (`store/index.html`), bao bì SVG (`designs/svg/*.svg`), tài liệu in ấn và nội dung Social Media trong dự án `c:\dev\Incense`.
 
@@ -17,7 +17,7 @@
 
 ## 2. Cấu trúc Listing Chuẩn Amazon & Etsy + SEO (`store/index.html`)
 
-1. **Title SEO (≤140 ký tự):** Đặt từ khóa chính + 4 lợi ích cốt lõi ngay đầu (*ZenCue Natural Vietnamese Agarwood Incense — Low-Smoke Bamboo-Free, Mess-Free Ash-Catching Travel Pack*).
+1. **Title SEO (≤140 ký tự):** Đặt từ khóa chính + 4 lợi ích cốt lõi ngay đầu (*Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless, Low-Smoke, Mess-Free Travel Pack*).
 2. **5 Bullet Points (Above-the-Fold):**
    - Bullet 1: Natural Agarwood & No Synthetic Chemicals (Origin + Ingredients).
    - Bullet 2: Low-Smoke Bamboo-Free Burn (Apartment & Sensitive-Nose Comfort).

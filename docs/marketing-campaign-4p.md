@@ -1,4 +1,4 @@
-# Zenlo — Chiến Dịch Marketing 4P + Packaging & Proof (Bắc Mỹ: US & Canada)
+# Marvin's Incense — Chiến Dịch Marketing 4P + Packaging & Proof (Bắc Mỹ: US & Canada)
 
 > **Cơ sở dữ liệu:** Kết hợp **4 Thông điệp chốt của Founder** + **Nghiên cứu 295 SP / 131 Shop / 808 Reviews Etsy** (`preview/index.html` Tab 6).
 

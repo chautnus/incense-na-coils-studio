@@ -13,6 +13,7 @@ const requiredFiles = [
   'designs/svg/card-welcome-sample-140x85.svg',
   'docs/marketing-campaign-4p.md',
   'docs/social-media-strategy.md',
+  'designs/brand/marvins-incense-logo.jpg',
   'store/index.html',
   'preview/index.html',
   'index.html'
@@ -66,17 +67,22 @@ assert(previewHtml.includes('id="brandInput"') && previewHtml.includes('export-b
 assert(previewHtml.includes('data-tab="tab-social"'), 'preview/index.html includes Social Media Strategy tab');
 assert(previewHtml.includes('rect-box-label-150x45.svg'), 'preview/index.html embeds 150x45mm rect box SVG');
 assert(!/zencue/i.test(previewHtml), 'preview/index.html has zero remaining ZenCue references');
+assert(!/zenlo/i.test(previewHtml), 'preview/index.html has zero remaining Zenlo references');
+assert(previewHtml.includes('marvins-incense-logo.jpg'), 'preview/index.html embeds official Marvin\'s Incense logo');
 
 const storeHtml = fs.readFileSync(path.join(root, 'store/index.html'), 'utf8');
 assert(storeHtml.includes('"@type": "Product"') && storeHtml.includes('"@type": "FAQPage"'), 'store/index.html includes Product & FAQPage JSON-LD');
 assert(!storeHtml.includes('preview/index.html'), 'store/index.html has no link to internal preview hub');
 assert(!/zencue/i.test(storeHtml), 'store/index.html has zero remaining ZenCue references');
+assert(!/zenlo/i.test(storeHtml), 'store/index.html has zero remaining Zenlo references');
+assert(storeHtml.includes('marvins-incense-logo.jpg'), 'store/index.html embeds official Marvin\'s Incense logo');
 assert(storeHtml.includes('id="agarwood-benefits"'), 'store/index.html includes Natural Agarwood benefits section');
 assert(/ultra-slim/i.test(storeHtml), 'store/index.html highlights ultra-slim coreless stick advantage');
 
 for (const rel of allSvgFiles) {
   const content = fs.readFileSync(path.join(root, rel), 'utf8');
   assert(!/zencue/i.test(content), `${rel} has zero remaining ZenCue references`);
+  assert(!/zenlo/i.test(content), `${rel} has zero remaining Zenlo references`);
 }
 
 if (failed) {
