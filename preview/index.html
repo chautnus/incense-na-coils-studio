@@ -461,6 +461,7 @@
       <button class="tab-btn" type="button" data-tab="tab-studio">5. Bao bì &amp; SVG Studio</button>
       <button class="tab-btn" type="button" data-tab="tab-competitors">6. Đối thủ Etsy &amp; Review (295 SP)</button>
       <button class="tab-btn" type="button" data-tab="tab-social">7. Chiến lược Social Media</button>
+      <button class="tab-btn" type="button" data-tab="tab-leaflet">8. Leaflet In 1 Mặt (Letter Gấp 3)</button>
     </div>
     <div class="edit-tools">
       <span id="saveStatus">Editable inline (auto-saved)</span>
@@ -1793,6 +1794,24 @@ Ships tracked from Canada (Free Shipping in Canada).</div>
         </div>
       </section>
     </div>
+
+    <div class="tab-panel" id="tab-leaflet-wrap" data-tab-panel="tab-leaflet">
+      <div class="doc-card" style="margin-bottom:16px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px;">
+          <div>
+            <p class="section-title" style="margin:0 0 4px;">Print-Ready Tri-Fold Leaflet — 1 Mặt · US Letter Landscape (11" × 8.5")</p>
+            <p style="margin:0; font-size:13px; color:var(--muted);">Thiết kế 3 cột đều (3.67" | 3.67" | 3.66") chuẩn in 1 mặt, gấp làm 3 (chữ Z hoặc cuộn chữ C). Hỗ trợ ẩn/hiện đường gấp và in PDF trực tiếp.</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <a class="btn btn-primary" href="./leaflet-trifold-letter.html" target="_blank" rel="noopener noreferrer">🖨️ Mở Trang In Riêng (Full Sheet Letter)</a>
+            <button class="btn" type="button" id="printLeafletIframeBtn">In trực tiếp từ khung này</button>
+          </div>
+        </div>
+        <div style="border:1px solid var(--border); border-radius:10px; overflow:hidden; background:#E7E1D6;">
+          <iframe id="leafletPreviewFrame" src="./leaflet-trifold-letter.html" title="Marvin's Incense Tri-Fold Letter Leaflet Preview" style="width:100%; height:920px; border:0; display:block;"></iframe>
+        </div>
+      </div>
+    </div>
   </main>
 
   <script>
@@ -1952,6 +1971,17 @@ Ships tracked from Canada (Free Shipping in Canada).</div>
         setTimeout(() => { btn.textContent = prev; }, 1200);
       });
     });
+
+    const printLeafletIframeBtn = document.getElementById('printLeafletIframeBtn');
+    const leafletPreviewFrame = document.getElementById('leafletPreviewFrame');
+    if (printLeafletIframeBtn && leafletPreviewFrame) {
+      printLeafletIframeBtn.addEventListener('click', () => {
+        if (leafletPreviewFrame.contentWindow) {
+          leafletPreviewFrame.contentWindow.focus();
+          leafletPreviewFrame.contentWindow.print();
+        }
+      });
+    }
   </script>
 </body>
 </html>
