@@ -22,9 +22,9 @@
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "CAD",
-      "lowPrice": "27.00",
-      "highPrice": "75.00",
-      "offerCount": "4",
+      "lowPrice": "2.00",
+      "highPrice": "34.80",
+      "offerCount": "6",
       "availability": "https://schema.org/InStock"
     }
   }
@@ -546,15 +546,15 @@
     <section class="listing-grid" aria-label="Product Listing">
       <div class="gallery-card">
         <div class="main-stage" id="galleryStage">
-          <span class="stage-badge" id="stageBadge">Ø60mm Round Travel Tin — 24 Agarwood Coils</span>
-          <img id="stageImg" src="../designs/mockups/round-box-mockup-washi.png" alt="Marvin's Incense Natural Vietnamese Agarwood Ø60mm Round Travel Tin" />
+          <span class="stage-badge" id="stageBadge">Round Travel Pack (1 Coil) — Marvin's Incense</span>
+          <img id="stageImg" src="../designs/svg/lid-concept-01-enso-spiral.svg" alt="Marvin's Incense Round Travel Pack Label" style="background:#F4EFE6; padding:12px;" />
           <div id="stageCustom" style="display:none; max-width:460px;"></div>
         </div>
 
         <div class="thumbs" role="tablist" aria-label="Product views">
-          <button class="thumb-btn active" type="button" data-view="washi">1. Washi Tin</button>
-          <button class="thumb-btn" type="button" data-view="sumi">2. Sumi Tin</button>
-          <button class="thumb-btn" type="button" data-view="scents">3. 3 Scents</button>
+          <button class="thumb-btn active" type="button" data-view="washi">1. Washi Pack</button>
+          <button class="thumb-btn" type="button" data-view="sumi">2. Sumi Pack</button>
+          <button class="thumb-btn" type="button" data-view="scents">3. 3 Products</button>
           <button class="thumb-btn" type="button" data-view="agarwood">4. About Agarwood</button>
           <button class="thumb-btn" type="button" data-view="notes">5. Scent Guide</button>
         </div>
@@ -562,8 +562,8 @@
         <div class="pillar-strip">
           <div class="pillar-mini"><strong>1. Pure Agarwood</strong><span>Natural Aquilaria crassna</span></div>
           <div class="pillar-mini"><strong>2. Ultra-Slim Coreless</strong><span>Delicate low-smoke wisp</span></div>
-          <div class="pillar-mini"><strong>3. 3 Signature Scents</strong><span>Agarwood • Coffee • Seasonal</span></div>
-          <div class="pillar-mini"><strong>4. Pocket Sanctuary</strong><span>Ø60mm tin &amp; 13cm sticks</span></div>
+          <div class="pillar-mini"><strong>3. 3 Separate Products</strong><span>Agarwood • Coffee • Seasonal</span></div>
+          <div class="pillar-mini"><strong>4. 2 Package Formats</strong><span>Round 1-Coil ($2+) • Box ($29+)</span></div>
         </div>
       </div>
 
@@ -572,51 +572,43 @@
           <span>MARVIN'S INCENSE OFFICIAL • HANDCRAFTED IN VIETNAM</span>
           <span>IN STOCK • SHIPS FROM CANADA</span>
         </div>
-        <h1 class="listing-title">Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless Sticks &amp; Travel Coils</h1>
+        <h1 class="listing-title">Marvin's Incense Natural Vietnamese Agarwood — 3 Signature Products</h1>
 
         <div class="rating-row">
           <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</span>
-          <span>3 Scents: <strong>Agarwood • Coffee • Seasonal Greetings</strong></span>
+          <span>3 Products: <strong>Pure Agarwood (+20%) • Coffee • Seasonal Greetings</strong></span>
           <span>Ideal Room: <strong>150–350 sq ft</strong></span>
         </div>
 
         <div class="price-row">
-          <span class="price-main" id="skuPrice">$29 CAD</span>
-          <span class="price-sub" id="skuNote">Pocket-Sized Travel Tin • 24 Coils</span>
+          <span class="price-main" id="skuPrice">$2.40 CAD</span>
+          <span class="price-sub" id="skuNote">Pure Agarwood (+20%) • Round Travel Pack (1 Coil)</span>
         </div>
         <div style="font-size:12.5px; color:var(--muted);" id="skuDetail">
-          Includes 24 Bamboo-Free Agarwood Coils (~25 min burn each, Net Wt. 20g) inside a Ø60×22mm travel tin + 1 Labeled Sample.
+          1 Bamboo-Free Coil (~25 min burn) in a compact round travel pack + 1 Labeled Sample.
         </div>
 
-        <div class="sku-label">1. Choose Your Signature Scent:</div>
-        <div class="scent-pills" role="radiogroup" aria-label="Scent Selector">
-          <button class="scent-pill active" type="button" data-scent="Pure Agarwood">Pure Agarwood</button>
+        <div class="sku-label">1. Select Product (3 Separate Scents):</div>
+        <div class="scent-pills" role="radiogroup" aria-label="Product Selector">
+          <button class="scent-pill active" type="button" data-scent="Pure Agarwood">Pure Agarwood (+20%)</button>
           <button class="scent-pill" type="button" data-scent="Coffee">Coffee</button>
           <button class="scent-pill" type="button" data-scent="Seasonal Greetings">Seasonal Greetings</button>
         </div>
 
-        <div class="sku-label">2. Choose Your Format / Pack:</div>
-        <div class="sku-grid" role="radiogroup" aria-label="SKU Selector">
-          <button class="sku-btn active" type="button" data-sku="coils">
-            <span class="s-name">Travel Pack Round Tin (Ø60mm)</span>
-            <span class="s-meta">$29 CAD • 24 Coils (~25 min ea)</span>
+        <div class="sku-label">2. Select Package Format (2 Packages):</div>
+        <div class="sku-grid" role="radiogroup" aria-label="Package Selector">
+          <button class="sku-btn active" type="button" data-sku="round-pack">
+            <span class="s-name">Round Travel Pack (1 Coil)</span>
+            <span class="s-meta" id="metaRound">$2.40 CAD (Coffee/Seasonal: $2.00)</span>
           </button>
-          <button class="sku-btn" type="button" data-sku="sticks">
-            <span class="s-name">Ultra-Slim Coreless Sticks</span>
-            <span class="s-meta">$27 CAD • 20 Sticks (13cm, ~15–20m)</span>
-          </button>
-          <button class="sku-btn" type="button" data-sku="trio-coils">
-            <span class="s-name">3-Scent Discovery Trio (Coils)</span>
-            <span class="s-meta">$75 CAD • All 3 Scents (Free Ship)</span>
-          </button>
-          <button class="sku-btn" type="button" data-sku="trio-sticks">
-            <span class="s-name">3-Scent Coreless Sticks Set</span>
-            <span class="s-meta">$72 CAD • 60 Sticks (3 Scents × 20)</span>
+          <button class="sku-btn" type="button" data-sku="boxed-sticks">
+            <span class="s-name">Boxed Sticks (Que Hộp · 13cm)</span>
+            <span class="s-meta" id="metaBoxed">$34.80 CAD (Coffee/Seasonal: $29.00)</span>
           </button>
         </div>
 
         <div class="cta-row">
-          <button class="btn btn-primary" type="button" id="reserveBtn">Order Selected Pack — <span id="ctaPrice">$29 CAD</span></button>
+          <button class="btn btn-primary" type="button" id="reserveBtn">Order Selected Product — <span id="ctaPrice">$2.40 CAD</span></button>
         </div>
 
         <div class="trust-row">
@@ -667,30 +659,33 @@
       </div>
     </section>
 
-    <!-- 3 SIGNATURE SCENTS -->
+    <!-- 3 SEPARATE PRODUCTS -->
     <section class="section" id="scents">
       <div class="section-head">
-        <h2>Our 3 Signature Scents</h2>
-        <span>Every scent is crafted on a pure, bamboo-free Vietnamese agarwood base</span>
+        <h2>3 Separate Products</h2>
+        <span>Each scent is sold as its own dedicated product line in either package format</span>
       </div>
       <div class="grid-3">
         <div class="card">
-          <span class="scent-tag">01 · Timeless Calm</span>
+          <span class="scent-tag">Product 01 · +20% Reserve</span>
           <h3>Pure Agarwood (<em>Trầm Hương</em>)</h3>
           <p style="margin-bottom:8px;"><strong>Notes:</strong> Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</p>
-          <p>Pure cultivated Vietnamese <em>Aquilaria crassna</em> with zero added oils. Smooth, grounding warmth ideal for meditation, reading, and evening decompression.</p>
+          <p style="margin-bottom:8px;">Pure cultivated Vietnamese <em>Aquilaria crassna</em> heartwood resin—our flagship single-origin product.</p>
+          <p><strong>Round Travel Pack (1 Coil):</strong> $2.40 CAD<br /><strong>Boxed Sticks:</strong> $34.80 CAD</p>
         </div>
         <div class="card">
-          <span class="scent-tag">02 · Morning &amp; Desk Ritual</span>
+          <span class="scent-tag">Product 02 · Morning &amp; Desk</span>
           <h3>Coffee (<em>Cà Phê</em>)</h3>
           <p style="margin-bottom:8px;"><strong>Notes:</strong> Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood</p>
-          <p>Inspired by slow morning coffee culture—cozy roasted warmth balanced by clean, low-smoke agarwood for creative work and rainy afternoons.</p>
+          <p style="margin-bottom:8px;">Cozy roasted café warmth balanced by clean, low-smoke agarwood for creative work and rainy afternoons.</p>
+          <p><strong>Round Travel Pack (1 Coil):</strong> $2.00 CAD<br /><strong>Boxed Sticks:</strong> $29.00 CAD</p>
         </div>
         <div class="card">
-          <span class="scent-tag">03 · Festive Heritage</span>
+          <span class="scent-tag">Product 03 · Festive Heritage</span>
           <h3>Seasonal Greetings (<em>Vị Tết</em>)</h3>
           <p style="margin-bottom:8px;"><strong>Notes:</strong> Warm Festive Botanicals • Gentle Cinnamon &amp; Citrus • Resinous Oud</p>
-          <p>Crafted in the spirit of Vietnamese Tết celebrations—an uplifting, welcoming aroma made for cozy gatherings, new beginnings, and thoughtful gifting.</p>
+          <p style="margin-bottom:8px;">Inspired by Vietnamese Tết celebrations—warm, uplifting aroma made for gatherings and gifting.</p>
+          <p><strong>Round Travel Pack (1 Coil):</strong> $2.00 CAD<br /><strong>Boxed Sticks:</strong> $29.00 CAD</p>
         </div>
       </div>
     </section>
@@ -729,25 +724,25 @@
     <!-- EXACT FORMATS & DIMENSIONS -->
     <section class="section" id="dimensions">
       <div class="section-head">
-        <h2>Product Formats &amp; Verified Specifications</h2>
-        <span>Compact, travel-ready packs crafted for clean indoor burning</span>
+        <h2>2 Package Formats &amp; Verified Pricing</h2>
+        <span>Available across all 3 separate products (Pure Agarwood is +20%)</span>
       </div>
       <div class="grid-2">
         <div class="card">
-          <h3>Ø60 × 22 mm Travel Tin (Agarwood Coils)</h3>
-          <p style="margin-bottom:10px;">Pocket-sized round tin (<strong>2.36 in diameter</strong>) built for carry-on luggage, backpacks, and minimalist shelves. Burn flat on any heat-resistant ceramic or brass dish.</p>
+          <h3>Package 1 · Round Travel Pack (1 Coil)</h3>
+          <p style="margin-bottom:10px;">Single-coil pocket round pack designed for sampling, carry-on luggage, and hotel stays. Burn flat on any heat-resistant ceramic or brass dish.</p>
           <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
-            <li><strong>Total Weight:</strong> ~65 g • Net Wt. 0.7 oz (20 g)</li>
-            <li><strong>Contents:</strong> 24 Bamboo-Free Coils (Available in Agarwood, Coffee, or Seasonal Greetings)</li>
+            <li><strong>Price:</strong> $2.00 CAD (Coffee / Seasonal Greetings) • <strong>$2.40 CAD</strong> (Pure Agarwood +20%)</li>
+            <li><strong>Contents:</strong> 1 Bamboo-Free Coil per pack</li>
             <li><strong>Burn Time:</strong> ~25 minutes per coil • Zero bamboo core</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Ultra-Slim Coreless Sticks Pack (130 mm)</h3>
-          <p style="margin-bottom:10px;">Protective rigid kraft pack holding 20 ultra-slim, bamboo-coreless sticks (<strong>130 mm / 5.1 in</strong>). Pairs seamlessly with your favorite ceramic incense dish, brass pin holder, or ash bed.</p>
+          <h3>Package 2 · Boxed Sticks (Que Hộp · 130 mm)</h3>
+          <p style="margin-bottom:10px;">Full-size boxed pack of ultra-slim, bamboo-coreless sticks (<strong>130 mm / 5.1 in</strong>). Pairs seamlessly with your ceramic incense dish, brass pin holder, or ash bed.</p>
           <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
-            <li><strong>Net Weight:</strong> 0.5 oz (14 g) • 20 Ultra-Slim Sticks</li>
-            <li><strong>Scents:</strong> Pure Agarwood, Coffee, or Seasonal Greetings</li>
+            <li><strong>Price:</strong> $29.00 CAD (Coffee / Seasonal Greetings) • <strong>$34.80 CAD</strong> (Pure Agarwood +20%)</li>
+            <li><strong>Format:</strong> Ultra-Slim Coreless Sticks Box</li>
             <li><strong>Burn Time:</strong> ~15–20 minutes per stick • Delicate low-smoke wisp</li>
           </ul>
         </div>
@@ -842,41 +837,40 @@
   </div>
 
   <script>
-    const skus = {
-      coils: {
-        name: 'Travel Pack Round Tin (Ø60mm)',
-        price: '$29 CAD',
-        note: 'Pocket-Sized Travel Tin • 24 Coils',
-        detail: 'Includes 24 Bamboo-Free Agarwood Coils (~25 min burn each, Net Wt. 20g) inside a Ø60×22mm travel tin + 1 Labeled Sample.'
+    const pricing = {
+      'Pure Agarwood': {
+        'round-pack': { price: '$2.40 CAD', note: 'Pure Agarwood (+20%) • Round Travel Pack (1 Coil)', detail: '1 Bamboo-Free Pure Agarwood Coil (~25 min burn) in a compact round travel pack + 1 Labeled Sample.' },
+        'boxed-sticks': { price: '$34.80 CAD', note: 'Pure Agarwood (+20%) • Boxed Sticks', detail: 'Full box of Ultra-Slim Coreless Pure Agarwood Sticks (13cm, ~15–20 min burn each) + 1 Labeled Sample.' }
       },
-      sticks: {
-        name: 'Ultra-Slim Coreless Sticks Pack',
-        price: '$27 CAD',
-        note: 'Daily Ritual Pack • 20 Coreless Sticks',
-        detail: 'Includes 20 Ultra-Slim Coreless Vietnamese Agarwood Sticks (13cm, ~15–20 min burn each, Net Wt. 14g) in protective rigid kraft packaging + 1 Labeled Sample.'
+      'Coffee': {
+        'round-pack': { price: '$2.00 CAD', note: 'Coffee • Round Travel Pack (1 Coil)', detail: '1 Bamboo-Free Coffee Coil (~25 min burn) in a compact round travel pack + 1 Labeled Sample.' },
+        'boxed-sticks': { price: '$29.00 CAD', note: 'Coffee • Boxed Sticks', detail: 'Full box of Ultra-Slim Coreless Coffee Sticks (13cm, ~15–20 min burn each) + 1 Labeled Sample.' }
       },
-      'trio-coils': {
-        name: '3-Scent Discovery Trio (Coils)',
-        price: '$75 CAD',
-        note: 'All 3 Scents • Free Shipping in Canada',
-        detail: 'Includes 3 Ø60mm Round Travel Tins (72 Coils total): Pure Agarwood + Coffee + Seasonal Greetings + Welcome & Sample Tracker Card.'
-      },
-      'trio-sticks': {
-        name: '3-Scent Coreless Sticks Gift Set',
-        price: '$72 CAD',
-        note: 'All 3 Scents • 60 Coreless Sticks',
-        detail: 'Includes 3 Rigid Kraft Packs (60 Ultra-Slim Sticks total): Pure Agarwood + Coffee + Seasonal Greetings + Welcome & Sample Tracker Card.'
+      'Seasonal Greetings': {
+        'round-pack': { price: '$2.00 CAD', note: 'Seasonal Greetings • Round Travel Pack (1 Coil)', detail: '1 Bamboo-Free Seasonal Greetings Coil (~25 min burn) in a compact round travel pack + 1 Labeled Sample.' },
+        'boxed-sticks': { price: '$29.00 CAD', note: 'Seasonal Greetings • Boxed Sticks', detail: 'Full box of Ultra-Slim Coreless Seasonal Greetings Sticks (13cm, ~15–20 min burn each) + 1 Labeled Sample.' }
       }
     };
 
-    let activeSku = 'coils';
+    let activeSku = 'round-pack';
     let activeScent = 'Pure Agarwood';
+
+    function renderBuyBox() {
+      const p = pricing[activeScent][activeSku];
+      document.getElementById('skuPrice').textContent = p.price;
+      document.getElementById('ctaPrice').textContent = p.price;
+      document.getElementById('skuNote').textContent = p.note;
+      document.getElementById('skuDetail').textContent = p.detail;
+      document.getElementById('metaRound').textContent = `${pricing[activeScent]['round-pack'].price} • 1 Coil per pack`;
+      document.getElementById('metaBoxed').textContent = `${pricing[activeScent]['boxed-sticks'].price} • Full Stick Box`;
+    }
 
     document.querySelectorAll('.scent-pill').forEach((btn) => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.scent-pill').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         activeScent = btn.dataset.scent;
+        renderBuyBox();
       });
     });
 
@@ -885,21 +879,17 @@
         document.querySelectorAll('.sku-btn').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         activeSku = btn.dataset.sku;
-        const s = skus[activeSku];
-        document.getElementById('skuPrice').textContent = s.price;
-        document.getElementById('ctaPrice').textContent = s.price;
-        document.getElementById('skuNote').textContent = s.note;
-        document.getElementById('skuDetail').textContent = s.detail;
+        renderBuyBox();
       });
     });
 
     const views = {
-      washi: { badge: 'Ø60mm Round Travel Tin (Washi) — 24 Coils', img: '../designs/mockups/round-box-mockup-washi.png', html: null },
-      sumi: { badge: 'Ø60mm Round Travel Tin (Sumi Charcoal) — 24 Coils', img: '../designs/mockups/round-box-mockup-sumi.png', html: null },
+      washi: { badge: 'Round Travel Pack (1 Coil) — Washi Label', img: '../designs/svg/lid-concept-01-enso-spiral.svg', html: null },
+      sumi: { badge: 'Round Travel Pack (1 Coil) — Sumi Charcoal Label', img: '../designs/svg/lid-concept-02-hanko-minimal.svg', html: null },
       scents: {
-        badge: '3 Signature Scents — Natural Agarwood Base',
+        badge: '3 Separate Products — Natural Agarwood Base',
         img: null,
-        html: '<h3 style="margin:0 0 10px; font-family:Cormorant Garamond,serif; font-size:26px;">3 Signature Scents</h3><p style="font-size:13.5px; color:#665F55; text-align:left; line-height:1.6;"><strong>1. Pure Agarwood:</strong> Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth.<br/><strong>2. Coffee:</strong> Warm Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood.<br/><strong>3. Seasonal Greetings:</strong> Festive Vietnamese Heritage Spice • Sweet Citrus • Resinous Oud.</p>'
+        html: '<h3 style="margin:0 0 10px; font-family:Cormorant Garamond,serif; font-size:26px;">3 Separate Products</h3><p style="font-size:13.5px; color:#665F55; text-align:left; line-height:1.6;"><strong>1. Pure Agarwood (+20%):</strong> $2.40 Round Pack / $34.80 Boxed Sticks.<br/><strong>2. Coffee:</strong> $2.00 Round Pack / $29.00 Boxed Sticks.<br/><strong>3. Seasonal Greetings (Vị Tết):</strong> $2.00 Round Pack / $29.00 Boxed Sticks.</p>'
       },
       agarwood: {
         badge: 'About Vietnamese Agarwood (Aquilaria crassna)',
@@ -935,9 +925,9 @@
 
     const modal = document.getElementById('orderModal');
     document.getElementById('reserveBtn').addEventListener('click', () => {
-      const s = skus[activeSku];
-      const scentText = activeSku.startsWith('trio') ? 'All 3 Scents (Agarwood, Coffee, Seasonal Greetings)' : activeScent;
-      document.getElementById('modalSummary').textContent = `Selected: ${s.name} — Scent: ${scentText} (${s.price}). ${s.detail}`;
+      const p = pricing[activeScent][activeSku];
+      const pkgName = activeSku === 'round-pack' ? 'Round Travel Pack (1 Coil)' : 'Boxed Sticks';
+      document.getElementById('modalSummary').textContent = `Selected Product: ${activeScent} • Package: ${pkgName} (${p.price}). ${p.detail}`;
       document.getElementById('orderMsg').textContent = '';
       modal.classList.add('open');
     });

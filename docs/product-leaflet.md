@@ -28,11 +28,11 @@ Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms
 - **Low-Smoke, Ultra-Slim Coreless Burn**
   Our ultra-slim sticks and coils contain no bamboo core. Without burning bamboo wood, there is no harsh char odor—only a delicate wisp of smoke suited for apartments and sensitive noses.
 
-- **3 Signature Scents Built on Natural Agarwood**
-  Choose timeless **Pure Agarwood (*Trầm Hương*)**, cozy **Coffee (*Cà Phê*)**, or warm festive **Seasonal Greetings (*Vị Tết*)**—each crafted on a clean Vietnamese agarwood base.
+- **3 Separate Products**
+  Each scent is crafted as its own dedicated product line: **Pure Agarwood (*Trầm Hương*)**, **Coffee (*Cà Phê*)**, and **Seasonal Greetings (*Vị Tết*)**.
 
-- **Compact Travel Pack**
-  Designed for home offices, carry-on bags, and hotel stays in two pocket-friendly formats: the **Ø60 mm Round Travel Tin** (24 Coils) and the **Ultra-Slim Coreless Sticks Pack** (20 Sticks, 130 mm).
+- **2 Package Formats**
+  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2 CAD** and **Boxed Sticks (Que hộp)** starting at **$29 CAD** (Pure Agarwood is +20% due to rare *Aquilaria crassna* heartwood resin).
 
 ---
 
@@ -61,16 +61,15 @@ Real natural agarwood opens softly—never like loud synthetic perfume.
 
 ---
 
-### The Collection
+### The 3 Separate Products & 2 Packages
 
-| Format | What's Inside | Burn Time & Size | Price |
-| :--- | :--- | :--- | :--- |
-| **Travel Pack Round Tin** | 24 Bamboo-Free Coils (Pure Agarwood, Coffee, or Seasonal Greetings) + 1 Labeled Sample | ~25 min/coil · Tin `Ø60 × 22 mm` (~65 g) | **$29 CAD** |
-| **Ultra-Slim Coreless Sticks** | 20 Coreless Sticks (`130 mm`) in rigid kraft pack (choose any of 3 scents) + 1 Labeled Sample | ~15–20 min/stick · Net Wt. `0.5 oz (14 g)` | **$27 CAD** |
-| **3-Scent Discovery Trio (Coils)** | All 3 Ø60 mm Round Travel Tins (72 Coils): Agarwood + Coffee + Seasonal Greetings | Full portable trio · Free Shipping in Canada | **$75 CAD** |
-| **3-Scent Coreless Sticks Set** | 60 Coreless Sticks (3 Scents × 20) + Welcome & Sample Tracker Card | Daily 3-scent ritual · Net Wt. `42 g` | **$72 CAD** |
+| Product | Round Travel Pack (1 Coil) | Boxed Sticks (Que Hộp · 13 cm) |
+| :--- | :--- | :--- |
+| **01 · Pure Agarwood (*Trầm Hương*)** *(+20%)* | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
+| **02 · Coffee (*Cà Phê*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
+| **03 · Seasonal Greetings (*Vị Tết*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
 
-*Every complimentary sample is clearly labeled by SKU and scent name so you can easily reorder your favorite.*
+*Every complimentary sample is clearly labeled by product name and SKU so you can easily reorder your favorite.*
 
 ---
 
