@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marvin's Incense — Natural Vietnamese Agarwood Incense | Ultra-Slim Coreless, Low-Smoke, Mess-Free Travel Pack</title>
-  <meta name="description" content="Breathe calm, headache-free Vietnamese agarwood air with Marvin's Incense. Ultra-slim bamboo-coreless sticks &amp; coils for low-smoke comfort, mess-free contained ash, and effortless travel." />
-  <meta property="og:title" content="Marvin's Incense — Natural Vietnamese Agarwood Incense | Low-Smoke Travel Pack" />
-  <meta property="og:description" content="What you get: Headache-Free Natural Agarwood • Delicate Ultra-Slim Low-Smoke • Zero Desk Ash Cleanup • Portable 15-Minute Sanctuary." />
+  <title>Marvin's Incense — Natural Vietnamese Agarwood Incense | Ultra-Slim Coreless, Low-Smoke | 3 Signature Scents</title>
+  <meta name="description" content="Breathe calm, headache-free Vietnamese agarwood air with Marvin's Incense. Ultra-slim bamboo-coreless sticks &amp; coils in 3 signature scents: Pure Agarwood, Coffee, and Seasonal Greetings." />
+  <meta property="og:title" content="Marvin's Incense — Natural Vietnamese Agarwood Incense | 3 Signature Scents" />
+  <meta property="og:description" content="Pure Vietnamese Agarwood (Aquilaria crassna) • Ultra-Slim Bamboo-Coreless Low-Smoke • 3 Scents: Agarwood, Coffee &amp; Seasonal Greetings." />
   <meta property="og:type" content="product" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,15 +15,15 @@
   {
     "@context": "https://schema.org/",
     "@type": "Product",
-    "name": "Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless, Low-Smoke, Mess-Free Travel Pack",
+    "name": "Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless Sticks & Travel Coils (Agarwood, Coffee, Seasonal Greetings)",
     "brand": { "@type": "Brand", "name": "Marvin's Incense" },
-    "description": "Calm, headache-free room air from cultivated Vietnamese Aquilaria crassna agarwood. Ultra-slim bamboo-coreless sticks deliver a delicate low-smoke wisp with zero ash cleanup inside a compact travel box.",
+    "description": "Calm, headache-free room air from cultivated Vietnamese Aquilaria crassna agarwood. Ultra-slim bamboo-coreless sticks and compact travel coils in 3 signature scents: Pure Agarwood, Coffee, and Seasonal Greetings.",
     "material": "Cultivated Vietnamese Aquilaria crassna agarwood, Litsea glutinosa natural plant binder",
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "CAD",
       "lowPrice": "27.00",
-      "highPrice": "79.00",
+      "highPrice": "75.00",
       "offerCount": "4",
       "availability": "https://schema.org/InStock"
     }
@@ -36,6 +36,22 @@
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "What is Vietnamese Agarwood (Trầm Hương / Oud)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Agarwood is the rare, naturally resinous heartwood formed inside Vietnamese Aquilaria crassna trees. Unlike synthetic-dipped incense, real agarwood releases a soft, velvety warm wood aroma prized for centuries in Japanese Kōdō rituals and fine perfumery."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What 3 scents does Marvin's Incense offer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We craft three signature scents built on natural Vietnamese agarwood: Pure Agarwood (velvety warm wood & honeyed oud), Coffee (warm roasted Vietnamese coffee bean & subtle cocoa), and Seasonal Greetings (festive Vietnamese heritage spice & warm citrus)."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Does Marvin's Incense contain synthetic fragrance oils or bamboo cores?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -44,18 +60,10 @@
       },
       {
         "@type": "Question",
-        "name": "How does the Lay-Flat Wooden Box keep ash mess-free?",
+        "name": "How should I burn the coils and ultra-slim coreless sticks?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The 150 x 45 x 24 mm wooden box is longer than the 130 mm (13 cm) coreless stick and includes a breathable fireproof carbon-felt mat, so 100% of the ash rests cleanly inside the tray."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How strong is the scent and what room size is best?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Intensity is Light to Medium—warm velvety wood and golden honeyed oud rather than loud synthetic perfume. Ideal for 150 to 350 sq ft rooms such as apartments, home offices, bedrooms, and hotel rooms."
+          "text": "Light the tip for 3–5 seconds, gently blow out the flame, and rest the coil or stick on any heat-resistant ceramic saucer, brass incense holder, or fireproof ash dish in a well-ventilated room."
         }
       }
     ]
@@ -311,6 +319,41 @@
       color: var(--muted);
       margin: 16px 0 8px;
     }
+    .scent-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .scent-pill {
+      border: 1.5px solid var(--border);
+      background: var(--soft);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .scent-pill:hover { border-color: var(--ink); }
+    .scent-pill.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .scent-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
     .sku-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -487,39 +530,40 @@
       </span>
     </a>
     <div class="nav-links">
-      <a href="#agarwood-benefits">Why Agarwood</a>
+      <a href="#agarwood-benefits">About Agarwood</a>
+      <a href="#scents">3 Signature Scents</a>
       <a href="#scent-guide">Scent &amp; Room Guide</a>
-      <a href="#dimensions">Dimensions &amp; Ash Tray</a>
-      <a href="#comparison">Why Ultra-Slim Coreless</a>
+      <a href="#dimensions">Formats &amp; Specs</a>
+      <a href="#comparison">Why Coreless</a>
       <a href="#faq">Q&amp;A</a>
     </div>
   </nav>
 
   <main class="wrap" id="top">
-    <div class="breadcrumb">Home &rsaquo; Home Fragrance &rsaquo; Natural Incense &rsaquo; Marvin's Incense Vietnamese Agarwood Travel Collection</div>
+    <div class="breadcrumb">Home &rsaquo; Home Fragrance &rsaquo; Natural Incense &rsaquo; Marvin's Incense Vietnamese Agarwood Collection</div>
 
     <!-- AMAZON / ETSY HYBRID LISTING ABOVE THE FOLD -->
     <section class="listing-grid" aria-label="Product Listing">
       <div class="gallery-card">
         <div class="main-stage" id="galleryStage">
-          <span class="stage-badge" id="stageBadge">150×45mm Lay-Flat Box + 13cm Sticks</span>
-          <img id="stageImg" src="../Files/Gemini_Generated_Image_bwo6llbwo6llbwo6 (2).jpeg" alt="Marvin's Incense Natural Vietnamese Agarwood Ultra-Slim Coreless Sticks and Lay-Flat Wooden Box" />
+          <span class="stage-badge" id="stageBadge">Ø60mm Round Travel Tin — 24 Agarwood Coils</span>
+          <img id="stageImg" src="../designs/mockups/round-box-mockup-washi.png" alt="Marvin's Incense Natural Vietnamese Agarwood Ø60mm Round Travel Tin" />
           <div id="stageCustom" style="display:none; max-width:460px;"></div>
         </div>
 
         <div class="thumbs" role="tablist" aria-label="Product views">
-          <button class="thumb-btn active" type="button" data-view="box">1. Lay-Flat Box</button>
-          <button class="thumb-btn" type="button" data-view="tin">2. Round Travel Tin</button>
-          <button class="thumb-btn" type="button" data-view="ash">3. Ash-Contained</button>
-          <button class="thumb-btn" type="button" data-view="dims">4. Exact Size</button>
-          <button class="thumb-btn" type="button" data-view="notes">5. Scent Intensity</button>
+          <button class="thumb-btn active" type="button" data-view="washi">1. Washi Tin</button>
+          <button class="thumb-btn" type="button" data-view="sumi">2. Sumi Tin</button>
+          <button class="thumb-btn" type="button" data-view="scents">3. 3 Scents</button>
+          <button class="thumb-btn" type="button" data-view="agarwood">4. About Agarwood</button>
+          <button class="thumb-btn" type="button" data-view="notes">5. Scent Guide</button>
         </div>
 
         <div class="pillar-strip">
-          <div class="pillar-mini"><strong>1. Headache-Free Air</strong><span>Natural agarwood, no synthetics</span></div>
+          <div class="pillar-mini"><strong>1. Pure Agarwood</strong><span>Natural Aquilaria crassna</span></div>
           <div class="pillar-mini"><strong>2. Ultra-Slim Coreless</strong><span>Delicate low-smoke wisp</span></div>
-          <div class="pillar-mini"><strong>3. Zero Ash Cleanup</strong><span>Full-length tray + mat</span></div>
-          <div class="pillar-mini"><strong>4. Pocket Sanctuary</strong><span>Ø60mm &amp; 150×45mm travel</span></div>
+          <div class="pillar-mini"><strong>3. 3 Signature Scents</strong><span>Agarwood • Coffee • Seasonal</span></div>
+          <div class="pillar-mini"><strong>4. Pocket Sanctuary</strong><span>Ø60mm tin &amp; 13cm sticks</span></div>
         </div>
       </div>
 
@@ -528,44 +572,51 @@
           <span>MARVIN'S INCENSE OFFICIAL • HANDCRAFTED IN VIETNAM</span>
           <span>IN STOCK • SHIPS FROM CANADA</span>
         </div>
-        <h1 class="listing-title">Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless, Low-Smoke, Mess-Free Travel Pack</h1>
+        <h1 class="listing-title">Marvin's Incense Natural Vietnamese Agarwood — Ultra-Slim Coreless Sticks &amp; Travel Coils</h1>
 
         <div class="rating-row">
           <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</span>
-          <span>Scent Intensity: <strong>Light–Medium</strong></span>
+          <span>3 Scents: <strong>Agarwood • Coffee • Seasonal Greetings</strong></span>
           <span>Ideal Room: <strong>150–350 sq ft</strong></span>
         </div>
 
         <div class="price-row">
-          <span class="price-main" id="skuPrice">$45 CAD</span>
-          <span class="price-sub" id="skuNote">Recommended Starter • Zero Ash Mess</span>
+          <span class="price-main" id="skuPrice">$29 CAD</span>
+          <span class="price-sub" id="skuNote">Pocket-Sized Travel Tin • 24 Coils</span>
         </div>
         <div style="font-size:12.5px; color:var(--muted);" id="skuDetail">
-          Includes 20 Coreless Agarwood Sticks (13cm) + 150×45mm Wooden Lay-Flat Burner Box + Fireproof Carbon-Felt Mat + 1 Labeled Sample.
+          Includes 24 Bamboo-Free Agarwood Coils (~25 min burn each, Net Wt. 20g) inside a Ø60×22mm travel tin + 1 Labeled Sample.
         </div>
 
-        <div class="sku-label">Choose Your Format / Travel Pack:</div>
+        <div class="sku-label">1. Choose Your Signature Scent:</div>
+        <div class="scent-pills" role="radiogroup" aria-label="Scent Selector">
+          <button class="scent-pill active" type="button" data-scent="Pure Agarwood">Pure Agarwood</button>
+          <button class="scent-pill" type="button" data-scent="Coffee">Coffee</button>
+          <button class="scent-pill" type="button" data-scent="Seasonal Greetings">Seasonal Greetings</button>
+        </div>
+
+        <div class="sku-label">2. Choose Your Format / Pack:</div>
         <div class="sku-grid" role="radiogroup" aria-label="SKU Selector">
-          <button class="sku-btn active" type="button" data-sku="starter">
-            <span class="s-name">Lay-Flat Starter Kit (150×45mm)</span>
-            <span class="s-meta">$45 CAD • 20 Sticks + Wooden Box + Mat</span>
-          </button>
-          <button class="sku-btn" type="button" data-sku="coils">
+          <button class="sku-btn active" type="button" data-sku="coils">
             <span class="s-name">Travel Pack Round Tin (Ø60mm)</span>
-            <span class="s-meta">$29 CAD • 24 Agarwood Coils (~25m ea)</span>
+            <span class="s-meta">$29 CAD • 24 Coils (~25 min ea)</span>
           </button>
-          <button class="sku-btn" type="button" data-sku="refill">
-            <span class="s-name">Coreless Sticks Refill Pack</span>
-            <span class="s-meta">$27 CAD • 20 Sticks (13cm)</span>
+          <button class="sku-btn" type="button" data-sku="sticks">
+            <span class="s-name">Ultra-Slim Coreless Sticks</span>
+            <span class="s-meta">$27 CAD • 20 Sticks (13cm, ~15–20m)</span>
           </button>
-          <button class="sku-btn" type="button" data-sku="gift">
-            <span class="s-name">Complete Oud Travel Gift Set</span>
-            <span class="s-meta">$79 CAD • Kit + Refill + Coils (Free Ship)</span>
+          <button class="sku-btn" type="button" data-sku="trio-coils">
+            <span class="s-name">3-Scent Discovery Trio (Coils)</span>
+            <span class="s-meta">$75 CAD • All 3 Scents (Free Ship)</span>
+          </button>
+          <button class="sku-btn" type="button" data-sku="trio-sticks">
+            <span class="s-name">3-Scent Coreless Sticks Set</span>
+            <span class="s-meta">$72 CAD • 60 Sticks (3 Scents × 20)</span>
           </button>
         </div>
 
         <div class="cta-row">
-          <button class="btn btn-primary" type="button" id="reserveBtn">Order Selected Pack — <span id="ctaPrice">$45 CAD</span></button>
+          <button class="btn btn-primary" type="button" id="reserveBtn">Order Selected Pack — <span id="ctaPrice">$29 CAD</span></button>
         </div>
 
         <div class="trust-row">
@@ -577,21 +628,26 @@
         <div class="bullets-title">What You Get (User-Benefit Breakdown)</div>
         <ul class="bullets">
           <li><strong>Breathe Calm, Headache-Free Air (No Synthetic Chemicals):</strong> Enjoy warm, velvety wood scent without chemical irritation or heavy perfume fatigue—crafted purely from cultivated Vietnamese <em>Aquilaria crassna</em> agarwood and natural <em>Litsea glutinosa</em> plant binder.</li>
-          <li><strong>Ultra-Slim, Bamboo-Coreless Comfort (Delicate Low-Smoke):</strong> Because our ultra-slim sticks have no bamboo wood core, you never smell burnt wood or get choked by dense smoke—just a light, apartment-safe wisp for a clean 15–20 minute reset.</li>
-          <li><strong>Zero Ash Cleanup on Your Desk or Nightstand:</strong> Burn right next to your laptop or bedside without dust falling on furniture—our 150×45×24mm lay-flat box is longer than the 130mm stick and traps 100% of ash on a breathable fireproof mat.</li>
-          <li><strong>Carry Your Quiet Sanctuary Anywhere (2 Travel Formats):</strong> Turn any hotel room, studio, or office desk into a calm space in seconds with the pocket-sized <strong>Ø60mm Round Tin</strong> (24 Coils, ~65g) or slim <strong>150×45mm Wooden Box</strong> (~100g).</li>
-          <li><strong>Soft, Natural Scent That Respects Small Rooms:</strong> Opens gently with <em>Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</em> (Light–Medium strength) to comfortably ground 150–350 sq ft rooms without overwhelming you.</li>
+          <li><strong>Ultra-Slim, Bamboo-Coreless Comfort (Delicate Low-Smoke):</strong> Because our ultra-slim sticks and coils have no bamboo wood core, you never smell burnt wood or get choked by dense smoke—just a light, apartment-safe wisp for a clean 15–25 minute reset.</li>
+          <li><strong>3 Signature Scents for Every Mood:</strong> Choose timeless <strong>Pure Agarwood</strong> for deep calm, cozy <strong>Coffee</strong> for morning focus, or warm festive <strong>Seasonal Greetings</strong> inspired by Vietnamese Tết heritage—or collect all three in our Trio Set.</li>
+          <li><strong>Pocket-Sized Travel Sanctuary:</strong> Carry calm anywhere in the slim <strong>Ø60mm Round Travel Tin</strong> (24 Coils, ~65g) or protective <strong>Coreless Sticks Pack</strong> (20 Sticks, 13cm)—pair with any heat-resistant ceramic dish or incense holder.</li>
+          <li><strong>Soft, Natural Scent That Respects Small Rooms:</strong> Light–Medium strength (2.5/5) formulated to comfortably ground 150–350 sq ft apartments, home offices, bedrooms, and hotel rooms without overwhelming you.</li>
         </ul>
       </div>
     </section>
 
-    <!-- WHY NATURAL AGARWOOD: HUMAN BENEFITS FIRST, THEN CULTURAL VALUE -->
+    <!-- ABOUT AGARWOOD: INTRODUCTION + EVERYDAY BENEFITS -->
     <section class="section" id="agarwood-benefits">
       <div class="section-head">
-        <h2>Why Natural Vietnamese Agarwood? — Everyday Calm, Rare Wood</h2>
-        <span>What it does for your mind &amp; space first—and why real <em>Aquilaria crassna</em> is prized</span>
+        <h2>About Agarwood (<em>Trầm Hương / Oud</em>) — Nature's Rare Resin</h2>
+        <span>What real Vietnamese agarwood is, how it forms, and why it calms modern spaces</span>
       </div>
-      <div class="grid-2" style="margin-bottom:16px;">
+      <div class="card" style="background:var(--soft); margin-bottom:18px; border-left:4px solid var(--accent);">
+        <h3 style="font-family:'Cormorant Garamond',serif; font-size:25px; margin-bottom:8px;">What Is Agarwood?</h3>
+        <p style="font-size:14.5px; color:#34302B; margin-bottom:10px;"><strong>Agarwood</strong> (known in Vietnam as <em>Trầm Hương</em> and in fine perfumery as <em>Oud</em>) is one of the world's rarest natural botanical aromatics. It forms slowly inside the heartwood of Vietnamese <em>Aquilaria crassna</em> trees: when the tree heals itself naturally, it produces a rich, dark, honeyed aromatic resin deep within the pale wood.</p>
+        <p style="font-size:14px; color:#3A352F;">Unlike conventional incense dipped in synthetic lab oils, authentic Vietnamese agarwood carries an intricate, living warmth—woody, subtly sweet, and deeply grounding. For centuries, it has been the centerpiece of Japanese <em>Kōdō</em> ("Way of Fragrance") ceremonies and haute perfumery—treasured not to mask a room, but to quiet the senses.</p>
+      </div>
+      <div class="grid-2">
         <div class="card">
           <h3>1. Quiets a Racing Mind After Work</h3>
           <p>The warm, velvety wood aroma naturally signals your nervous system to slow down—helping you release daily tension and transition gently into evening rest without synthetic heaviness.</p>
@@ -602,35 +658,59 @@
         </div>
         <div class="card">
           <h3>3. Deepens Breath &amp; Mindful Pauses</h3>
-          <p>A delicate, ultra-slim smoke wisp encourages slower, deeper breathing—making a 15–20 minute burn the ideal timer for morning tea, stretching, yoga, or meditation.</p>
+          <p>A delicate, ultra-slim smoke wisp encourages slower, deeper breathing—making a 15–25 minute burn the ideal timer for morning tea, stretching, yoga, or meditation.</p>
         </div>
         <div class="card">
           <h3>4. Refreshes Apartments Without Headaches</h3>
           <p>Replaces stale indoor air with subtle, natural warmth that won’t cling to curtains or trigger the headaches often caused by synthetic dipped sticks.</p>
         </div>
       </div>
-      <div class="card" style="background:var(--soft);">
-        <h3 style="font-family:'Cormorant Garamond',serif; font-size:23px; margin-bottom:6px;">What Makes Real Agarwood (<em>Trầm Hương / Oud</em>) So Valuable?</h3>
-        <p style="font-size:14px; color:#3A352F;">Unlike ordinary scented wood dipped in lab fragrance, real agarwood forms slowly inside Vietnamese <em>Aquilaria crassna</em> trees as the heartwood produces rare, honeyed aromatic resin. For centuries across Japanese <em>Kōdō</em> incense ceremonies and luxury perfumery, it has been treasured not as a loud air freshener, but as a quiet ritual to settle the senses.</p>
+    </section>
+
+    <!-- 3 SIGNATURE SCENTS -->
+    <section class="section" id="scents">
+      <div class="section-head">
+        <h2>Our 3 Signature Scents</h2>
+        <span>Every scent is crafted on a pure, bamboo-free Vietnamese agarwood base</span>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="scent-tag">01 · Timeless Calm</span>
+          <h3>Pure Agarwood (<em>Trầm Hương</em>)</h3>
+          <p style="margin-bottom:8px;"><strong>Notes:</strong> Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</p>
+          <p>Pure cultivated Vietnamese <em>Aquilaria crassna</em> with zero added oils. Smooth, grounding warmth ideal for meditation, reading, and evening decompression.</p>
+        </div>
+        <div class="card">
+          <span class="scent-tag">02 · Morning &amp; Desk Ritual</span>
+          <h3>Coffee (<em>Cà Phê</em>)</h3>
+          <p style="margin-bottom:8px;"><strong>Notes:</strong> Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood</p>
+          <p>Inspired by slow morning coffee culture—cozy roasted warmth balanced by clean, low-smoke agarwood for creative work and rainy afternoons.</p>
+        </div>
+        <div class="card">
+          <span class="scent-tag">03 · Festive Heritage</span>
+          <h3>Seasonal Greetings (<em>Vị Tết</em>)</h3>
+          <p style="margin-bottom:8px;"><strong>Notes:</strong> Warm Festive Botanicals • Gentle Cinnamon &amp; Citrus • Resinous Oud</p>
+          <p>Crafted in the spirit of Vietnamese Tết celebrations—an uplifting, welcoming aroma made for cozy gatherings, new beginnings, and thoughtful gifting.</p>
+        </div>
       </div>
     </section>
 
     <!-- SCENT PROFILE & ROOM EXPECTATION GUIDE (ANTI 1-3 STAR PROTECTION) -->
     <section class="section" id="scent-guide">
       <div class="section-head">
-        <h2>Scent Intensity, Notes &amp; Room Size Guide</h2>
+        <h2>Scent Intensity &amp; Room Size Guide</h2>
         <span>Clear expectations—real natural wood never smells like loud synthetic perfume</span>
       </div>
       <div class="grid-3">
         <div class="card">
-          <h3>Scent Profile (3 Layers)</h3>
-          <p><strong>Velvety Warm Wood:</strong> Smooth, grounded opening with zero harsh char.<br />
-          <strong>Golden Honeyed Oud:</strong> Subtle natural sweetness that feels calm and inviting.<br />
-          <strong>Quiet Earthy Depth:</strong> Honest lingering warmth from real <em>Aquilaria crassna</em>.</p>
+          <h3>Natural Aroma Character</h3>
+          <p><strong>Pure Agarwood:</strong> Smooth, velvety honeyed wood.<br />
+          <strong>Coffee:</strong> Cozy roasted bean over soft oud.<br />
+          <strong>Seasonal Greetings:</strong> Warm festive spice &amp; resinous wood.</p>
         </div>
         <div class="card">
           <h3>Strength: Light–Medium (2.5 / 5)</h3>
-          <div class="meter-bar" aria-label="Scent intensity 3 out of 5">
+          <div class="meter-bar" aria-label="Scent intensity 2.5 out of 5">
             <div class="meter-seg on"></div>
             <div class="meter-seg on"></div>
             <div class="meter-seg on"></div>
@@ -646,29 +726,29 @@
       </div>
     </section>
 
-    <!-- EXACT DIMENSIONS & FULL-LENGTH ASH CONTAINMENT -->
+    <!-- EXACT FORMATS & DIMENSIONS -->
     <section class="section" id="dimensions">
       <div class="section-head">
-        <h2>Exact Dimensions &amp; Full-Length Ash Containment</h2>
-        <span>Engineered so ash never spills onto your desk or nightstand</span>
+        <h2>Product Formats &amp; Verified Specifications</h2>
+        <span>Compact, travel-ready packs crafted for clean indoor burning</span>
       </div>
       <div class="grid-2">
         <div class="card">
-          <h3>150 × 45 × 24 mm Lay-Flat Wooden Box (Sticks)</h3>
-          <p style="margin-bottom:10px;">Many upright or short holders drop ash onto furniture. Our wooden tray is <strong>150 mm (5.9 in)</strong> long—giving a full <strong>20 mm safety margin</strong> beyond the <strong>130 mm (5.1 in)</strong> coreless stick.</p>
+          <h3>Ø60 × 22 mm Travel Tin (Agarwood Coils)</h3>
+          <p style="margin-bottom:10px;">Pocket-sized round tin (<strong>2.36 in diameter</strong>) built for carry-on luggage, backpacks, and minimalist shelves. Burn flat on any heat-resistant ceramic or brass dish.</p>
           <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
-            <li><strong>Total Weight:</strong> ~100 g (stable, will not tip over)</li>
-            <li><strong>Mat:</strong> Breathable fireproof carbon-felt lets air circulate beneath the stick so it burns evenly end-to-end</li>
-            <li><strong>Burn Time:</strong> ~15–20 minutes per stick • Net Wt. 0.5 oz (14 g)</li>
+            <li><strong>Total Weight:</strong> ~65 g • Net Wt. 0.7 oz (20 g)</li>
+            <li><strong>Contents:</strong> 24 Bamboo-Free Coils (Available in Agarwood, Coffee, or Seasonal Greetings)</li>
+            <li><strong>Burn Time:</strong> ~25 minutes per coil • Zero bamboo core</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Ø60 × 22 mm Travel Tin (Agarwood Coils)</h3>
-          <p style="margin-bottom:10px;">Pocket-sized round tin (<strong>2.36 in diameter</strong>) built for carry-on luggage, backpacks, and minimalist shelves. Pairs with any flat heat-safe dish or included fireproof pad.</p>
+          <h3>Ultra-Slim Coreless Sticks Pack (130 mm)</h3>
+          <p style="margin-bottom:10px;">Protective rigid kraft pack holding 20 ultra-slim, bamboo-coreless sticks (<strong>130 mm / 5.1 in</strong>). Pairs seamlessly with your favorite ceramic incense dish, brass pin holder, or ash bed.</p>
           <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--muted);">
-            <li><strong>Total Weight:</strong> ~65 g • Net Wt. 0.7 oz (20 g)</li>
-            <li><strong>Contents:</strong> 24 Bamboo-Free Agarwood Coils</li>
-            <li><strong>Burn Time:</strong> ~25 minutes per coil • Zero bamboo core</li>
+            <li><strong>Net Weight:</strong> 0.5 oz (14 g) • 20 Ultra-Slim Sticks</li>
+            <li><strong>Scents:</strong> Pure Agarwood, Coffee, or Seasonal Greetings</li>
+            <li><strong>Burn Time:</strong> ~15–20 minutes per stick • Delicate low-smoke wisp</li>
           </ul>
         </div>
       </div>
@@ -700,14 +780,14 @@
             <td>Thick bamboo-cored stick producing dense, lingering smoke</td>
           </tr>
           <tr>
-            <td><strong>Ash Containment</strong></td>
-            <td>100% contained inside 150×45mm lay-flat tray + carbon mat</td>
-            <td>Angled upright holders frequently drop ash onto tables</td>
+            <td><strong>Scent Variety</strong></td>
+            <td>3 refined natural scents: Pure Agarwood, Coffee &amp; Seasonal Greetings</td>
+            <td>Harsh artificial scents that trigger perfume headaches</td>
           </tr>
           <tr>
             <td><strong>Portability</strong></td>
-            <td>Compact travel packs (Ø60mm tin &amp; 150×45mm wooden box)</td>
-            <td>Bulky cardboard sleeves + separate fragile ash catcher</td>
+            <td>Pocket-sized Ø60mm round travel tin &amp; protective rigid stick packs</td>
+            <td>Bulky cardboard sleeves that crush easily in bags</td>
           </tr>
           <tr>
             <td><strong>Free Samples</strong></td>
@@ -725,15 +805,19 @@
         <span>Everything verified before your first light</span>
       </div>
       <div class="faq-item">
-        <strong>Why does real Vietnamese agarwood smell softer than store-bought "oud" sticks?</strong>
-        <p>Commercial sticks are dipped in synthetic perfume oils. Natural <em>Aquilaria crassna</em> releases subtle, velvety warm wood and golden honeyed notes without chemical sharpness.</p>
+        <strong>What makes real Vietnamese agarwood smell softer than store-bought "oud" sticks?</strong>
+        <p>Commercial sticks are dipped in synthetic perfume oils. Natural <em>Aquilaria crassna</em> heartwood resin releases subtle, velvety warm wood and golden honeyed notes without chemical sharpness.</p>
       </div>
       <div class="faq-item">
-        <strong>Does the stick go out when laid flat on the black mat?</strong>
-        <p>No. The mat is porous fireproof carbon felt, allowing oxygen to circulate underneath the ember so the 13cm stick burns cleanly from tip to end.</p>
+        <strong>What do I need to burn Marvin's Incense coils or coreless sticks?</strong>
+        <p>Simply use any heat-resistant ceramic saucer, brass incense holder, or small dish filled with ash or sand. Light the tip for 3–5 seconds, gently blow out the flame, and rest it securely away from drafts.</p>
       </div>
       <div class="faq-item">
-        <strong>How do I know which free sample was included in my box?</strong>
+        <strong>Which of the 3 scents should I start with?</strong>
+        <p>Start with <strong>Pure Agarwood</strong> for timeless evening calm, <strong>Coffee</strong> for cozy morning focus, or <strong>Seasonal Greetings</strong> for warm festive gatherings—or choose the <strong>3-Scent Discovery Trio</strong> to experience all three.</p>
+      </div>
+      <div class="faq-item">
+        <strong>How do I know which free sample was included in my order?</strong>
         <p>Every order includes a Welcome &amp; Sample SKU Tracker Card with the exact SKU and scent name checked off so you can easily reorder your favorite.</p>
       </div>
     </section>
@@ -759,33 +843,43 @@
 
   <script>
     const skus = {
-      starter: {
-        name: 'Lay-Flat Starter Kit (150×45mm)',
-        price: '$45 CAD',
-        note: 'Recommended Starter • Zero Ash Mess',
-        detail: 'Includes 20 Coreless Agarwood Sticks (13cm) + 150×45mm Wooden Lay-Flat Burner Box + Fireproof Carbon-Felt Mat + 1 Labeled Sample.'
-      },
       coils: {
         name: 'Travel Pack Round Tin (Ø60mm)',
         price: '$29 CAD',
-        note: 'Pocket-Sized Carry-On • 24 Coils',
+        note: 'Pocket-Sized Travel Tin • 24 Coils',
         detail: 'Includes 24 Bamboo-Free Agarwood Coils (~25 min burn each, Net Wt. 20g) inside a Ø60×22mm travel tin + 1 Labeled Sample.'
       },
-      refill: {
-        name: 'Coreless Sticks Refill Pack',
+      sticks: {
+        name: 'Ultra-Slim Coreless Sticks Pack',
         price: '$27 CAD',
-        note: 'Repeat Buyer Refill • 20 Sticks',
-        detail: 'Includes 20 Coreless Vietnamese Agarwood Sticks (13cm, ~15–20 min burn each) in protective rigid kraft packaging.'
+        note: 'Daily Ritual Pack • 20 Coreless Sticks',
+        detail: 'Includes 20 Ultra-Slim Coreless Vietnamese Agarwood Sticks (13cm, ~15–20 min burn each, Net Wt. 14g) in protective rigid kraft packaging + 1 Labeled Sample.'
       },
-      gift: {
-        name: 'Complete Oud Travel Gift Set',
-        price: '$79 CAD',
-        note: 'Best Value • Free Shipping in Canada',
-        detail: 'Includes Lay-Flat Starter Kit (150×45mm) + Refill Pack (20 Sticks) + Round Travel Tin (24 Coils) + Welcome & Sample Tracker Card.'
+      'trio-coils': {
+        name: '3-Scent Discovery Trio (Coils)',
+        price: '$75 CAD',
+        note: 'All 3 Scents • Free Shipping in Canada',
+        detail: 'Includes 3 Ø60mm Round Travel Tins (72 Coils total): Pure Agarwood + Coffee + Seasonal Greetings + Welcome & Sample Tracker Card.'
+      },
+      'trio-sticks': {
+        name: '3-Scent Coreless Sticks Gift Set',
+        price: '$72 CAD',
+        note: 'All 3 Scents • 60 Coreless Sticks',
+        detail: 'Includes 3 Rigid Kraft Packs (60 Ultra-Slim Sticks total): Pure Agarwood + Coffee + Seasonal Greetings + Welcome & Sample Tracker Card.'
       }
     };
 
-    let activeSku = 'starter';
+    let activeSku = 'coils';
+    let activeScent = 'Pure Agarwood';
+
+    document.querySelectorAll('.scent-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.scent-pill').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeScent = btn.dataset.scent;
+      });
+    });
+
     document.querySelectorAll('.sku-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.sku-btn').forEach((b) => b.classList.remove('active'));
@@ -800,22 +894,22 @@
     });
 
     const views = {
-      box: { badge: '150×45mm Lay-Flat Box + 13cm Sticks', img: '../Files/Gemini_Generated_Image_bwo6llbwo6llbwo6 (2).jpeg', html: null },
-      tin: { badge: 'Ø60mm Round Travel Tin — 24 Agarwood Coils', img: '../designs/mockups/round-box-mockup-sumi.png', html: null },
-      ash: {
-        badge: 'Mess-Free Contained Ash Architecture',
+      washi: { badge: 'Ø60mm Round Travel Tin (Washi) — 24 Coils', img: '../designs/mockups/round-box-mockup-washi.png', html: null },
+      sumi: { badge: 'Ø60mm Round Travel Tin (Sumi Charcoal) — 24 Coils', img: '../designs/mockups/round-box-mockup-sumi.png', html: null },
+      scents: {
+        badge: '3 Signature Scents — Natural Agarwood Base',
         img: null,
-        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Full-Length Ash Containment</h3><p style="font-size:13.5px; color:#665F55;">150mm Wooden Box &gt; 130mm Coreless Stick.<br/>Porous fireproof carbon-felt mat supports full-length burning while trapping 100% of ash inside the tray.</p>'
+        html: '<h3 style="margin:0 0 10px; font-family:Cormorant Garamond,serif; font-size:26px;">3 Signature Scents</h3><p style="font-size:13.5px; color:#665F55; text-align:left; line-height:1.6;"><strong>1. Pure Agarwood:</strong> Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth.<br/><strong>2. Coffee:</strong> Warm Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood.<br/><strong>3. Seasonal Greetings:</strong> Festive Vietnamese Heritage Spice • Sweet Citrus • Resinous Oud.</p>'
       },
-      dims: {
-        badge: 'Verified Dimensions & Weight',
+      agarwood: {
+        badge: 'About Vietnamese Agarwood (Aquilaria crassna)',
         img: null,
-        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Exact Travel Pack Dimensions</h3><p style="font-size:13.5px; color:#665F55;"><strong>Rectangular Box:</strong> 150 × 45 × 24 mm (~100g)<br/><strong>Round Travel Tin:</strong> Ø60 × 22 mm (~65g)<br/><strong>Coreless Stick:</strong> 130 mm (13 cm) • ~15–20 min burn</p>'
+        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Nature\'s Rare Aromatic Heartwood</h3><p style="font-size:13.5px; color:#665F55;">Real Vietnamese agarwood (<em>Trầm Hương / Oud</em>) forms slowly inside <em>Aquilaria crassna</em> trees as natural aromatic resin—cherished in Japanese <em>Kōdō</em> ceremonies for quiet, headache-free indoor warmth.</p>'
       },
       notes: {
         badge: 'Scent Intensity: Light–Medium (150–350 sq ft)',
         img: null,
-        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Velvety Warm Wood • Golden Honeyed Oud</h3><p style="font-size:13.5px; color:#665F55;">100% natural Vietnamese <em>Aquilaria crassna</em>. No synthetic perfume oils, no bamboo core, and no harsh lingering smoke.</p>'
+        html: '<h3 style="margin:0 0 8px; font-family:Cormorant Garamond,serif; font-size:26px;">Soft, Real Wood — Never Loud Perfume</h3><p style="font-size:13.5px; color:#665F55;">Intensity 2.5/5 • Ideal for 150–350 sq ft apartments, home offices, bedrooms, and hotel rooms. Zero bamboo core, zero synthetic oils.</p>'
       }
     };
 
@@ -842,7 +936,8 @@
     const modal = document.getElementById('orderModal');
     document.getElementById('reserveBtn').addEventListener('click', () => {
       const s = skus[activeSku];
-      document.getElementById('modalSummary').textContent = `Selected: ${s.name} (${s.price}). ${s.detail}`;
+      const scentText = activeSku.startsWith('trio') ? 'All 3 Scents (Agarwood, Coffee, Seasonal Greetings)' : activeScent;
+      document.getElementById('modalSummary').textContent = `Selected: ${s.name} — Scent: ${scentText} (${s.price}). ${s.detail}`;
       document.getElementById('orderMsg').textContent = '';
       modal.classList.add('open');
     });

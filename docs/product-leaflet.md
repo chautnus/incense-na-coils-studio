@@ -28,17 +28,17 @@ Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms
 - **Low-Smoke, Ultra-Slim Coreless Burn**
   Our ultra-slim sticks and coils contain no bamboo core. Without burning bamboo wood, there is no harsh char odor—only a delicate wisp of smoke suited for apartments and sensitive noses.
 
-- **Mess-Free Contained Ash**
-  The lay-flat wooden burner box (`150 × 45 × 24 mm`) is longer than the `130 mm` stick and lined with a breathable fireproof carbon-felt mat, keeping ash cleanly contained inside the tray instead of on your desk or nightstand.
+- **3 Signature Scents Built on Natural Agarwood**
+  Choose timeless **Pure Agarwood (*Trầm Hương*)**, cozy **Coffee (*Cà Phê*)**, or warm festive **Seasonal Greetings (*Vị Tết*)**—each crafted on a clean Vietnamese agarwood base.
 
 - **Compact Travel Pack**
-  Designed for home offices, carry-on bags, and hotel stays in two pocket-friendly formats: the **Ø60 mm Round Travel Tin** (24 Coils) and the **150 × 45 mm Lay-Flat Wooden Box** (20 Coreless Sticks).
+  Designed for home offices, carry-on bags, and hotel stays in two pocket-friendly formats: the **Ø60 mm Round Travel Tin** (24 Coils) and the **Ultra-Slim Coreless Sticks Pack** (20 Sticks, 130 mm).
 
 ---
 
-### Everyday Calm, Rare Natural Wood
+### What Is Agarwood? (*Trầm Hương / Oud*)
 
-For centuries across Japanese *Kōdō* incense rituals and fine perfumery, real Vietnamese agarwood (*Trầm Hương / Oud*) has been prized not as a loud air freshener, but as a quiet daily ritual:
+**Agarwood** is one of the world's rarest natural aromatics—formed slowly inside Vietnamese *Aquilaria crassna* trees as the heartwood produces rich, dark, honeyed aromatic resin. For centuries across Japanese *Kōdō* incense rituals and fine perfumery, real agarwood has been prized not as a loud air freshener, but as a quiet daily ritual:
 
 1. **Unwind after work** — Warm wood notes signal your mind to slow down at the end of the day.
 2. **Anchor deep focus** — Grounding earthy warmth supports reading, journaling, and quiet work.
@@ -47,26 +47,28 @@ For centuries across Japanese *Kōdō* incense rituals and fine perfumery, real 
 
 ---
 
-## BACK SIDE — Scent Guide, Collection & How to Burn
+## BACK SIDE — 3 Signature Scents, Collection & How to Burn
 
-### Honest Scent & Room Guide
+### 3 Signature Scents & Honest Room Guide
 
 Real natural agarwood opens softly—never like loud synthetic perfume.
 
-- **Scent Notes:** *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth*
+- **01 · Pure Agarwood (*Trầm Hương*):** *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth*
+- **02 · Coffee (*Cà Phê*):** *Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood*
+- **03 · Seasonal Greetings (*Vị Tết*):** *Warm Festive Botanicals • Gentle Spice & Citrus • Resinous Oud*
 - **Scent Intensity:** **Light–Medium (2.5 / 5)** — comfortable right beside your laptop or bedside.
 - **Ideal Room Size:** **150–350 sq ft (14–32 m²)** — apartments, home offices, bedrooms, yoga corners, and hotel rooms.
 
 ---
 
-### The Travel Collection
+### The Collection
 
 | Format | What's Inside | Burn Time & Size | Price |
 | :--- | :--- | :--- | :--- |
-| **Lay-Flat Starter Kit** | 20 Coreless Sticks (`130 mm`) + Wooden Burner Box + Carbon-Felt Mat + 1 Labeled Sample | ~15–20 min/stick · Box `150 × 45 × 24 mm` (~100 g) | **$45 CAD** |
-| **Travel Pack Round Tin** | 24 Bamboo-Free Agarwood Coils + 1 Labeled Sample | ~25 min/coil · Tin `Ø60 × 22 mm` (~65 g) | **$29 CAD** |
-| **Coreless Sticks Refill** | 20 Coreless Agarwood Sticks (`130 mm`) in rigid kraft pack | ~15–20 min/stick · Net Wt. `0.5 oz (14 g)` | **$27 CAD** |
-| **Complete Oud Travel Gift Set** | Starter Kit + Refill Pack + Round Travel Tin + Welcome & Sample Tracker Card | Full portable ritual · Free Shipping in Canada | **$79 CAD** |
+| **Travel Pack Round Tin** | 24 Bamboo-Free Coils (Pure Agarwood, Coffee, or Seasonal Greetings) + 1 Labeled Sample | ~25 min/coil · Tin `Ø60 × 22 mm` (~65 g) | **$29 CAD** |
+| **Ultra-Slim Coreless Sticks** | 20 Coreless Sticks (`130 mm`) in rigid kraft pack (choose any of 3 scents) + 1 Labeled Sample | ~15–20 min/stick · Net Wt. `0.5 oz (14 g)` | **$27 CAD** |
+| **3-Scent Discovery Trio (Coils)** | All 3 Ø60 mm Round Travel Tins (72 Coils): Agarwood + Coffee + Seasonal Greetings | Full portable trio · Free Shipping in Canada | **$75 CAD** |
+| **3-Scent Coreless Sticks Set** | 60 Coreless Sticks (3 Scents × 20) + Welcome & Sample Tracker Card | Daily 3-scent ritual · Net Wt. `42 g` | **$72 CAD** |
 
 *Every complimentary sample is clearly labeled by SKU and scent name so you can easily reorder your favorite.*
 
@@ -74,10 +76,10 @@ Real natural agarwood opens softly—never like loud synthetic perfume.
 
 ### How to Burn (4 Simple Steps)
 
-1. **Place the Mat:** Lay the breathable fireproof carbon-felt mat flat inside the wooden box (or on a heat-safe ceramic/brass dish for coils).
+1. **Prepare a Dish:** Place a heat-resistant ceramic saucer, brass incense holder, or small ash dish on a stable surface.
 2. **Light Gently:** Ignite the tip for 3–5 seconds until glowing, then gently blow out the flame.
-3. **Rest Flat:** Lay the coreless stick or coil directly on the porous mat—air circulates beneath for a clean, even burn from tip to end.
-4. **Enjoy & Empty:** Unwind for 15–25 minutes. Once completely cooled, empty ash gently from the tray.
+3. **Rest Securely:** Lay the coil flat or set the coreless stick securely in your holder away from drafts.
+4. **Enjoy & Empty:** Unwind for 15–25 minutes. Once completely cooled, empty ash gently from the dish.
 
 ---
 
