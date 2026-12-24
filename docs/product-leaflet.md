@@ -32,7 +32,7 @@ Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms
   Each scent is crafted as its own dedicated product line: **Pure Agarwood (*Trầm Hương*)**, **Coffee (*Cà Phê*)**, and **Seasonal Greetings (*Vị Tết*)**.
 
 - **2 Package Formats**
-  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2 CAD** and **Boxed Sticks (Que hộp)** starting at **$29 CAD** (Pure Agarwood is +20% due to rare *Aquilaria crassna* heartwood resin).
+  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2.00 CAD** and **Boxed Sticks (Que hộp)** starting at **$29.00 CAD**.
 
 ---
 
@@ -65,7 +65,7 @@ Real natural agarwood opens softly—never like loud synthetic perfume.
 
 | Product | Round Travel Pack (1 Coil) | Boxed Sticks (Que Hộp · 13 cm) |
 | :--- | :--- | :--- |
-| **01 · Pure Agarwood (*Trầm Hương*)** *(+20%)* | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
+| **01 · Pure Agarwood (*Trầm Hương*)** | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
 | **02 · Coffee (*Cà Phê*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
 | **03 · Seasonal Greetings (*Vị Tết*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
 

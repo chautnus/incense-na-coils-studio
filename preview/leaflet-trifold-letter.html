@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marvin's Incense — Print-Ready 1-Sided Tri-Fold Leaflet (US Letter Landscape)</title>
+  <title>Marvin's Incense — Print-Ready Tri-Fold Leaflet (US Letter Landscape)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -31,14 +31,14 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Screen-only Print Toolbar */
+    /* Screen-only Print Toolbar (auto-hidden when printing) */
     .toolbar {
       position: sticky;
       top: 0;
       z-index: 40;
       background: #1F1D1A;
       color: #F4EFE6;
-      padding: 12px 20px;
+      padding: 10px 20px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -66,15 +66,6 @@
       align-items: center;
       gap: 10px;
     }
-    .tb-check {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 12px;
-      color: #EAE3D7;
-      cursor: pointer;
-      user-select: none;
-    }
     .tb-btn {
       padding: 7px 14px;
       border-radius: 7px;
@@ -101,26 +92,11 @@
     .sheet-stage {
       padding: 24px 16px 40px;
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
+      justify-content: center;
       overflow-x: auto;
     }
-    .fold-tip {
-      width: 11in;
-      font-size: 12px;
-      color: #4E473F;
-      background: #FAF7F1;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
 
-    /* EXACT US LETTER LANDSCAPE SHEET: 11in x 8.5in */
+    /* EXACT US LETTER LANDSCAPE SHEET: 11in x 8.5in (Print-Ready, Zero Fold Clutter) */
     .sheet {
       position: relative;
       width: 11in;
@@ -134,49 +110,11 @@
       print-color-adjust: exact;
     }
 
-    /* Fold Guide Overlays */
-    .fold-line {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 0;
-      border-left: 1px dashed rgba(140, 59, 43, 0.45);
-      pointer-events: none;
-      z-index: 10;
-    }
-    .fold-line.f1 { left: 3.67in; }
-    .fold-line.f2 { left: 7.34in; }
-    .fold-label {
-      position: absolute;
-      top: 0.08in;
-      transform: translateX(-50%);
-      background: rgba(140, 59, 43, 0.9);
-      color: #FFFFFF;
-      font-size: 7pt;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      padding: 1.5pt 5pt;
-      border-radius: 3px;
-      white-space: nowrap;
-    }
-    .fold-tick-top, .fold-tick-bot {
-      position: absolute;
-      left: -0.5px;
-      width: 1px;
-      height: 0.14in;
-      background: #8C3B2B;
-      display: none;
-    }
-    .fold-tick-top { top: 0; }
-    .fold-tick-bot { bottom: 0; }
-
-    body.hide-screen-folds .fold-line { display: none; }
-
     /* Individual Panels */
     .panel {
       position: relative;
       height: 8.5in;
-      padding: 0.34in 0.30in 0.32in;
+      padding: 0.34in 0.30in 0.30in;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -186,7 +124,7 @@
     .panel-2 { background: var(--washi-light); }
     .panel-3 { background: var(--washi); }
 
-    /* Subtle inner framing accents */
+    /* Subtle inner framing border per column */
     .panel::before {
       content: "";
       position: absolute;
@@ -208,113 +146,101 @@
       margin: 0 0 4pt;
     }
 
-    /* Panel 1: Brand & Story */
-    .brand-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8pt;
-      padding-bottom: 8pt;
-      border-bottom: 0.6pt solid var(--border);
+    /* PANEL 1: FULL-WIDTH WORDMARK (NO LOGO IMAGE), AGARWOOD INTRO & PRODUCT CRAFT */
+    .brand-masthead {
+      width: 100%;
+      text-align: center;
+      padding: 4pt 0 10pt;
+      border-bottom: 1.2pt solid var(--ink);
+      margin-bottom: 10pt;
     }
-    .brand-logo-box {
-      display: flex;
-      align-items: center;
-      gap: 7pt;
-    }
-    .brand-logo-box img {
-      height: 28pt;
-      width: auto;
-      object-fit: contain;
-      mix-blend-mode: multiply;
+    .brand-wordmark {
       display: block;
-    }
-    .hanko {
-      width: 22pt;
-      height: 22pt;
-      border: 1.1pt solid var(--accent);
-      border-radius: 3pt;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: 100%;
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 12pt;
+      font-size: 27pt;
       font-weight: 700;
+      letter-spacing: 1.8px;
+      line-height: 1.02;
+      color: var(--ink);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .brand-tagline {
+      display: block;
+      margin-top: 4pt;
+      font-size: 6.8pt;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       color: var(--accent);
-      flex-shrink: 0;
     }
 
     .hero-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 21pt;
+      font-size: 19pt;
       font-weight: 700;
-      line-height: 1.12;
+      line-height: 1.14;
       color: var(--ink);
-      margin: 8pt 0 5pt;
+      margin: 0 0 5pt;
     }
     .hero-sub {
-      font-size: 8.6pt;
+      font-size: 8.3pt;
       line-height: 1.45;
       color: var(--body);
-      margin: 0 0 9pt;
+      margin: 0 0 10pt;
     }
 
-    .photo-card {
+    .editorial-box {
       background: var(--surface);
       border: 0.6pt solid var(--border);
-      border-radius: 6pt;
-      padding: 6pt;
-      margin-bottom: 9pt;
+      border-left: 2.5pt solid var(--accent);
+      border-radius: 5pt;
+      padding: 9pt 10pt;
+      margin-bottom: 10pt;
     }
-    .photo-card img {
-      width: 100%;
-      height: 1.72in;
-      object-fit: cover;
-      border-radius: 4pt;
-      display: block;
+    .editorial-box h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13.5pt;
+      font-weight: 700;
+      margin: 0 0 4pt;
+      color: var(--ink);
     }
-    .photo-caption {
-      font-size: 7.2pt;
-      color: var(--muted);
-      text-align: center;
-      margin-top: 4pt;
-      letter-spacing: 0.2px;
+    .editorial-box p {
+      font-size: 7.7pt;
+      line-height: 1.44;
+      color: var(--body);
+      margin: 0;
     }
 
-    .calm-box {
+    .craft-box {
       background: var(--surface);
       border: 0.6pt solid var(--border);
       border-radius: 6pt;
       padding: 9pt 10pt;
     }
-    .calm-box h3 {
+    .craft-box h3 {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 13pt;
       font-weight: 700;
-      margin: 0 0 4pt;
+      margin: 0 0 6pt;
       color: var(--ink);
     }
-    .calm-intro {
-      font-size: 7.7pt;
-      line-height: 1.42;
-      color: var(--muted);
-      margin: 0 0 6pt;
-    }
-    .calm-list {
+    .craft-list {
       list-style: none;
       margin: 0;
       padding: 0;
       display: grid;
-      gap: 4.5pt;
+      gap: 6pt;
     }
-    .calm-list li {
-      font-size: 7.8pt;
-      line-height: 1.35;
+    .craft-list li {
+      font-size: 7.7pt;
+      line-height: 1.38;
       color: var(--body);
       padding-left: 10pt;
       position: relative;
     }
-    .calm-list li::before {
+    .craft-list li::before {
       content: "•";
       color: var(--accent);
       font-weight: 700;
@@ -333,54 +259,75 @@
       border-top: 0.6pt solid var(--border);
     }
 
-    /* Panel 2: 4 Core Pillars & Scent Guide */
+    /* PANEL 2: 3 SEPARATE PRODUCTS & SCENT GUIDE */
     .panel-heading {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 16.5pt;
+      font-size: 17pt;
       font-weight: 700;
       line-height: 1.15;
-      margin: 0 0 8pt;
+      margin: 0 0 4pt;
       color: var(--ink);
     }
+    .panel-lead {
+      font-size: 7.8pt;
+      line-height: 1.4;
+      color: var(--muted);
+      margin: 0 0 10pt;
+    }
 
-    .pillars {
+    .product-stack {
       display: grid;
-      gap: 7pt;
+      gap: 9pt;
       margin-bottom: 10pt;
     }
-    .pillar-card {
+    .product-card {
       background: var(--surface);
       border: 0.6pt solid var(--border);
       border-radius: 6pt;
-      padding: 8pt 9pt;
-      display: grid;
-      grid-template-columns: 20pt 1fr;
-      gap: 7pt;
-      align-items: start;
+      padding: 10pt 10.5pt;
     }
-    .pillar-num {
-      width: 20pt;
-      height: 20pt;
-      border-radius: 50%;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 8pt;
-      font-weight: 700;
+    .product-card-head {
       display: flex;
       align-items: center;
-      justify-content: center;
-      margin-top: 1pt;
+      justify-content: space-between;
+      gap: 6pt;
+      margin-bottom: 4pt;
     }
-    .pillar-card h4 {
-      font-size: 8.4pt;
+    .product-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 5pt;
+      font-size: 6.8pt;
       font-weight: 700;
-      margin: 0 0 2.5pt;
-      color: var(--ink);
-      line-height: 1.25;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2pt 6pt;
+      border-radius: 99px;
     }
-    .pillar-card p {
+    .product-mood {
+      font-size: 6.8pt;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .product-card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 14.5pt;
+      font-weight: 700;
+      margin: 0 0 3pt;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+    .product-notes {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 4pt;
+    }
+    .product-card p.desc {
       font-size: 7.6pt;
-      line-height: 1.38;
+      line-height: 1.4;
       color: var(--body);
       margin: 0;
     }
@@ -395,14 +342,8 @@
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 13pt;
       font-weight: 700;
-      margin: 0 0 3pt;
+      margin: 0 0 5pt;
       color: var(--ink);
-    }
-    .scent-notes {
-      font-size: 8pt;
-      font-weight: 700;
-      color: var(--accent);
-      margin: 0 0 7pt;
     }
     .meter-row {
       display: flex;
@@ -417,68 +358,112 @@
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 4pt;
-      margin-bottom: 7pt;
+      margin-bottom: 6pt;
     }
     .meter-seg {
       height: 5.5pt;
       border-radius: 99px;
       background: #DED5C7;
-      overflow: hidden;
     }
     .meter-seg.on { background: var(--accent); }
     .meter-seg.half {
       background: linear-gradient(90deg, var(--accent) 50%, #DED5C7 50%);
     }
     .room-line {
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       line-height: 1.38;
       color: var(--body);
       margin: 0;
     }
 
-    /* Panel 3: Collection, How to Burn, Safety & CTA */
-    .sku-list {
+    /* PANEL 3: 2 PACKAGES, UNIFIED PRICE MATRIX, HOW TO BURN & CTA */
+    .pkg-grid {
       display: grid;
-      gap: 5.5pt;
+      grid-template-columns: 1fr 1fr;
+      gap: 7pt;
       margin-bottom: 9pt;
     }
-    .sku-row {
+    .pkg-card {
       background: var(--surface);
       border: 0.6pt solid var(--border);
-      border-radius: 5.5pt;
-      padding: 6.5pt 8.5pt;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8pt;
+      border-radius: 6pt;
+      padding: 8pt 8.5pt;
     }
-    .sku-row.featured {
-      border-color: var(--accent);
-      background: #FFFDF9;
-    }
-    .sku-info h4 {
-      font-size: 8.2pt;
+    .pkg-badge {
+      display: inline-block;
+      font-size: 6.5pt;
       font-weight: 700;
-      margin: 0 0 1.5pt;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1.5pt 5pt;
+      border-radius: 99px;
+      margin-bottom: 4pt;
+    }
+    .pkg-card h4 {
+      font-size: 8.5pt;
+      font-weight: 700;
+      margin: 0 0 2.5pt;
       color: var(--ink);
     }
-    .sku-info p {
-      font-size: 7.1pt;
-      line-height: 1.3;
+    .pkg-card p {
+      font-size: 7.2pt;
+      line-height: 1.35;
       color: var(--muted);
       margin: 0;
     }
-    .sku-price {
-      font-size: 9pt;
+
+    .price-table-wrap {
+      background: var(--surface);
+      border: 0.6pt solid var(--border);
+      border-radius: 6pt;
+      overflow: hidden;
+      margin-bottom: 6pt;
+    }
+    table.price-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.8pt;
+    }
+    table.price-table th {
+      background: #EFE9DD;
+      color: var(--ink);
+      font-size: 6.8pt;
       font-weight: 700;
-      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 6pt 7pt;
+      text-align: left;
+      border-bottom: 0.6pt solid var(--border);
+    }
+    table.price-table th.num,
+    table.price-table td.num {
+      text-align: right;
       white-space: nowrap;
     }
+    table.price-table td {
+      padding: 6.5pt 7pt;
+      border-bottom: 0.5pt solid #EFEAE0;
+      color: var(--body);
+    }
+    table.price-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    table.price-table td.prod-name {
+      font-weight: 700;
+      color: var(--ink);
+    }
+    table.price-table td.num {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
     .sample-note {
       font-size: 7pt;
       color: var(--muted);
       font-style: italic;
-      margin: -3pt 0 8pt;
+      margin: 0 0 9pt;
     }
 
     .steps-box {
@@ -489,7 +474,7 @@
       margin-bottom: 8pt;
     }
     .steps-box h3 {
-      font-size: 8pt;
+      font-size: 7.8pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.8px;
@@ -505,7 +490,7 @@
       grid-template-columns: 14pt 1fr;
       gap: 6pt;
       align-items: start;
-      font-size: 7.5pt;
+      font-size: 7.4pt;
       line-height: 1.34;
       color: var(--body);
     }
@@ -524,10 +509,10 @@
     }
 
     .safety-box {
-      font-size: 7pt;
+      font-size: 6.9pt;
       line-height: 1.36;
       color: var(--muted);
-      padding: 5.5pt 7pt;
+      padding: 5pt 7pt;
       border-left: 2pt solid var(--border);
       margin-bottom: 8pt;
     }
@@ -561,7 +546,7 @@
       margin: 2pt 0 4pt;
     }
     .cta-meta {
-      font-size: 7.1pt;
+      font-size: 7pt;
       line-height: 1.38;
       color: #DDD5C7;
       margin: 0;
@@ -605,7 +590,7 @@
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
-      .toolbar, .fold-tip {
+      .toolbar {
         display: none !important;
       }
       .sheet-stage {
@@ -621,145 +606,98 @@
         page-break-after: avoid !important;
         break-inside: avoid !important;
       }
-      /* Default: hide dashed fold lines on print; show tiny edge ticks only if user opts in */
-      .fold-line {
-        border-left: none !important;
-      }
-      .fold-label {
-        display: none !important;
-      }
-      body.print-fold-ticks .fold-line {
-        display: block !important;
-      }
-      body.print-fold-ticks .fold-tick-top,
-      body.print-fold-ticks .fold-tick-bot {
-        display: block !important;
-      }
     }
   </style>
 </head>
 <body>
-  <!-- Screen-only toolbar -->
+  <!-- Screen-only toolbar (automatically hidden when printing) -->
   <div class="toolbar">
     <div class="toolbar-left">
-      <div class="toolbar-title">Marvin's Incense — Leaflet 1 Mặt (US Letter Landscape 11" × 8.5", Gấp 3)</div>
-      <div class="toolbar-sub">Khi bấm In / Lưu PDF: chọn Paper = <strong>Letter</strong> · Layout = <strong>Landscape</strong> · Margins = <strong>None</strong> · bật <strong>Background graphics</strong>.</div>
+      <div class="toolbar-title">Marvin's Incense — Print-Ready Tri-Fold Leaflet (US Letter Landscape · 11" × 8.5")</div>
+      <div class="toolbar-sub">In / Lưu PDF: Paper = <strong>Letter</strong> · Layout = <strong>Landscape</strong> · Margins = <strong>None</strong> · bật <strong>Background graphics</strong>.</div>
     </div>
     <div class="toolbar-actions">
-      <label class="tb-check">
-        <input type="checkbox" id="toggleScreenFolds" checked />
-        Hiện đường gấp 3 (trên màn hình)
-      </label>
-      <label class="tb-check">
-        <input type="checkbox" id="togglePrintTicks" />
-        In kèm vạch dấu gấp mảnh ở mép giấy
-      </label>
-      <a class="tb-btn" href="./index.html#tab-leaflet">← Quay lại Launch Hub</a>
-      <button class="tb-btn tb-btn-primary" type="button" id="printBtn">🖨️ In / Lưu PDF (Letter Landscape)</button>
+      <a class="tb-btn" href="./index.html#tab-leaflet">← Launch Hub</a>
+      <button class="tb-btn tb-btn-primary" type="button" id="printBtn">🖨️ In / Lưu PDF (Landscape)</button>
     </div>
   </div>
 
   <div class="sheet-stage">
-    <div class="fold-tip">
-      <span><strong>Khổ giấy thực:</strong> 11.00" × 8.50" (279.4 × 215.9 mm) · 3 cột đều (3.67" | 3.67" | 3.66") · In 1 mặt duy nhất.</span>
-      <span><strong>Mẹo gấp:</strong> Gấp chữ Z (Accordion) lấy Cột 1 làm mặt bìa, hoặc gấp cuộn chữ C để mở ra đọc liền mạch Trái → Giữa → Phải.</span>
-    </div>
+    <!-- 11in x 8.5in PRINT-READY LANDSCAPE TRI-FOLD SHEET -->
+    <div class="sheet" id="leafletSheet" role="document" aria-label="Marvin's Incense Print-Ready Tri-Fold Letter Landscape Leaflet">
 
-    <!-- 11in x 8.5in PRINT SHEET -->
-    <div class="sheet" id="leafletSheet" role="document" aria-label="Marvin's Incense 1-Sided Tri-Fold Letter Leaflet">
-      <!-- Fold Line 1 (3.67in) -->
-      <div class="fold-line f1" aria-hidden="true">
-        <span class="fold-label">FOLD 1 (3.67")</span>
-        <span class="fold-tick-top"></span>
-        <span class="fold-tick-bot"></span>
-      </div>
-      <!-- Fold Line 2 (7.34in) -->
-      <div class="fold-line f2" aria-hidden="true">
-        <span class="fold-label">FOLD 2 (7.34")</span>
-        <span class="fold-tick-top"></span>
-        <span class="fold-tick-bot"></span>
-      </div>
-
-      <!-- PANEL 1 (LEFT): COVER, BRAND STORY & EVERYDAY CALM -->
-      <section class="panel panel-1" aria-label="Panel 1: Cover & Brand Story">
+      <!-- COLUMN 1 (LEFT): FULL-WIDTH BRAND WORDMARK, AGARWOOD INTRO & PRODUCT CHARACTERISTICS -->
+      <section class="panel panel-1" aria-label="Column 1: Brand, About Agarwood & Craft">
         <div>
-          <div class="brand-header">
-            <div class="brand-logo-box">
-              <img src="../designs/brand/marvins-incense-logo.jpg" alt="Marvin's Incense" />
-            </div>
-            <div class="hanko" aria-hidden="true">香</div>
+          <div class="brand-masthead">
+            <span class="brand-wordmark">MARVIN'S INCENSE</span>
+            <span class="brand-tagline">Small-Batch Vietnamese Agarwood</span>
           </div>
 
-          <p class="kicker" style="margin-top:8pt;">Small-Batch Vietnamese Agarwood</p>
           <h1 class="hero-title">Quiet, Real Vietnamese Air — Anywhere You Go.</h1>
-          <p class="hero-sub">Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms, and effortless cleanup.</p>
+          <p class="hero-sub">Natural Vietnamese agarwood crafted for calm minds, small rooms, and effortless everyday rituals.</p>
 
-          <div class="photo-card">
-            <img src="../designs/svg/lid-concept-01-enso-spiral.svg" alt="Marvin's Incense Round Travel Pack Label" style="height:1.58in; object-fit:contain; background:#F4EFE6; padding:6pt;" />
-            <div class="photo-caption">Marvin's Incense — Round Travel Pack (1 Coil) &amp; Boxed Coreless Sticks</div>
+          <div class="editorial-box">
+            <h3>What Is Agarwood? (<em>Trầm Hương / Oud</em>)</h3>
+            <p><strong>Agarwood</strong> is one of nature's rarest aromatics—formed slowly inside Vietnamese <em>Aquilaria crassna</em> trees as the heartwood creates rich, honeyed resin. Prized for centuries in Japanese <em>Kōdō</em> incense rituals and haute perfumery, real agarwood settles the senses softly—never like loud synthetic perfume.</p>
           </div>
 
-          <div class="calm-box">
-            <h3>What Is Agarwood? (<em>Trầm Hương / Oud</em>)</h3>
-            <p class="calm-intro"><strong>Agarwood</strong> is one of nature's rarest aromatics—formed slowly inside Vietnamese <em>Aquilaria crassna</em> trees as the heartwood creates rich, honeyed resin. Prized in Japanese <em>Kōdō</em> ceremonies and fine perfumery, real agarwood calms spaces softly—never like loud perfume:</p>
-            <ul class="calm-list">
-              <li><strong>Unwind after work:</strong> Warm wood notes help ease evening tension.</li>
-              <li><strong>Anchor deep focus:</strong> Grounding aroma for reading, journaling, or work.</li>
-              <li><strong>Deepen mindful pauses:</strong> A gentle 15–25 min timer for tea or yoga.</li>
-              <li><strong>Refresh small spaces:</strong> Soft indoor warmth without heavy perfume.</li>
+          <div class="craft-box">
+            <h3>Product Characteristics</h3>
+            <ul class="craft-list">
+              <li><strong>Ultra-Slim &amp; Bamboo-Coreless:</strong> Zero bamboo splint means no harsh burnt-wood odor—only a delicate, low-smoke wisp suited for city apartments and sensitive noses.</li>
+              <li><strong>100% Natural Ingredients:</strong> Cultivated Vietnamese <em>Aquilaria crassna</em> agarwood and natural <em>Litsea glutinosa</em> plant binder. No synthetic fragrance oils, phthalates, or charcoal accelerants.</li>
+              <li><strong>Everyday Mindful Calm:</strong> Helps quiet a racing mind after work, anchors deep focus during reading or desk work, and refreshes small spaces without headache fatigue.</li>
             </ul>
           </div>
         </div>
 
-        <div class="panel-footer-strip">Marvin's Incense • Handcrafted in Vietnam • Distributed from Canada</div>
+        <div class="panel-footer-strip">Handcrafted in Vietnam • Distributed from Canada</div>
       </section>
 
-      <!-- PANEL 2 (CENTER): 3 SEPARATE PRODUCTS & CORE BENEFITS -->
-      <section class="panel panel-2" aria-label="Panel 2: 3 Separate Products & Scent Guide">
+      <!-- COLUMN 2 (CENTER): 3 SEPARATE PRODUCTS & HONEST SCENT GUIDE -->
+      <section class="panel panel-2" aria-label="Column 2: 3 Separate Products & Scent Guide">
         <div>
           <p class="kicker">3 Distinct Products</p>
-          <h2 class="panel-heading">Three Separate Signature Scents — Craft &amp; Character</h2>
+          <h2 class="panel-heading">Three Separate Signature Scents</h2>
+          <p class="panel-lead">Each scent is crafted as its own dedicated product on a clean Vietnamese agarwood base.</p>
 
-          <div class="pillars">
-            <div class="pillar-card">
-              <div class="pillar-num">01</div>
-              <div>
-                <h4>Pure Agarwood (<em>Trầm Hương</em>) · +20% Reserve</h4>
-                <p><strong>Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth.</strong> Pure cultivated Vietnamese <em>Aquilaria crassna</em> heartwood—our flagship single-origin product for deep calm and focus.</p>
+          <div class="product-stack">
+            <article class="product-card">
+              <div class="product-card-head">
+                <span class="product-num">Product 01</span>
+                <span class="product-mood">Timeless Calm &amp; Focus</span>
               </div>
-            </div>
+              <h3>Pure Agarwood (<em>Trầm Hương</em>)</h3>
+              <p class="product-notes">Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth</p>
+              <p class="desc">Our flagship single-origin cultivated Vietnamese <em>Aquilaria crassna</em>—smooth, grounding warmth for meditation, reading, and evening decompression.</p>
+            </article>
 
-            <div class="pillar-card">
-              <div class="pillar-num">02</div>
-              <div>
-                <h4>Coffee (<em>Cà Phê</em>)</h4>
-                <p><strong>Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood.</strong> Dedicated cozy café-inspired product crafted for slow mornings, reading, and creative desk work.</p>
+            <article class="product-card">
+              <div class="product-card-head">
+                <span class="product-num">Product 02</span>
+                <span class="product-mood">Morning &amp; Desk Ritual</span>
               </div>
-            </div>
+              <h3>Coffee (<em>Cà Phê</em>)</h3>
+              <p class="product-notes">Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood</p>
+              <p class="desc">Cozy roasted café warmth balanced by clean, low-smoke agarwood—crafted for slow mornings, journaling, and creative desk work.</p>
+            </article>
 
-            <div class="pillar-card">
-              <div class="pillar-num">03</div>
-              <div>
-                <h4>Seasonal Greetings (<em>Vị Tết</em>)</h4>
-                <p><strong>Warm Festive Botanicals • Gentle Spice &amp; Citrus • Resinous Oud.</strong> Dedicated holiday-inspired product capturing Vietnamese Tết warmth for gatherings and thoughtful gifting.</p>
+            <article class="product-card">
+              <div class="product-card-head">
+                <span class="product-num">Product 03</span>
+                <span class="product-mood">Festive &amp; Gifting</span>
               </div>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-num">04</div>
-              <div>
-                <h4>Ultra-Slim, Bamboo-Coreless &amp; Low-Smoke</h4>
-                <p>Every product is handcrafted without a bamboo core or synthetic perfume oils—delivering a clean, delicate wisp suited for apartments and sensitive noses.</p>
-              </div>
-            </div>
+              <h3>Seasonal Greetings (<em>Vị Tết</em>)</h3>
+              <p class="product-notes">Warm Festive Botanicals • Gentle Spice &amp; Citrus • Resinous Oud</p>
+              <p class="desc">Inspired by Vietnamese Tết celebrations—an uplifting, welcoming aroma crafted for cozy gatherings, new beginnings, and thoughtful gifting.</p>
+            </article>
           </div>
         </div>
 
         <div class="scent-card">
           <p class="kicker" style="margin-bottom:2pt;">Honest Scent &amp; Room Guide</p>
           <h3>Soft, Real Wood — Never Loud Perfume</h3>
-          <p class="scent-notes">3 Separate Products: Pure Agarwood • Coffee • Seasonal Greetings</p>
-
           <div class="meter-row">
             <span>Scent Intensity</span>
             <span>Light–Medium (2.5 / 5)</span>
@@ -771,51 +709,58 @@
             <div class="meter-seg"></div>
             <div class="meter-seg"></div>
           </div>
-
-          <p class="room-line"><strong>Ideal Room Size:</strong> 150–350 sq ft (14–32 m²) — city apartments, home offices, bedrooms, yoga corners, and hotel rooms.</p>
+          <p class="room-line"><strong>Ideal Room Size:</strong> 150–350 sq ft (14–32 m²) — apartments, home offices, bedrooms, yoga corners, and hotel rooms.</p>
         </div>
       </section>
 
-      <!-- PANEL 3 (RIGHT): 2 PACKAGES, PRICING, HOW TO BURN, SAFETY & CTA -->
-      <section class="panel panel-3" aria-label="Panel 3: 2 Packages, Pricing & Usage Guide">
+      <!-- COLUMN 3 (RIGHT): 2 PACKAGES, UNIFIED PRICE MATRIX, HOW TO BURN & CTA -->
+      <section class="panel panel-3" aria-label="Column 3: 2 Packages, Pricing & Usage Guide">
         <div>
-          <p class="kicker">2 Package Formats</p>
-          <h2 class="panel-heading" style="font-size:15.5pt; margin-bottom:6pt;">Choose Product &amp; Package</h2>
+          <p class="kicker">Packages &amp; Pricing (CAD)</p>
+          <h2 class="panel-heading" style="font-size:16pt; margin-bottom:7pt;">2 Package Formats</h2>
 
-          <div class="sku-list">
-            <div class="sku-row featured">
-              <div class="sku-info">
-                <h4>Round Travel Pack (1 Coil / Pack)</h4>
-                <p>Coffee: <strong>$2 CAD</strong> · Seasonal Greetings: <strong>$2 CAD</strong> · Pure Agarwood (+20%): <strong>$2.40 CAD</strong></p>
-              </div>
-              <div class="sku-price">From $2</div>
+          <div class="pkg-grid">
+            <div class="pkg-card">
+              <span class="pkg-badge">Format 1</span>
+              <h4>Round Travel Pack</h4>
+              <p><strong>1 Coil / Pack</strong> (~25 min burn). Pocket-sized round pack for sampling &amp; travel.</p>
             </div>
-
-            <div class="sku-row">
-              <div class="sku-info">
-                <h4>Boxed Sticks (Que Hộp · 13 cm)</h4>
-                <p>Coffee: <strong>$29 CAD</strong> · Seasonal Greetings: <strong>$29 CAD</strong> · Pure Agarwood (+20%): <strong>$34.80 CAD</strong></p>
-              </div>
-              <div class="sku-price">From $29</div>
-            </div>
-
-            <div class="sku-row">
-              <div class="sku-info">
-                <h4>Product 1 — Pure Agarwood (+20%)</h4>
-                <p>Round Travel Pack (1 Coil): <strong>$2.40 CAD</strong> · Boxed Sticks: <strong>$34.80 CAD</strong></p>
-              </div>
-              <div class="sku-price">$2.40 / $34.80</div>
-            </div>
-
-            <div class="sku-row">
-              <div class="sku-info">
-                <h4>Products 2 &amp; 3 — Coffee / Seasonal Greetings</h4>
-                <p>Round Travel Pack (1 Coil): <strong>$2.00 CAD</strong> · Boxed Sticks: <strong>$29.00 CAD</strong></p>
-              </div>
-              <div class="sku-price">$2 / $29</div>
+            <div class="pkg-card">
+              <span class="pkg-badge">Format 2</span>
+              <h4>Boxed Sticks</h4>
+              <p><strong>Ultra-Slim Coreless Sticks</strong> (13 cm, ~15–20 min/stick) for daily home &amp; desk rituals.</p>
             </div>
           </div>
-          <p class="sample-note">★ Every order includes a complimentary sample clearly labeled with exact product &amp; SKU.</p>
+
+          <div class="price-table-wrap">
+            <table class="price-table" aria-label="Product Pricing Matrix in CAD">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th class="num">Travel Pack<br />(1 Coil)</th>
+                  <th class="num">Boxed<br />Sticks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="prod-name">Pure Agarwood</td>
+                  <td class="num">$2.40</td>
+                  <td class="num">$34.80</td>
+                </tr>
+                <tr>
+                  <td class="prod-name">Coffee</td>
+                  <td class="num">$2.00</td>
+                  <td class="num">$29.00</td>
+                </tr>
+                <tr>
+                  <td class="prod-name">Seasonal Greetings</td>
+                  <td class="num">$2.00</td>
+                  <td class="num">$29.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sample-note">All prices in CAD · Complimentary labeled sample included with every order.</p>
 
           <div class="steps-box">
             <h3>How to Burn — 4 Simple Steps</h3>
@@ -840,7 +785,7 @@
           </div>
 
           <div class="safety-box">
-            <strong>Ingredients:</strong> Cultivated Vietnamese <em>Aquilaria crassna</em> agarwood powder, natural <em>Litsea glutinosa</em> plant binder. Zero bamboo core.<br />
+            <strong>Ingredients:</strong> Cultivated Vietnamese <em>Aquilaria crassna</em> agarwood, natural <em>Litsea glutinosa</em> plant binder. Zero bamboo core.<br />
             <strong>Safety:</strong> Burn in a well-ventilated room away from drafts, flammables, children &amp; pets. Never leave burning incense unattended.
           </div>
         </div>
@@ -854,7 +799,7 @@
               hello@marvinsincense.com · Free Ship $75+ CAD
             </p>
           </div>
-          <div class="qr-badge" aria-label="Website QR placeholder">
+          <div class="qr-badge" aria-label="Website QR code">
             <svg viewBox="0 0 29 29" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scan to shop marvinsincense.com">
               <rect width="29" height="29" fill="#FFFFFF" />
               <path fill="#1F1D1A" d="M2 2h7v7H2V2zm1 1v5h5V3H3zm1 1h3v3H4V4zm16-2h7v7h-7V2zm1 1v5h5V3h-5zm1 1h3v3h-3V4zM2 20h7v7H2v-7zm1 1v5h5v-5H3zm1 1h3v3H4v-3zm7-19h2v2h-2V3zm4 0h2v3h-2V3zm-2 3h2v2h-2V6zm-2 2h2v3h-2V8zm4 1h3v2h-3V9zM3 11h2v2H3v-2zm3 0h3v2H6v-2zm5 1h2v3h-2v-3zm4 0h2v2h-2v-2zm3 0h3v2h-3v-2zm5 0h4v2h-4v-2zM2 14h3v2H2v-2zm4 1h3v2H6v-2zm5 0h2v3h-2v-3zm3 1h3v2h-3v-2zm5-1h2v3h-2v-3zm4 0h3v2h-3v-2zM3 17h2v2H3v-2zm6 1h2v2H9v-2zm5 1h3v2h-3v-2zm5-1h2v2h-2v-2zm3 0h4v3h-4v-3zm-11 2h2v4h-2v-4zm3 2h2v2h-2v-2zm3-1h2v5h-2v-5zm3 1h2v2h-2v-2zm3 0h3v3h-3v-3zm-12 3h4v2h-4v-2zm7 0h2v2h-2v-2zm4 1h3v1h-3v-1z" />
@@ -867,21 +812,10 @@
   </div>
 
   <script>
-    const toggleScreenFolds = document.getElementById('toggleScreenFolds');
-    const togglePrintTicks = document.getElementById('togglePrintTicks');
     const printBtn = document.getElementById('printBtn');
-
-    toggleScreenFolds.addEventListener('change', () => {
-      document.body.classList.toggle('hide-screen-folds', !toggleScreenFolds.checked);
-    });
-
-    togglePrintTicks.addEventListener('change', () => {
-      document.body.classList.toggle('print-fold-ticks', togglePrintTicks.checked);
-    });
-
-    printBtn.addEventListener('click', () => {
-      window.print();
-    });
+    if (printBtn) {
+      printBtn.addEventListener('click', () => window.print());
+    }
   </script>
 </body>
 </html>
