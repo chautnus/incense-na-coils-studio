@@ -29,14 +29,14 @@ Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms
   Our ultra-slim sticks and coils contain no bamboo core. Without burning bamboo wood, there is no harsh char odor—only a delicate wisp of smoke suited for apartments and sensitive noses.
 
 - **3 Separate Products**
-  Each scent is crafted as its own dedicated product line: **Pure Agarwood (*Trầm Hương*)**, **Coffee (*Cà Phê*)**, and **Seasonal Greetings (*Vị Tết*)**.
+  Each scent is crafted as its own dedicated product line: **Pure Agarwood**, **Coffee**, and **Seasonal Greetings**.
 
 - **2 Package Formats**
-  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2.00 CAD** and **Boxed Sticks (Que hộp)** starting at **$29.00 CAD**.
+  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2.00 CAD** and **Boxed Sticks** starting at **$29.00 CAD**.
 
 ---
 
-### What Is Agarwood? (*Trầm Hương / Oud*)
+### What Is Agarwood? (*Oud*)
 
 **Agarwood** is one of the world's rarest natural aromatics—formed slowly inside Vietnamese *Aquilaria crassna* trees as the heartwood produces rich, dark, honeyed aromatic resin. For centuries across Japanese *Kōdō* incense rituals and fine perfumery, real agarwood has been prized not as a loud air freshener, but as a quiet daily ritual:
 
@@ -53,9 +53,9 @@ Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms
 
 Real natural agarwood opens softly—never like loud synthetic perfume.
 
-- **01 · Pure Agarwood (*Trầm Hương*):** *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth*
-- **02 · Coffee (*Cà Phê*):** *Roasted Vietnamese Coffee Bean • Subtle Cocoa • Soft Agarwood*
-- **03 · Seasonal Greetings (*Vị Tết*):** *Warm Festive Botanicals • Gentle Spice & Citrus • Resinous Oud*
+- **01 · Pure Agarwood:** *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth*
+- **02 · Coffee:** *Roasted Coffee Bean • Subtle Cocoa • Soft Agarwood*
+- **03 · Seasonal Greetings:** *Warm Festive Spice • Sweet Citrus • Resinous Oud*
 - **Scent Intensity:** **Light–Medium (2.5 / 5)** — comfortable right beside your laptop or bedside.
 - **Ideal Room Size:** **150–350 sq ft (14–32 m²)** — apartments, home offices, bedrooms, yoga corners, and hotel rooms.
 
@@ -63,11 +63,11 @@ Real natural agarwood opens softly—never like loud synthetic perfume.
 
 ### The 3 Separate Products & 2 Packages
 
-| Product | Round Travel Pack (1 Coil) | Boxed Sticks (Que Hộp · 13 cm) |
+| Product | Round Travel Pack (1 Coil) | Boxed Sticks (13 cm) |
 | :--- | :--- | :--- |
-| **01 · Pure Agarwood (*Trầm Hương*)** | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
-| **02 · Coffee (*Cà Phê*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
-| **03 · Seasonal Greetings (*Vị Tết*)** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
+| **01 · Pure Agarwood** | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
+| **02 · Coffee** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
+| **03 · Seasonal Greetings** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
 
 *Every complimentary sample is clearly labeled by product name and SKU so you can easily reorder your favorite.*
 
