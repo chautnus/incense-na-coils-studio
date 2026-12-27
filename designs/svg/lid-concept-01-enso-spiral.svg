@@ -17,7 +17,7 @@
   </g>
 
   <g id="layer-artwork">
-    <!-- Minimalist Agarwood Incense Coil Spiral (Enso-inspired) -->
+    <!-- Minimalist Botanical Incense Coil Spiral (Enso-inspired) -->
     <g transform="translate(33, 27.5)" fill="none" stroke="#24211D" stroke-linecap="round">
       <path d="M 0,-11.5 A 11.5,11.5 0 1,1 -10.8,3.8" stroke-width="0.95" opacity="0.9" />
       <path d="M -8.6,2.8 A 8.8,8.8 0 1,1 7.6,-4.4" stroke-width="0.75" opacity="0.85" />
@@ -35,8 +35,8 @@
 
   <g id="layer-typography" text-anchor="middle" fill="#24211D">
     <text data-role="brand-name" x="33" y="46.2" font-family="'Cormorant Garamond', Georgia, serif" font-size="3.6" font-weight="600" letter-spacing="1.0">MARVIN'S INCENSE</text>
-    <text x="33" y="51.0" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.25" font-weight="600" letter-spacing="0.8">AGARWOOD TRAVEL COILS</text>
-    <text x="33" y="54.8" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.5" font-weight="500" letter-spacing="0.4" fill="#6B6257">LOW-SMOKE • NATURAL WOOD • CONTAINED ASH</text>
+    <text x="33" y="51.0" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" letter-spacing="0.8">BOTANICAL TRAVEL COIL</text>
+    <text x="33" y="54.8" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.5" font-weight="500" letter-spacing="0.4" fill="#6B6257">1 COIL • FESTIVE / CAFE / ZEN • LOW-SMOKE</text>
   </g>
 
   <g id="layer-dieline" fill="none">

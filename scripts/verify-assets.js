@@ -12,10 +12,13 @@ const requiredFiles = [
   'designs/svg/card-usage-guide-140x85.svg',
   'designs/svg/card-welcome-sample-140x85.svg',
   'docs/marketing-campaign-4p.md',
+  'docs/marketing-5-tier-framework.md',
   'docs/social-media-strategy.md',
+  'docs/product-leaflet.md',
   'designs/brand/marvins-incense-logo.jpg',
   'store/index.html',
   'preview/index.html',
+  'preview/leaflet-trifold-letter.html',
   'index.html'
 ];
 
@@ -55,6 +58,10 @@ for (const rel of allSvgFiles) {
   assert(content.includes('id="layer-dieline"'), `${rel} has layer-dieline`);
   assert(content.includes('data-role="brand-name"'), `${rel} has data-role="brand-name"`);
   assert(!/essential\s*oil/i.test(content), `${rel} excludes essential oil bottle references`);
+  assert(!/aquilaria/i.test(content), `${rel} excludes Aquilaria / agarwood claims`);
+  assert(!/\boud\b/i.test(content), `${rel} excludes Oud claims`);
+  assert(!/zencue/i.test(content), `${rel} has zero remaining ZenCue references`);
+  assert(!/zenlo/i.test(content), `${rel} has zero remaining Zenlo references`);
 }
 
 const evalDoc = fs.readFileSync(path.join(root, 'docs/north-america-messaging-evaluation.md'), 'utf8');
@@ -65,7 +72,7 @@ for (const section of ['Terminology Audit', 'Slow Ritual & Clean Burn', 'Copywri
 const previewHtml = fs.readFileSync(path.join(root, 'preview/index.html'), 'utf8');
 assert(previewHtml.includes('id="brandInput"') && previewHtml.includes('export-btn'), 'preview/index.html has interactive controls');
 assert(previewHtml.includes('data-tab="tab-social"'), 'preview/index.html includes Social Media Strategy tab');
-assert(previewHtml.includes('rect-box-label-150x45.svg'), 'preview/index.html embeds 150x45mm rect box SVG');
+assert(previewHtml.includes('rect-box-label-150x45.svg'), 'preview/index.html embeds Square Box SVG');
 assert(!/zencue/i.test(previewHtml), 'preview/index.html has zero remaining ZenCue references');
 assert(!/zenlo/i.test(previewHtml), 'preview/index.html has zero remaining Zenlo references');
 assert(previewHtml.includes('marvins-incense-logo.jpg'), 'preview/index.html embeds official Marvin\'s Incense logo');
@@ -76,14 +83,16 @@ assert(!storeHtml.includes('preview/index.html'), 'store/index.html has no link 
 assert(!/zencue/i.test(storeHtml), 'store/index.html has zero remaining ZenCue references');
 assert(!/zenlo/i.test(storeHtml), 'store/index.html has zero remaining Zenlo references');
 assert(storeHtml.includes('marvins-incense-logo.jpg'), 'store/index.html embeds official Marvin\'s Incense logo');
-assert(storeHtml.includes('id="agarwood-benefits"'), 'store/index.html includes Natural Agarwood benefits section');
+assert(storeHtml.includes('id="botanical-benefits"'), 'store/index.html includes Natural Botanical benefits section');
 assert(/ultra-slim/i.test(storeHtml), 'store/index.html highlights ultra-slim coreless stick advantage');
+assert(storeHtml.includes('Festive') && storeHtml.includes('Cafe') && storeHtml.includes('Zen'), 'store/index.html features 3 scents: Festive, Cafe, Zen');
+assert(storeHtml.includes('Square Box') && storeHtml.includes('30 min'), 'store/index.html features Square Box (~20 sticks, ~30 min burn)');
+assert(!/aquilaria/i.test(storeHtml.split('id="journal"')[0]), 'store/index.html has zero Aquilaria / agarwood ingredient claims');
 
-for (const rel of allSvgFiles) {
-  const content = fs.readFileSync(path.join(root, rel), 'utf8');
-  assert(!/zencue/i.test(content), `${rel} has zero remaining ZenCue references`);
-  assert(!/zenlo/i.test(content), `${rel} has zero remaining Zenlo references`);
-}
+const leafletHtml = fs.readFileSync(path.join(root, 'preview/leaflet-trifold-letter.html'), 'utf8');
+assert(leafletHtml.includes('Festive') && leafletHtml.includes('Cafe') && leafletHtml.includes('Zen'), 'leaflet-trifold-letter.html features 3 scents: Festive, Cafe, Zen');
+assert(leafletHtml.includes('Square Box') && leafletHtml.includes('~20'), 'leaflet-trifold-letter.html features Square Box (~20 sticks)');
+assert(!/aquilaria/i.test(leafletHtml), 'leaflet-trifold-letter.html has zero Aquilaria / agarwood claims');
 
 if (failed) {
   process.exit(1);

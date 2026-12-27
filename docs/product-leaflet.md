@@ -1,7 +1,7 @@
-# Marvin's Incense — Print-Ready Product Leaflet (2-Sided A5 / DL)
+# Marvin's Incense — Print-Ready Product Leaflet (2-Sided A5 / DL / US Letter Tri-Fold)
 
 > **Print Specifications (for Designer / Print Shop)**
-> - **Format:** A5 (`148 × 210 mm`) or DL (`99 × 210 mm`), 2-sided (Front & Back), `3 mm` bleed on all edges.
+> - **Format:** US Letter Landscape Tri-Fold (`11" × 8.5"`), A5 (`148 × 210 mm`), or DL (`99 × 210 mm`), `3 mm` bleed on all edges.
 > - **Paper Stock:** Uncoated matte / textured natural paper (`200–250 gsm`, warm Washi/Cotton feel).
 > - **Color Palette:** Warm Washi `#F4EFE6` (background) · Sumi Ink `#1F1D1A` (body text) · Hanko Terracotta `#8C3B2B` (accents) · Warm Gray `#5E564B` (captions).
 > - **Typography:** `Cormorant Garamond` (headings & brand mark) · `Inter` (body copy & specs).
@@ -12,64 +12,64 @@
 ## FRONT SIDE — Brand Story & Core Benefits
 
 **[LOGO: MARVIN'S INCENSE]**
-*Small-Batch Vietnamese Agarwood • Handcrafted in Vietnam*
+*Small-Batch Natural Botanical Incense • Handcrafted in Vietnam*
 
-# Quiet, Real Vietnamese Air — Anywhere You Go.
+# Quiet, Natural Air — Anywhere You Go.
 
-Ultra-slim, bamboo-coreless agarwood incense crafted for calm minds, small rooms, and effortless cleanup.
+Ultra-slim, bamboo-coreless botanical incense crafted for calm minds, small rooms, and effortless daily rituals.
 
 ---
 
 ### Why Switch to Marvin's Incense?
 
-- **Natural Vietnamese Agarwood • No Synthetic Chemicals**
-  Crafted purely from cultivated Vietnamese *Aquilaria crassna* agarwood and natural *Litsea glutinosa* plant binder. No synthetic fragrance oils, no phthalates, and no charcoal accelerants—so you breathe clean warmth without perfume headaches.
+- **Natural Botanical Ingredients • No Synthetic Chemicals**
+  Crafted purely from natural herbs, aromatic woods, warm spices, and roasted coffee beans bound with natural *Litsea glutinosa* plant binder. Agarwood-free, with no synthetic fragrance oils, no phthalates, and no charcoal accelerants—so you breathe clean warmth without perfume headaches.
 
-- **Low-Smoke, Ultra-Slim Coreless Burn**
+- **Low-Smoke, Ultra-Slim Coreless Burn (~30 Min/Stick)**
   Our ultra-slim sticks and coils contain no bamboo core. Without burning bamboo wood, there is no harsh char odor—only a delicate wisp of smoke suited for apartments and sensitive noses.
 
-- **3 Separate Products**
-  Each scent is crafted as its own dedicated product line: **Pure Agarwood**, **Coffee**, and **Seasonal Greetings**.
+- **3 Distinct Signature Scents**
+  Each scent is crafted as its own dedicated product line: **Festive**, **Cafe**, and **Zen**.
 
 - **2 Package Formats**
-  Available in a single-coil **Round Travel Pack (1 Coil)** starting at **$2.00 CAD** and **Boxed Sticks** starting at **$29.00 CAD**.
+  Available in a pocket-sized **Travel Round Box (1 Coil)** starting at **$2.00 CAD** and a **Square Box (~20 Coreless Sticks, ~30 min burn each)** at **$29.00 CAD**.
 
 ---
 
-### What Is Agarwood? (*Oud*)
+### The Art of Coreless Botanical Incense
 
-**Agarwood** is one of the world's rarest natural aromatics—formed slowly inside Vietnamese *Aquilaria crassna* trees as the heartwood produces rich, dark, honeyed aromatic resin. For centuries across Japanese *Kōdō* incense rituals and fine perfumery, real agarwood has been prized not as a loud air freshener, but as a quiet daily ritual:
+Unlike conventional dipped sticks wrapped around a thick bamboo splint and soaked in synthetic perfume, traditional bamboo-coreless incense is extruded directly from finely milled natural botanicals and tree-bark binder:
 
-1. **Unwind after work** — Warm wood notes signal your mind to slow down at the end of the day.
-2. **Anchor deep focus** — Grounding earthy warmth supports reading, journaling, and quiet work.
-3. **Deepen mindful pauses** — A gentle 15–25 minute burn pairs naturally with morning tea, yoga, or meditation.
-4. **Refresh small spaces** — Soft, natural aroma lifts stale indoor air without clinging to fabrics.
+1. **Unwind after work** — Soft natural aroma signals your mind to slow down at the end of the day.
+2. **Anchor deep focus** — Warm roasted Cafe or quiet Zen notes support reading, journaling, and creative work.
+3. **Deepen mindful pauses** — A steady ~30-minute stick or ~25–30-minute coil pairs naturally with morning coffee, tea, yoga, or meditation.
+4. **Refresh small spaces** — Gentle plant-based fragrance lifts stale indoor air without clinging to fabrics.
 
 ---
 
-## BACK SIDE — 3 Signature Scents, Collection & How to Burn
+## BACK SIDE — 3 Signature Scents, 2 Packages & How to Burn
 
 ### 3 Signature Scents & Honest Room Guide
 
-Real natural agarwood opens softly—never like loud synthetic perfume.
+Real natural botanical incense opens softly—never like loud synthetic perfume.
 
-- **01 · Pure Agarwood:** *Velvety Warm Wood • Golden Honeyed Oud • Quiet Earthy Depth*
-- **02 · Coffee:** *Roasted Coffee Bean • Subtle Cocoa • Soft Agarwood*
-- **03 · Seasonal Greetings:** *Warm Festive Spice • Sweet Citrus • Resinous Oud*
+- **01 · Festive:** *Warm Festive Spice • Sweet Citrus • Cozy Herbal Wood*
+- **02 · Cafe:** *Roasted Coffee Bean • Subtle Cocoa • Warm Botanical Wood*
+- **03 · Zen:** *Calm Herbal Woods • Soft Botanical Warmth • Quiet Earthy Stillness*
 - **Scent Intensity:** **Light–Medium (2.5 / 5)** — comfortable right beside your laptop or bedside.
 - **Ideal Room Size:** **150–350 sq ft (14–32 m²)** — apartments, home offices, bedrooms, yoga corners, and hotel rooms.
 
 ---
 
-### The 3 Separate Products & 2 Packages
+### 3 Separate Products & 2 Packages
 
-| Product | Round Travel Pack (1 Coil) | Boxed Sticks (13 cm) |
+| Scent | Travel Package · Round Box (1 Coil) | Square Box (~20 Coreless Sticks) |
 | :--- | :--- | :--- |
-| **01 · Pure Agarwood** | **$2.40 CAD** (~25 min burn) | **$34.80 CAD** (~15–20 min/stick) |
-| **02 · Coffee** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
-| **03 · Seasonal Greetings** | **$2.00 CAD** (~25 min burn) | **$29.00 CAD** (~15–20 min/stick) |
+| **01 · Festive** | **$2.00 CAD** (1 coil, ~25–30 min burn) | **$29.00 CAD** (~20 sticks, ~30 min/stick) |
+| **02 · Cafe** | **$2.00 CAD** (1 coil, ~25–30 min burn) | **$29.00 CAD** (~20 sticks, ~30 min/stick) |
+| **03 · Zen** | **$2.00 CAD** (1 coil, ~25–30 min burn) | **$29.00 CAD** (~20 sticks, ~30 min/stick) |
 
-*Every complimentary sample is clearly labeled by product name and SKU so you can easily reorder your favorite.*
+*Every complimentary sample is clearly labeled by scent name (`Festive`, `Cafe`, or `Zen`) and SKU so you can easily reorder your favorite.*
 
 ---
 
@@ -78,20 +78,20 @@ Real natural agarwood opens softly—never like loud synthetic perfume.
 1. **Prepare a Dish:** Place a heat-resistant ceramic saucer, brass incense holder, or small ash dish on a stable surface.
 2. **Light Gently:** Ignite the tip for 3–5 seconds until glowing, then gently blow out the flame.
 3. **Rest Securely:** Lay the coil flat or set the coreless stick securely in your holder away from drafts.
-4. **Enjoy & Empty:** Unwind for 15–25 minutes. Once completely cooled, empty ash gently from the dish.
+4. **Enjoy & Empty:** Unwind for ~30 minutes. Once completely cooled, empty ash gently from the dish.
 
 ---
 
 ### Ingredients & Safety
 
-- **Ingredients:** Cultivated Vietnamese *Aquilaria crassna* agarwood powder, natural *Litsea glutinosa* plant binder. Zero bamboo core.
+- **Ingredients:** Natural botanical powders (herbs, aromatic woods, warm spices, or roasted coffee bean depending on scent) and natural *Litsea glutinosa* plant binder. Agarwood-free. Zero bamboo core. No synthetic fragrance oils.
 - **Safety:** Burn in a well-ventilated room, away from drafts, flammable materials, children, and pets. Never leave burning incense unattended.
 
 ---
 
 ### Ready for Your Next Quiet Ritual?
 
-**Enjoy 15% OFF your next refill or gift set — Code: `CALM15`**
+**Enjoy 15% OFF your next box or bundle — Code: `CALM15`**
 
 `[ QR CODE → https://marvinsincense.com ]`
 

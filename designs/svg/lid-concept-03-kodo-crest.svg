@@ -27,12 +27,12 @@
 
   <g id="layer-typography" text-anchor="middle" fill="#2B2722">
     <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.75" font-weight="500" letter-spacing="0.85" fill="#5E564B">
-      <textPath href="#top-arc-03" startOffset="50%">VIETNAMESE AGARWOOD</textPath>
+      <textPath href="#top-arc-03" startOffset="50%">NATURAL BOTANICALS</textPath>
     </text>
     <text data-role="brand-name" x="33" y="48.5" font-family="'Cormorant Garamond', Georgia, serif" font-size="3.4" font-weight="600" letter-spacing="0.9">MARVIN'S INCENSE</text>
-    <text x="33" y="53.1" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="600" letter-spacing="0.8">TRAVEL COILS</text>
+    <text x="33" y="53.1" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="600" letter-spacing="0.8">TRAVEL COIL (1 PC)</text>
     <text font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="1.45" font-weight="400" letter-spacing="0.5" fill="#6E6559">
-      <textPath href="#bottom-arc-03" startOffset="50%">LOW-SMOKE • CONTAINED ASH</textPath>
+      <textPath href="#bottom-arc-03" startOffset="50%">FESTIVE • CAFE • ZEN</textPath>
     </text>
   </g>
 
