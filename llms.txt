@@ -1,0 +1,30 @@
+# Marvin's Incense
+
+> Small-batch 100% natural botanical coreless incense handcrafted in Vietnam and distributed from Canada. Completely agarwood-free, bamboo-free, and free from synthetic fragrance oils, phthalates, or charcoal accelerants.
+
+## Brand & Product Summary
+- **Brand Name:** Marvin's Incense
+- **Contact:** hello@marvinsincense.com
+- **Craft Origin:** Handcrafted in Vietnam
+- **Fulfillment:** Ships from Canada to Canada & United States (1–2 business days handling, 3–7 business days transit; free shipping on orders $75+ CAD; 30-day return policy on unopened boxes)
+- **Ingredients:** 100% natural botanicals (herbs, warm spices, aromatic woods, roasted coffee bean) bound with natural *Litsea glutinosa* (bời lời) tree-bark powder and purified water.
+- **Strictly Free From:** Agarwood / Oud (100% agarwood-free), bamboo cores (zero bamboo splint), synthetic perfume oils, phthalates, chemical glues, and charcoal accelerants.
+- **Scent Intensity & Room Size:** Light–Medium (2.5 / 5), formulated for 150–350 sq ft (14–32 m²) ventilated spaces such as apartments, home offices, bedrooms, and hotel rooms.
+
+## Product Catalog (3 Scents × 2 Package Formats)
+- **3 Signature Scents:**
+  1. **Festive:** Warm festive spice, sweet citrus & cozy herbal wood (gatherings & gifting).
+  2. **Cafe:** Roasted coffee bean, subtle cocoa & warm botanical wood (morning desk focus).
+  3. **Zen:** Calm herbal woods, soft botanical warmth & quiet earthy stillness (meditation & evening rest).
+- **2 Package Formats:**
+  1. **Travel Round Box (1 Coil):** Ø60mm pocket round box containing 1 bamboo-free botanical coil (~25–30 min burn) — **$2.00 CAD** (`MI-FESTIVE-ROUND`, `MI-CAFE-ROUND`, `MI-ZEN-ROUND`).
+  2. **Square Box (~20 Coreless Sticks):** Minimalist square box containing ~20 ultra-slim bamboo-coreless sticks (~30 min burn per stick, ~10 hours total per box) — **$29.00 CAD** (`MI-FESTIVE-SQUARE`, `MI-CAFE-SQUARE`, `MI-ZEN-SQUARE`).
+- **Complimentary Samples:** Every order includes a labeled sample with exact scent name (`Festive`, `Cafe`, or `Zen`) and SKU.
+
+## Storefront & Botanical Scent Journal
+- [Official Storefront](https://incense-na-coils-studio.vercel.app/store/): Product configurator, specifications, comparison vs. dipped sticks, shipping/returns, and customer FAQ.
+- [Botanical Scent Journal Hub](https://incense-na-coils-studio.vercel.app/store/journal.html): Overview of all 4 natural incense craft and wood heritage guides.
+- [How Natural Coreless Incense Is Made](https://incense-na-coils-studio.vercel.app/store/journal/how-natural-incense-is-made.html): 7-step craft process using pure botanicals and *Litsea glutinosa* bark binder.
+- [Agarwood (Oud) Heritage Guide](https://incense-na-coils-studio.vercel.app/store/journal/agarwood.html): Educational guide on *Aquilaria* resin formation, *Kōdō*, and CITES conservation.
+- [Sandalwood Heritage Guide](https://incense-na-coils-studio.vercel.app/store/journal/sandalwood.html): Educational guide on *Santalum album* and *Santalum spicatum*.
+- [Palo Santo Heritage Guide](https://incense-na-coils-studio.vercel.app/store/journal/palo-santo.html): Educational guide on *Bursera graveolens* and ethical fallen-wood aging.

@@ -1,0 +1,45 @@
+# Marvin's Incense — Search & AI Crawler Policy
+# Public storefront & Botanical Scent Journal are open for search engines and AI citation.
+# Internal studio, docs, and print dielines are disallowed.
+
+User-agent: *
+Allow: /store/
+Allow: /llms.txt
+Allow: /designs/brand/
+Disallow: /preview/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /designs/svg/
+Disallow: /designs/mockups/
+
+User-agent: OAI-SearchBot
+Allow: /store/
+Allow: /llms.txt
+Disallow: /preview/
+Disallow: /docs/
+
+User-agent: GPTBot
+Allow: /store/
+Allow: /llms.txt
+Disallow: /preview/
+Disallow: /docs/
+
+User-agent: ClaudeBot
+Allow: /store/
+Allow: /llms.txt
+Disallow: /preview/
+Disallow: /docs/
+
+User-agent: PerplexityBot
+Allow: /store/
+Allow: /llms.txt
+Disallow: /preview/
+Disallow: /docs/
+
+User-agent: Google-Extended
+Allow: /store/
+Allow: /llms.txt
+Disallow: /preview/
+Disallow: /docs/
+
+Sitemap: https://incense-na-coils-studio.vercel.app/sitemap.xml
